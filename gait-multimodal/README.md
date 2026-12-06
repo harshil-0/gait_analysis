@@ -6,15 +6,12 @@ This project extends **Chang et al. (2026)**, *"Development of an RGB-depth came
 
 > **Milestone 11 has been audited locally.** Start with the [release README](../README.md), [final report PDF](reports/Final_Gait_Multimodal_Report.pdf), and [live demonstration guide](../LIVE_DEMO.md). The dashboard combines saved research evidence with separate synthetic fusion and fictional classifier demos. Milestone 10 remains deferred.
 
-- 📄 Project plan: [`../Gait_Analysis_Project_Plan.md`](../Gait_Analysis_Project_Plan.md)
-- 🧾 Method & results report: [`../milestones.html`](../milestones.html)
 - 📚 Datasets research & selection: [`data/DATASETS.md`](data/DATASETS.md)
 - 📍 Current milestone status: [PROJECT_STATUS.md](../PROJECT_STATUS.md)
-- 🛠️ Milestone 4 implementation record: [Milestone4_Plan.md](../Milestone4_Plan.md)
 - Milestones 0, 1 and 2: [Word report](reports/Milestones_0_1_and_2_Report.docx), [Markdown source](reports/Milestones_0_1_and_2_Report.md), and [combined-report assembly index](reports/REPORT_INDEX.md)
 - Milestone 9: [local-data-first plan and findings](reports/Milestone9_Local_Dataset_Plan.md)
 
-Edit `../milestones.html` as the canonical HTML report, then run `python scripts/sync_project_reports.py` to refresh the three other root HTML reports. Update `../PROJECT_STATUS.md` and this README when a milestone closes.
+Update `../PROJECT_STATUS.md` and this README when a milestone closes.
 
 ---
 
@@ -175,7 +172,6 @@ should hold pose-detection rate **≥70 %**. Learned from public data instead of
 - [x] Save per-joint/trial/participant error in millimetres, coverage and exclusions; produce plots and a reproducible report.
 - **Exit criterion:** verified calibration/frame mapping, passing geometry checks, quantified real-depth errors and coverage, visual QA and reproducible outputs. Measured errors and coverage are reported; no empirical clinical accuracy threshold was agreed.
 - **Result:** 14 participants, 115 eligible straight trials; mean measured errors 130.8 mm (posture) / 249.8 mm (gait), coverage 66.7% / 24.3%. Geometry checks pass; surface-versus-joint and calibration limitations remain. [Full report](reports/Milestone4_Depth_3D_Report.md).
-- **Detailed specification:** [Milestone4_Plan.md](../Milestone4_Plan.md).
 
 ### STEP 5 — sEMG pipeline — **COMPLETE**
 - [x] Load 12 bilateral MAV channels and their timestamps. Audit local force-plate clock fields and test the nominal alignment against fixed timing shifts.
@@ -205,7 +201,7 @@ should hold pose-detection rate **≥70 %**. Learned from public data instead of
 
 ### STEP 9 — Camera–IMU fusion + ablation — **CLOSED UNDER REVISED LOCAL-DATA SCOPE**
 
-See [Milestone 9 closeout](../Milestone9_Plan.md) and [input audit](reports/Milestone9_Input_Audit.md).
+See [Milestone 9 report](reports/Milestone9_Camera_IMU_Fusion_Report.md) and [input audit](reports/Milestone9_Input_Audit.md).
 - [x] Causal scalar complementary filter (eq 33), bounded camera-gap propagation, stale-frame rejection and calibration/synchronization gates → `fusion/fusion.py`.
 - [x] Identical-sample ablation metrics with separate coverage → `validation/fusion.py`.
 - [x] Synthetic drift/noise/dropout verification and local Kuopio file/pilot metadata audit.

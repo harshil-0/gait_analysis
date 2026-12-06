@@ -33,7 +33,7 @@ Milestone 6 is complete within its delivered timing and implementation scope. It
 
 Milestone 11 completed the local release. Publishing follows once the owner chooses the GitHub repository and visibility. Milestone 10 remains deferred. On 14 November 2026 the owner closed Milestone 9 on the tested implementation, local-data audit, conditional ablation and reporting. Independently verified camera timing and sensor-to-segment calibration remain prerequisites for a future strict evaluation. Own recording (Milestone 10) is deferred because hardware and participants are unavailable.
 
-The implementation stages, audit, defaults and closeout decision are in [Milestone9_Plan.md](Milestone9_Plan.md). Current audit: [Milestone 9 input suitability](gait-multimodal/reports/Milestone9_Input_Audit.md). The [new M9 report](gait-multimodal/reports/Milestone9_Camera_IMU_Fusion_Report.md) supersedes the historical sampled-input uncertainty: full input checks now repair proven zero padding and uint16 rollover. Conditional real-data ablation is reported separately from strict admission; verified camera timing and anatomical calibration remain unresolved.
+The implementation stages, audit, defaults and closeout decision are documented in the [M9 report](gait-multimodal/reports/Milestone9_Camera_IMU_Fusion_Report.md). Current audit: [Milestone 9 input suitability](gait-multimodal/reports/Milestone9_Input_Audit.md). The M9 report supersedes the historical sampled-input uncertainty: full input checks now repair proven zero padding and uint16 rollover. Conditional real-data ablation is reported separately from strict admission; verified camera timing and anatomical calibration remain unresolved.
 
 Milestone 4 is completed on the documented eligible subset: 14 participants, 115 eligible straight trials; mean measured errors 130.8 mm (posture) / 249.8 mm (gait), coverage 66.7% / 24.3%. Geometry checks pass; surface-versus-joint and calibration limitations remain. It requires no new participant collection. A missing or ambiguous calibration or frame mapping must be reported before measured-depth accuracy can be claimed.
 
@@ -46,14 +46,10 @@ Milestone 4 is completed on the documented eligible subset: 14 participants, 115
 - [Milestones 0, 1 and 2 shareable Word report](gait-multimodal/reports/Milestones_0_1_and_2_Report.docx) and [maintained Markdown](gait-multimodal/reports/Milestones_0_1_and_2_Report.md)
 - [Report assembly index](gait-multimodal/reports/REPORT_INDEX.md)
 - [Project README](gait-multimodal/README.md)
-- [Current milestone report](milestones.html); the other three root HTML reports are synchronized copies.
-- Refresh the HTML copies with `python scripts/sync_project_reports.py` from `gait-multimodal/` after editing the canonical report.
 - [Milestone 3 report](gait-multimodal/reports/Milestone3_Report.md)
 - [Milestone 6 report](gait-multimodal/reports/Milestone6_Camera_IMU_Report.docx)
 - Saved milestone 3 and 6 CSVs in `gait-multimodal/reports/`.
-- [Milestone 4 completed plan](Milestone4_Plan.md)
 - [Milestone 4 validation report](gait-multimodal/reports/Milestone4_Depth_3D_Report.md)
-- [Milestone 9 implementation and revised work order](Milestone9_Plan.md)
 - [Milestone 9 input audit](gait-multimodal/reports/Milestone9_Input_Audit.md)
 
 Historical dataset research, the milestone 3 coding brief, and the broad technical phases are retained as background. Their current-status notices defer to this milestone table.

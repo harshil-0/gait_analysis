@@ -11,7 +11,7 @@ Updated 18 November 2026 for v1.0.1. The individual reports retain historical me
 | 6: camera and inertial analysis | [Word](Milestone6_Camera_IMU_Report.docx) · [PDF](Milestone6_Camera_IMU_Report.pdf) | Milestone notes and original results |
 | 7: healthy and post-stroke gait | [Word](Milestone7_Stroke_Cohort_Report.docx) · [PDF](Milestone7_Stroke_Cohort_Report.pdf) | [Report and figures](Milestone7_Stroke_Cohort_Report.md) |
 | 8: gait classification | [Word](Milestone8_Gait_Classification_Report.docx) · [PDF](Milestone8_Gait_Classification_Report.pdf) | [Report and figures](Milestone8_Gait_Classification_Report.md), [XGBoost and neural network comparison](Milestone8_Model_Comparison.md) |
-| 9: fusion closed under the revised local-data scope | [Word](Milestone9_Camera_IMU_Fusion_Report.docx) · [PDF](Milestone9_Camera_IMU_Fusion_Report.pdf) | [Report source](Milestone9_Camera_IMU_Fusion_Report.md), [closeout](../../Milestone9_Plan.md). Strict validation is deferred |
+| 9: fusion closed under the revised local-data scope | [Word](Milestone9_Camera_IMU_Fusion_Report.docx) · [PDF](Milestone9_Camera_IMU_Fusion_Report.pdf) | [Report source](Milestone9_Camera_IMU_Fusion_Report.md). Strict validation is deferred |
 
 ## Assembly rules
 
