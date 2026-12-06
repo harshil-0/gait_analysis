@@ -1,0 +1,27 @@
+# Default pipeline configuration
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  external: data/external
+  reports: reports
+
+sync:
+  method: sync_event        # sync_event | timestamp_only
+  event: heel_stomp
+  xcorr_refine: true
+  master_rate_hz: 100       # common grid for resampled signals
+  normalize_cycle: true     # also express features over 0-100% gait cycle
+
+pose:
+  model: mediapipe_pose     # BlazePose / Tasks API
+  min_visibility: 0.5
+  use_depth_lift: true
+  smoothing: one_euro       # one_euro | savgol | none
+
+events:
+  vision_method: zeni       # coordinate-based (Zeni 2008)
+  imu_method: shank_gyro
+  fuse_tolerance_ms: 30

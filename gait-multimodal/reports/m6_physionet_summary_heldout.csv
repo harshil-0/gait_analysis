@@ -1,0 +1,5 @@
+event,alignment,n_det,n_ref,bias_ms,sd_ms,mae_ms,f1_50ms,f1_100ms,precision_50,recall_50,group
+HS,aligned,10719,10681,3.561,35.413,19.739,0.868,0.959,0.866,0.87,held-out
+HS,recorded,10719,10681,27.556,55.613,45.328,0.639,0.874,0.637,0.64,held-out
+TO,aligned,10719,10681,-52.294,41.331,57.091,0.464,0.89,0.463,0.465,held-out
+TO,recorded,10719,10681,-28.067,53.602,48.042,0.602,0.896,0.601,0.604,held-out

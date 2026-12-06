@@ -1,0 +1,6 @@
+check,metric,speed_min_m_s,speed_max_m_s,estimate,ci_low,ci_high,n_first,n_second
+observed speed overlap,knee_swing_peak_deg,0.8007681908,1.361450624,4.64143971,-0.5501586166,9.151924369,10,111
+observed speed overlap,knee_rom_deg,0.8007681908,1.361450624,-2.611288233,-5.327645413,0.3634980204,10,111
+observed speed overlap,stance_pct_abs_side_difference,0.8007681908,1.361450624,-0.152731529,-0.8453492443,0.7790027071,10,111
+toe-off discrepancy at most 1 pp,knee_swing_peak_deg,,,-0.1822418318,-2.86356827,2.475371844,50,138
+toe-off discrepancy at most 1 pp,stance_pct_abs_side_difference,,,4.980055666,3.29098415,6.808414272,50,138

@@ -1,0 +1,19 @@
+panel,first,second,metric,delta,lo,hi
+primary,Motion and timing,Speed,auc,0.0256934306569,-0.0029197080292,0.067299270073
+primary,Motion and timing,Speed,balanced_accuracy,-0.00270072992701,-0.042700729927,0.0346222627737
+primary,Speed plus motion,Speed,auc,0.025401459854,-0.00160583941606,0.0639416058394
+primary,Speed plus motion,Speed,balanced_accuracy,-0.00270072992701,-0.04,0.0319178832117
+primary,Random forest,Speed,auc,0.0299270072993,0.000583941605839,0.0719708029197
+primary,Random forest,Speed,balanced_accuracy,0.0109489051095,0,0.0255474452555
+primary,Random forest,Speed plus motion,auc,0.00452554744526,-0.0036496350365,0.0143065693431
+primary,Random forest,Speed plus motion,balanced_accuracy,0.0136496350365,-0.0200237226277,0.05
+speed_overlap,Motion and timing,Speed,auc,0.0873873873874,-0.155855855856,0.345968468468
+speed_overlap,Motion and timing,Speed,balanced_accuracy,-0.0459459459459,-0.236936936937,0.14954954955
+speed_overlap,Speed plus motion,Speed,auc,0.0846846846847,-0.133333333333,0.311734234234
+speed_overlap,Speed plus motion,Speed,balanced_accuracy,-0.0369369369369,-0.227927927928,0.158558558559
+speed_overlap,Random forest,Speed,auc,0.192792792793,0.00720720720721,0.411779279279
+speed_overlap,Random forest,Speed,balanced_accuracy,0.0355855855856,-0.141441441441,0.208108108108
+complete_emg,EMG,Speed,auc,-0.0337301587302,-0.117724867725,0.0449735449735
+complete_emg,EMG,Speed,balanced_accuracy,-0.0813492063492,-0.180555555556,0.0138888888889
+complete_emg,Speed plus motion plus EMG,Speed plus motion,auc,0.00198412698413,-0.0145502645503,0.0191798941799
+complete_emg,Speed plus motion plus EMG,Speed plus motion,balanced_accuracy,-0.0297619047619,-0.0992063492063,0.0337301587302

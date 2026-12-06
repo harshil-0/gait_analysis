@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-03",
+  "strict_eligible_trials": 0,
+  "rejected": [
+    {
+      "trial_id": null,
+      "reason": "Verified evidence manifest is absent"
+    }
+  ],
+  "real_data_accuracy_validated": false,
+  "independent_evaluation_completed": false,
+  "note": "Conditional experiments never populate the verified evidence manifest."
+}

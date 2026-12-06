@@ -1,0 +1,271 @@
+{
+  "source_file": "m7_participant_features.csv",
+  "source_table_sha256": "e86e8189ef1cd4e37c45b7093f7e16ec038540155bfc6f6ae30c02eb5fc87945",
+  "code_sha256": {
+    "m8_evaluate.py": "49af598b63a0527a0c588a16d45067c70b04b2998f04d28a19ca095075fac57c",
+    "dataset.py": "211f2cc93075a1b8ffe580fb4246d89f88b3ece99ae5733eb699afefa2478260",
+    "evaluate.py": "2043f1312044af2cd142d0d44c869368c3ebd22787bf7692baea2cfe757e36d6",
+    "models.py": "bcca75ce911f23a90ffcb81c05961c0a1ddb80f17400ced24f75c3b17b1538d3",
+    "train.py": "b63150a0557744a54309ca1eb6e789fac2964258adee0c08f62235fb2da55d87"
+  },
+  "result_sha256": {
+    "m8_predictions.csv": "0319b295439ffc3274f62c66faabdc25832b2a03f7925ce589ec09faa9fff751",
+    "m8_metrics.csv": "7d994fef264067fb31129915f0699fdb3e84e708a04f7a12333fac2b7a21855b",
+    "m8_paired_deltas.csv": "4431c08741a6ab46758f7a6b864e3175859e9ae2a4e3f0c5105c77a141ee6968",
+    "m8_feature_importance.csv": "eab1449f76664213f55a8e3e5e23894ae4d63260ba3f470b60551840e7bcbfb4",
+    "m8_eligibility.csv": "ec4064fef160c81f695e3bf7c1d623946c6948bb86922640fcee6f21ffc8be6c",
+    "m8_feature_coverage.csv": "71f2c50361f051f60bdd401894a88123af2f8990e34080ee3823362f9bb53069",
+    "figures/m8_feature_importance.png": "a7a736a53847d325aabf5a6d4d26881883a0818c97d732145e9c43ebf77b67b8",
+    "figures/m8_primary_results.png": "d06c147839fc1ba9b05331dc7cbb35df21cf69b506f52d8117eea3c6de0905a6",
+    "m8_research_models.joblib": "14a5d954e1ec85589cd9d65f7e3160f459a335359d99e96c4dee5354ad32ba40"
+  },
+  "versions": {
+    "scikit-learn": "1.7.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "threshold": 0.5,
+  "speed_overlap_m_s": [
+    0.8007681908,
+    1.361450624
+  ],
+  "bootstrap_seed": 81,
+  "bootstrap_resamples": 4000,
+  "panel_counts": {
+    "primary": {
+      "able": 137,
+      "stroke": 50
+    },
+    "speed_overlap": {
+      "able": 111,
+      "stroke": 10
+    },
+    "complete_emg": {
+      "able": 36,
+      "stroke": 42
+    }
+  },
+  "specifications": {
+    "primary": [
+      [
+        "Majority",
+        "majority",
+        []
+      ],
+      [
+        "Speed",
+        "logistic",
+        [
+          "com_speed_m_s"
+        ]
+      ],
+      [
+        "Motion and timing",
+        "logistic",
+        [
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ],
+      [
+        "Speed plus motion",
+        "logistic",
+        [
+          "com_speed_m_s",
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ],
+      [
+        "Random forest",
+        "rf",
+        [
+          "com_speed_m_s",
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ]
+    ],
+    "speed_overlap": [
+      [
+        "Majority",
+        "majority",
+        []
+      ],
+      [
+        "Speed",
+        "logistic",
+        [
+          "com_speed_m_s"
+        ]
+      ],
+      [
+        "Motion and timing",
+        "logistic",
+        [
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ],
+      [
+        "Speed plus motion",
+        "logistic",
+        [
+          "com_speed_m_s",
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ],
+      [
+        "Random forest",
+        "rf",
+        [
+          "com_speed_m_s",
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ]
+    ],
+    "complete_emg": [
+      [
+        "Majority",
+        "majority",
+        []
+      ],
+      [
+        "Speed",
+        "logistic",
+        [
+          "com_speed_m_s"
+        ]
+      ],
+      [
+        "Motion and timing",
+        "logistic",
+        [
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ],
+      [
+        "Speed plus motion",
+        "logistic",
+        [
+          "com_speed_m_s",
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference"
+        ]
+      ],
+      [
+        "EMG",
+        "logistic",
+        [
+          "TA_rel_mean",
+          "GAS_rel_mean",
+          "BF_rel_mean",
+          "RF_rel_mean",
+          "VL_rel_mean",
+          "ST_rel_mean",
+          "ERS_rel_mean"
+        ]
+      ],
+      [
+        "Speed plus motion plus EMG",
+        "logistic",
+        [
+          "com_speed_m_s",
+          "hip_rom_deg",
+          "knee_rom_deg",
+          "ankle_rom_deg",
+          "knee_swing_peak_deg",
+          "knee_at_contact_deg",
+          "stride_time_s",
+          "stance_pct",
+          "knee_swing_peak_deg_abs_side_difference",
+          "knee_rom_deg_abs_side_difference",
+          "stride_time_s_abs_side_difference",
+          "stance_pct_abs_side_difference",
+          "TA_rel_mean",
+          "GAS_rel_mean",
+          "BF_rel_mean",
+          "RF_rel_mean",
+          "VL_rel_mean",
+          "ST_rel_mean",
+          "ERS_rel_mean"
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+# Frozen after participant00 straight_0.3_corridor1 pilot, 2026-10-23.
+dataset: data/external/multi-gait-posture
+reports: reports
+participants: all
+direction: straight
+cameras: [posture, gait]
+frame_step: 1
+primary_patch: 3
+comparison_patch: 1
+# Pixel/world conventions come from the dataset exporter and participant JSONs.
+# No use of the placeholder Orbbec intrinsics or reference-fitted corrections.
+depth_units: millimetres_in_png_metres_after_load
+reference_frame: aligned_Xsens_posture_frame
+projection_rounding_tolerance_px: 0.51
+geometry_tolerance_m: 1.0e-10
+reference_filtering: none

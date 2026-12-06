@@ -1,0 +1,25 @@
+# Signal-processing parameters (IMU + sEMG)
+imu:
+  sample_rate_hz: 100          # confirm per device
+  lowpass_hz: 20
+  orientation_filter: madgwick # madgwick | mahony | ekf
+  calibrate_still_seconds: 2.0
+
+semg:
+  sample_rate_hz: 2000         # confirm per device
+  bandpass_hz: [20, 450]
+  notch_hz: 50                 # 50 (most regions) or 60 (US/Americas)
+  notch_q: 30
+  envelope: linear             # linear (lowpass |x|) | rms
+  envelope_cutoff_hz: 6
+  rms_window_ms: 150
+  normalization: mvc           # mvc | peak_dynamic
+  muscles:                     # SENIAM sites; edit to your channel map
+    - tibialis_anterior_L
+    - tibialis_anterior_R
+    - gastrocnemius_med_L
+    - gastrocnemius_med_R
+    - vastus_lateralis_L
+    - vastus_lateralis_R
+    - biceps_femoris_L
+    - biceps_femoris_R

@@ -1,0 +1,18 @@
+# Local work and generated handoff archives
+.claude/
+.codex/
+release/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# HTML copies generated from milestones.html
+/Gait Multimodal Milestones.html
+/milestones_share.html
+/progress_report.html

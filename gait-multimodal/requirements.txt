@@ -1,0 +1,39 @@
+# Core
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+pyyaml>=6.0
+
+# Vision / pose
+mediapipe>=0.10.9
+opencv-python>=4.8
+# pyorbbecsdk        # install from Orbbec (platform-specific wheel / build)
+
+# IMU orientation
+ahrs>=0.3.1
+
+# sEMG (optional convenience)
+# neurokit2>=0.2.7
+
+# ML
+scikit-learn>=1.3
+# torch>=2.1         # install the build matching your CUDA/CPU
+
+# Stats / validation
+pingouin>=0.5.4
+
+# Viz / app / IO
+matplotlib>=3.7
+plotly>=5.18
+streamlit>=1.30
+pyarrow>=14.0        # parquet
+Pillow>=9.0          # decode archived uint16 depth PNGs (Milestone 4)
+h5py>=3.10
+
+# Dataset IO (external open datasets)
+mat73>=0.65          # MATLAB v7.3 (HDF5) files — stroke-gait-138-50 MAT-Files
+openpyxl>=3.1        # Excel summary files
+# ezc3d>=1.5         # only if you later download the raw C3D files
+
+# Dev
+pytest>=7.4

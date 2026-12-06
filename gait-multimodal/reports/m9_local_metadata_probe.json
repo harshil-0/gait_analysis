@@ -1,0 +1,2512 @@
+{
+  "date": "2026-10-24",
+  "scope": "ZIP central directory; one IMU/walking C3D pilot per available subject; one XCP header",
+  "archive": "data\\external\\kuopio-gait\\measurement_data_1_to_17.zip",
+  "archive_members": 115974,
+  "optical_calibration_c3d_count": 72,
+  "optical_calibration_c3d_members": [
+    "01/mocap/calib_sara_extension.c3d",
+    "01/mocap/calib_sara_squat.c3d",
+    "01/mocap/calib_score.c3d",
+    "01/mocap/calib_static.c3d",
+    "02/mocap/calib_sara_extension.c3d",
+    "02/mocap/calib_sara_squat.c3d",
+    "02/mocap/calib_score.c3d",
+    "02/mocap/calib_static.c3d",
+    "02/mocap/calib_static_final.c3d",
+    "03/mocap/calib_sara_extension.c3d",
+    "03/mocap/calib_sara_squat.c3d",
+    "03/mocap/calib_score.c3d",
+    "03/mocap/calib_static.c3d",
+    "04/mocap/calib_sara_extension.c3d",
+    "04/mocap/calib_sara_squat.c3d",
+    "04/mocap/calib_score.c3d",
+    "04/mocap/calib_static.c3d",
+    "05/mocap/calib_sara_extension.c3d",
+    "05/mocap/calib_sara_squat.c3d",
+    "05/mocap/calib_score.c3d",
+    "05/mocap/calib_static.c3d",
+    "06/mocap/calib_sara_extension.c3d",
+    "06/mocap/calib_sara_squat.c3d",
+    "06/mocap/calib_score.c3d",
+    "06/mocap/calib_static.c3d",
+    "07/mocap/calib_sara_extension.c3d",
+    "07/mocap/calib_sara_squat.c3d",
+    "07/mocap/calib_score.c3d",
+    "07/mocap/calib_static.c3d",
+    "08/mocap/calib_sara_extension.c3d",
+    "08/mocap/calib_sara_squat.c3d",
+    "08/mocap/calib_score.c3d",
+    "08/mocap/calib_static.c3d",
+    "09/mocap/calib_sara_extension.c3d",
+    "09/mocap/calib_sara_squat.c3d",
+    "09/mocap/calib_score.c3d",
+    "09/mocap/calib_static.c3d",
+    "09/mocap/calib_static_final.c3d",
+    "10/mocap/calib_sara_extension.c3d",
+    "10/mocap/calib_sara_squat.c3d",
+    "10/mocap/calib_score.c3d",
+    "10/mocap/calib_static.c3d",
+    "11/mocap/calib_sara_extension.c3d",
+    "11/mocap/calib_sara_squat.c3d",
+    "11/mocap/calib_score.c3d",
+    "11/mocap/calib_static.c3d",
+    "12/mocap/calib_sara_extension.c3d",
+    "12/mocap/calib_sara_squat.c3d",
+    "12/mocap/calib_score.c3d",
+    "12/mocap/calib_static.c3d",
+    "13/mocap/calib_sara_extension.c3d",
+    "13/mocap/calib_sara_squat.c3d",
+    "13/mocap/calib_score.c3d",
+    "13/mocap/calib_static.c3d",
+    "14/mocap/calib_sara_extension.c3d",
+    "14/mocap/calib_sara_squat.c3d",
+    "14/mocap/calib_score.c3d",
+    "14/mocap/calib_static.c3d",
+    "15/mocap/calib_sara_extension.c3d",
+    "15/mocap/calib_sara_squat.c3d",
+    "15/mocap/calib_score.c3d",
+    "15/mocap/calib_static.c3d",
+    "15/mocap/calib_static_final.c3d",
+    "16/mocap/calib_sara_extension.c3d",
+    "16/mocap/calib_sara_squat.c3d",
+    "16/mocap/calib_score_l.c3d",
+    "16/mocap/calib_score_r.c3d",
+    "16/mocap/calib_static.c3d",
+    "17/mocap/calib_sara_extension.c3d",
+    "17/mocap/calib_sara_squat.c3d",
+    "17/mocap/calib_score.c3d",
+    "17/mocap/calib_static.c3d"
+  ],
+  "calibration_named_imu_members": [],
+  "raw_video_members": [],
+  "non_openpose_metadata_members": [],
+  "xcp_sample_member": "01/mocap/l_comf_01.xcp",
+  "xcp_sample_header": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\r\n<Cameras SOURCE=\"Nexus 2.14.0.139696h\" VERSION=\"2.0\">\r\n\r\n  <Camera ACTIVE_THRESHOLD=\"1\" DEVICEID=\"2111210\" DISPLAY_TYPE=\"Vero v1.3\" ISDV=\"0\" NAME=\"\" PIXEL_ASPECT_RATIO=\"1\" SENSOR=\"Vero 1.3\" SENSOR_SIZE=\"1280 1024\" SYSTEM=\"MX\" TYPE=\"VeroV13\" USERID=\"3\">\r\n    <ThresholdGrid BIT_DEPTH=\"1\" DATA=\" r 40 0 v 255 r 61 0 v 255 255 r 159 0 v 255 255 r 157 0 3 255 255 0 3 255 15 0 v 255 r 44 0 v 255 255 r 20 0 v 255 255 r 77 0 v 255 255 r 67 0 v 255 255 0 255 r 65 0 3 255 v 0 0 r 4 255 v 0 255 r 69 0 6 255 13 0 v 255 255 r 58 0 v 255 255 r 17 0 3 255 77 0 3 255 359 0 v 255 255 r 18 0 v 255 r 59 0 v 255 255 r 1476 0 v 255 r 86 0 v 255 r 953 0 v 255 255 r 78 0 3 255 76 0 4 255 77 0 3 255 76 0 5 255 75 0 5 255 76 0 4 255 76 0 4 255 76 0 3 255 276 0\" GRID_SIZE=\"80 64\" TILE_SIZE=\"16 16\"/>\r\n    <Calibration END_TEMP=\"57\" END_TIME=\"2022-04-22 11:56:29.315 DST\" ID=\"00000000-0000-0000-0000-000000000000\" START_TEMP=\"57\" START_TIME=\"2022-04-22 11:52:26.012 DST\" TYPE=\"WandWave\"/>\r\n    <IntrinsicsCalibration END_TEMP=\"57\" END_TIME=\"2022-04-22 11:56:29.315 DST\" ID=\"00000000-0000-0000-0000-000000000000\" START_TEMP=\"57\" START_TIME=\"2022-04-22 11:52:26.",
+  "pilots": [
+    {
+      "subject": 1,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 4098.0,
+          "time_last": 5068.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 4098.0,
+          "time_last": 5068.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42D4E",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 4098.0,
+          "time_last": 5068.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 4098.0,
+          "time_last": 5068.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 4098.0,
+          "time_last": 5068.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 4098.0,
+          "time_last": 5068.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 4098.0,
+          "time_last": 5068.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        }
+      ],
+      "c3d_frames": 973,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007939109578728676,
+          "max": 1.2419464588165283,
+          "median": -0.007405051961541176,
+          "range": 1.249885568395257
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00152587890625,
+          "max": 0.025634765625,
+          "median": 0.0,
+          "range": 0.02716064453125
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.0018310546875,
+          "max": 0.0018310546875,
+          "median": 0.0,
+          "range": 0.003662109375
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.0041961669921875,
+          "max": 0.0029754638671875,
+          "median": -0.00041961669921875,
+          "range": 0.007171630859375
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 2,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 816,
+          "n_quaternions": 817,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 6077.0,
+          "time_last": 6892.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            817
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 816,
+          "n_quaternions": 817,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 6077.0,
+          "time_last": 6892.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            817
+          ]
+        },
+        {
+          "sensor": "B42D4E",
+          "n_clock": 816,
+          "n_quaternions": 817,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 6077.0,
+          "time_last": 6892.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            817
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 816,
+          "n_quaternions": 817,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 6077.0,
+          "time_last": 6892.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            817
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 816,
+          "n_quaternions": 817,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 6077.0,
+          "time_last": 6892.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            817
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 816,
+          "n_quaternions": 817,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 6077.0,
+          "time_last": 6892.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            817
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 816,
+          "n_quaternions": 817,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 6077.0,
+          "time_last": 6892.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            817
+          ]
+        }
+      ],
+      "c3d_frames": 818,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.0011444091796875,
+          "max": 0.0012969970703125,
+          "median": 0.00011444091796875,
+          "range": 0.00244140625
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": -0.00095367431640625,
+          "max": 0.001220703125,
+          "median": 0.00011444091796875,
+          "range": 0.00217437744140625
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.008244285359978676,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.250190744176507
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.0018310546875,
+          "max": 0.00152587890625,
+          "median": 0.0,
+          "range": 0.00335693359375
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.0018310546875,
+          "max": 0.0018310546875,
+          "median": 0.0,
+          "range": 0.003662109375
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.00110626220703125,
+          "max": 0.0003814697265625,
+          "median": -0.00041961669921875,
+          "range": 0.00148773193359375
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 3,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 841,
+          "n_quaternions": 842,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 38601.0,
+          "time_last": 39441.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            842
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 841,
+          "n_quaternions": 842,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 38601.0,
+          "time_last": 39441.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            842
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 841,
+          "n_quaternions": 842,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 38601.0,
+          "time_last": 39441.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            842
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 841,
+          "n_quaternions": 842,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 38601.0,
+          "time_last": 39441.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            842
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 841,
+          "n_quaternions": 842,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 38601.0,
+          "time_last": 39441.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            842
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 841,
+          "n_quaternions": 842,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 38601.0,
+          "time_last": 39441.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            842
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 841,
+          "n_quaternions": 842,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 38601.0,
+          "time_last": 39441.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            842
+          ]
+        }
+      ],
+      "c3d_frames": 843,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.00095367431640625,
+          "max": 0.00030517578125,
+          "median": -0.00026702880859375,
+          "range": 0.00125885009765625
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": -0.0009918212890625,
+          "max": 0.00030517578125,
+          "median": -0.00026702880859375,
+          "range": 0.0012969970703125
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007862815633416176,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.2498092744499445
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00457763671875,
+          "max": 0.003662109375,
+          "median": 0.0,
+          "range": 0.00823974609375
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00213623046875,
+          "max": 0.00213623046875,
+          "median": 0.0,
+          "range": 0.0042724609375
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.00179290771484375,
+          "max": 0.0009918212890625,
+          "median": -0.0003814697265625,
+          "range": 0.00278472900390625
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 4,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 731,
+          "n_quaternions": 732,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 11952.0,
+          "time_last": 12682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            732
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 731,
+          "n_quaternions": 732,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 11952.0,
+          "time_last": 12682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            732
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 731,
+          "n_quaternions": 732,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 11952.0,
+          "time_last": 12682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            732
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 731,
+          "n_quaternions": 732,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 11952.0,
+          "time_last": 12682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            732
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 731,
+          "n_quaternions": 732,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 11952.0,
+          "time_last": 12682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            732
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 731,
+          "n_quaternions": 732,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 11952.0,
+          "time_last": 12682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            732
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 731,
+          "n_quaternions": 732,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 11952.0,
+          "time_last": 12682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            732
+          ]
+        }
+      ],
+      "c3d_frames": 733,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.00141143798828125,
+          "max": 0.00080108642578125,
+          "median": -0.00030517578125,
+          "range": 0.0022125244140625
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": -0.0012969970703125,
+          "max": 0.000762939453125,
+          "median": -0.00034332275390625,
+          "range": 0.0020599365234375
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007977256551384926,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.2499237153679132
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00244140625,
+          "max": 0.0018310546875,
+          "median": 0.0,
+          "range": 0.0042724609375
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00213623046875,
+          "max": 0.00274658203125,
+          "median": 0.0,
+          "range": 0.0048828125
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.00171661376953125,
+          "max": 0.0009918212890625,
+          "median": -0.0003814697265625,
+          "range": 0.00270843505859375
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 5,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 668,
+          "n_quaternions": 669,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 29302.0,
+          "time_last": 29969.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            669
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 668,
+          "n_quaternions": 669,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 29302.0,
+          "time_last": 29969.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            669
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 668,
+          "n_quaternions": 669,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 29302.0,
+          "time_last": 29969.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            669
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 668,
+          "n_quaternions": 669,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 29302.0,
+          "time_last": 29969.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            669
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 668,
+          "n_quaternions": 669,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 29302.0,
+          "time_last": 29969.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            669
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 668,
+          "n_quaternions": 669,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 29302.0,
+          "time_last": 29969.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            669
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 668,
+          "n_quaternions": 669,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 29302.0,
+          "time_last": 29969.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            669
+          ]
+        }
+      ],
+      "c3d_frames": 670,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.00274658203125,
+          "max": 0.00217437744140625,
+          "median": -0.0003814697265625,
+          "range": 0.00492095947265625
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": -0.00270843505859375,
+          "max": 0.0025177001953125,
+          "median": -0.0003814697265625,
+          "range": 0.00522613525390625
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007939109578728676,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.249885568395257
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.003662109375,
+          "max": 0.0030517578125,
+          "median": 0.0,
+          "range": 0.0067138671875
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00213623046875,
+          "max": 0.0018310546875,
+          "median": 0.0,
+          "range": 0.00396728515625
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.001678466796875,
+          "max": 0.00091552734375,
+          "median": -0.0003814697265625,
+          "range": 0.002593994140625
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 6,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 711,
+          "n_quaternions": 712,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 19972.0,
+          "time_last": 20682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            712
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 711,
+          "n_quaternions": 712,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 19972.0,
+          "time_last": 20682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            712
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 711,
+          "n_quaternions": 712,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 19972.0,
+          "time_last": 20682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            712
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 711,
+          "n_quaternions": 712,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 19972.0,
+          "time_last": 20682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            712
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 711,
+          "n_quaternions": 712,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 19972.0,
+          "time_last": 20682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            712
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 711,
+          "n_quaternions": 712,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 19972.0,
+          "time_last": 20682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            712
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 711,
+          "n_quaternions": 712,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 19972.0,
+          "time_last": 20682.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            712
+          ]
+        }
+      ],
+      "c3d_frames": 713,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.00301361083984375,
+          "max": 0.0016021728515625,
+          "median": -0.0003814697265625,
+          "range": 0.00461578369140625
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": -0.00255584716796875,
+          "max": 0.00194549560546875,
+          "median": -0.0003814697265625,
+          "range": 0.0045013427734375
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007939109578728676,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.249885568395257
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.0018310546875,
+          "max": 0.00244140625,
+          "median": 0.0,
+          "range": 0.0042724609375
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00213623046875,
+          "max": 0.00213623046875,
+          "median": 0.0,
+          "range": 0.0042724609375
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.001678466796875,
+          "max": 0.00087738037109375,
+          "median": -0.0003814697265625,
+          "range": 0.00255584716796875
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 7,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 734,
+          "n_quaternions": 735,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 9406.0,
+          "time_last": 10139.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            735
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 734,
+          "n_quaternions": 735,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 9406.0,
+          "time_last": 10139.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            735
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 734,
+          "n_quaternions": 735,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 9406.0,
+          "time_last": 10139.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            735
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 734,
+          "n_quaternions": 735,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 9406.0,
+          "time_last": 10139.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            735
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 734,
+          "n_quaternions": 735,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 9406.0,
+          "time_last": 10139.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            735
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 734,
+          "n_quaternions": 735,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 9406.0,
+          "time_last": 10139.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            735
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 734,
+          "n_quaternions": 735,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 9406.0,
+          "time_last": 10139.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            735
+          ]
+        }
+      ],
+      "c3d_frames": 736,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.0025177001953125,
+          "max": 0.0020599365234375,
+          "median": -0.00026702880859375,
+          "range": 0.00457763671875
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007939109578728676,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.249885568395257
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00152587890625,
+          "max": 0.00152587890625,
+          "median": 0.0,
+          "range": 0.0030517578125
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.0018310546875,
+          "max": 0.00213623046875,
+          "median": 0.0,
+          "range": 0.00396728515625
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.0017547607421875,
+          "max": 0.00095367431640625,
+          "median": -0.0003814697265625,
+          "range": 0.00270843505859375
+        }
+      ],
+      "optical_processing_parameter_count": 126,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 8,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 795,
+          "n_quaternions": 796,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 23054.0,
+          "time_last": 23848.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            796
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 795,
+          "n_quaternions": 796,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 23054.0,
+          "time_last": 23848.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            796
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 795,
+          "n_quaternions": 796,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 23054.0,
+          "time_last": 23848.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            796
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 795,
+          "n_quaternions": 796,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 23054.0,
+          "time_last": 23848.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            796
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 795,
+          "n_quaternions": 796,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 23054.0,
+          "time_last": 23848.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            796
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 795,
+          "n_quaternions": 796,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 23054.0,
+          "time_last": 23848.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            796
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 795,
+          "n_quaternions": 796,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 23054.0,
+          "time_last": 23848.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            796
+          ]
+        }
+      ],
+      "c3d_frames": 797,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.00255584716796875,
+          "max": 0.00286102294921875,
+          "median": -0.00026702880859375,
+          "range": 0.0054168701171875
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.008015403524041176,
+          "max": 1.2419464588165283,
+          "median": -0.007328758016228676,
+          "range": 1.2499618623405695
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00518798828125,
+          "max": 0.0048828125,
+          "median": 0.0,
+          "range": 0.01007080078125
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00213623046875,
+          "max": 0.00244140625,
+          "median": 0.0,
+          "range": 0.00457763671875
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.00225067138671875,
+          "max": 0.001220703125,
+          "median": -0.0003814697265625,
+          "range": 0.00347137451171875
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 9,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 753,
+          "n_quaternions": 754,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 16625.0,
+          "time_last": 17377.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            754
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 753,
+          "n_quaternions": 754,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 16625.0,
+          "time_last": 17377.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            754
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 753,
+          "n_quaternions": 754,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 16625.0,
+          "time_last": 17377.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            754
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 753,
+          "n_quaternions": 754,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 16625.0,
+          "time_last": 17377.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            754
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 753,
+          "n_quaternions": 754,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 16625.0,
+          "time_last": 17377.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            754
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 753,
+          "n_quaternions": 754,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 16625.0,
+          "time_last": 17377.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            754
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 753,
+          "n_quaternions": 754,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 16625.0,
+          "time_last": 17377.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            754
+          ]
+        }
+      ],
+      "c3d_frames": 755,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": -0.00278472900390625,
+          "max": 0.001983642578125,
+          "median": -0.00026702880859375,
+          "range": 0.00476837158203125
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007900962606072426,
+          "max": 1.2419464588165283,
+          "median": -0.007328758016228676,
+          "range": 1.2498474214226007
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00244140625,
+          "max": 0.00335693359375,
+          "median": 0.0,
+          "range": 0.00579833984375
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.0018310546875,
+          "max": 0.00213623046875,
+          "median": 0.0,
+          "range": 0.00396728515625
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.001678466796875,
+          "max": 0.00091552734375,
+          "median": -0.0003814697265625,
+          "range": 0.002593994140625
+        }
+      ],
+      "optical_processing_parameter_count": 126,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 10,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 543,
+          "n_quaternions": 544,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50537.0,
+          "time_last": 51079.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            544
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 543,
+          "n_quaternions": 544,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50537.0,
+          "time_last": 51079.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            544
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 543,
+          "n_quaternions": 544,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50537.0,
+          "time_last": 51079.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            544
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 543,
+          "n_quaternions": 544,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50537.0,
+          "time_last": 51079.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            544
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 543,
+          "n_quaternions": 544,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50537.0,
+          "time_last": 51079.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            544
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 543,
+          "n_quaternions": 544,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50537.0,
+          "time_last": 51079.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            544
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 543,
+          "n_quaternions": 544,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50537.0,
+          "time_last": 51079.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            544
+          ]
+        }
+      ],
+      "c3d_frames": 545,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.007977256551384926,
+          "max": 1.2419464588165283,
+          "median": -0.007328758016228676,
+          "range": 1.2499237153679132
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00457763671875,
+          "max": 0.0042724609375,
+          "median": 0.0,
+          "range": 0.00885009765625
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.0018310546875,
+          "max": 0.0018310546875,
+          "median": 0.0,
+          "range": 0.003662109375
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.00171661376953125,
+          "max": 0.00091552734375,
+          "median": -0.0003814697265625,
+          "range": 0.00263214111328125
+        }
+      ],
+      "optical_processing_parameter_count": 126,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 12,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 694,
+          "n_quaternions": 695,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 48290.0,
+          "time_last": 48983.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            695
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 694,
+          "n_quaternions": 695,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 48290.0,
+          "time_last": 48983.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            695
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 694,
+          "n_quaternions": 695,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 48290.0,
+          "time_last": 48983.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            695
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 694,
+          "n_quaternions": 695,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 48290.0,
+          "time_last": 48983.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            695
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 694,
+          "n_quaternions": 695,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 48290.0,
+          "time_last": 48983.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            695
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 694,
+          "n_quaternions": 695,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 48290.0,
+          "time_last": 48983.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            695
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 694,
+          "n_quaternions": 695,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 48290.0,
+          "time_last": 48983.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            695
+          ]
+        }
+      ],
+      "c3d_frames": 696,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.008129844442009926,
+          "max": 1.2419464588165283,
+          "median": -0.007328758016228676,
+          "range": 1.2500763032585382
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00244140625,
+          "max": 0.00152587890625,
+          "median": 0.0,
+          "range": 0.00396728515625
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.0018310546875,
+          "max": 0.00274658203125,
+          "median": 0.0,
+          "range": 0.00457763671875
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.0017547607421875,
+          "max": 0.00087738037109375,
+          "median": -0.0003814697265625,
+          "range": 0.00263214111328125
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 13,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 1115,
+          "n_quaternions": 1116,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 44610.0,
+          "time_last": 45727.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            1116
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 1111,
+          "n_quaternions": 1112,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 44610.0,
+          "time_last": 45727.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            1112
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 1115,
+          "n_quaternions": 1116,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 44610.0,
+          "time_last": 45727.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            1116
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 1115,
+          "n_quaternions": 1116,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 44610.0,
+          "time_last": 45727.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            1116
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 1117,
+          "n_quaternions": 1118,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 44610.0,
+          "time_last": 45727.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            1118
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 1117,
+          "n_quaternions": 1118,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 44610.0,
+          "time_last": 45727.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            1118
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 1115,
+          "n_quaternions": 1116,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 44610.0,
+          "time_last": 45727.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            1116
+          ]
+        }
+      ],
+      "c3d_frames": 970,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.008167991414666176,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.2501144502311945
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00213623046875,
+          "max": 0.00213623046875,
+          "median": 0.0,
+          "range": 0.0042724609375
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00274658203125,
+          "max": 0.00244140625,
+          "median": 0.0,
+          "range": 0.00518798828125
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.001983642578125,
+          "max": 0.001220703125,
+          "median": -0.0003814697265625,
+          "range": 0.003204345703125
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 15,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 49178.0,
+          "time_last": 50148.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 49178.0,
+          "time_last": 50148.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 49178.0,
+          "time_last": 50148.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 49178.0,
+          "time_last": 50148.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 49178.0,
+          "time_last": 50148.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 49178.0,
+          "time_last": 50148.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 971,
+          "n_quaternions": 972,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 49178.0,
+          "time_last": 50148.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            972
+          ]
+        }
+      ],
+      "c3d_frames": 973,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.008244285359978676,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.250190744176507
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.00579833984375,
+          "max": 0.00518798828125,
+          "median": 0.0,
+          "range": 0.010986328125
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00244140625,
+          "max": 0.00244140625,
+          "median": 0.0,
+          "range": 0.0048828125
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.0020599365234375,
+          "max": 0.0012969970703125,
+          "median": -0.00041961669921875,
+          "range": 0.00335693359375
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 16,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 868,
+          "n_quaternions": 869,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50239.0,
+          "time_last": 51155.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            869
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 812,
+          "n_quaternions": 813,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50239.0,
+          "time_last": 51155.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            813
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 852,
+          "n_quaternions": 853,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50239.0,
+          "time_last": 51155.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            853
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 871,
+          "n_quaternions": 872,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50239.0,
+          "time_last": 51155.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            872
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 864,
+          "n_quaternions": 865,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50239.0,
+          "time_last": 51155.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            865
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 851,
+          "n_quaternions": 852,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50240.0,
+          "time_last": 51155.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            852
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 845,
+          "n_quaternions": 846,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50239.0,
+          "time_last": 51155.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            846
+          ]
+        }
+      ],
+      "c3d_frames": 630,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.008511314168572426,
+          "max": 1.2419464588165283,
+          "median": -0.007328758016228676,
+          "range": 1.2504577729851007
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.003662109375,
+          "max": 0.00396728515625,
+          "median": 0.0,
+          "range": 0.00762939453125
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00244140625,
+          "max": 0.0018310546875,
+          "median": 0.0,
+          "range": 0.0042724609375
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.00194549560546875,
+          "max": 0.00110626220703125,
+          "median": -0.0003814697265625,
+          "range": 0.0030517578125
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    },
+    {
+      "subject": 17,
+      "trial": "l_comf_01",
+      "sensors": [
+        {
+          "sensor": "B42D48",
+          "n_clock": 733,
+          "n_quaternions": 734,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50298.0,
+          "time_last": 51030.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            734
+          ]
+        },
+        {
+          "sensor": "B42D4D",
+          "n_clock": 732,
+          "n_quaternions": 733,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50298.0,
+          "time_last": 51029.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            733
+          ]
+        },
+        {
+          "sensor": "B42D51",
+          "n_clock": 733,
+          "n_quaternions": 734,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50298.0,
+          "time_last": 51030.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            734
+          ]
+        },
+        {
+          "sensor": "B42D53",
+          "n_clock": 733,
+          "n_quaternions": 734,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50298.0,
+          "time_last": 51030.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            734
+          ]
+        },
+        {
+          "sensor": "B42DA2",
+          "n_clock": 733,
+          "n_quaternions": 734,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50298.0,
+          "time_last": 51030.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            734
+          ]
+        },
+        {
+          "sensor": "B42DA3",
+          "n_clock": 732,
+          "n_quaternions": 733,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50298.0,
+          "time_last": 51029.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            733
+          ]
+        },
+        {
+          "sensor": "B42DAE",
+          "n_clock": 733,
+          "n_quaternions": 734,
+          "clock_minus_quaternion_count": -1,
+          "time_first": 50298.0,
+          "time_last": 51030.0,
+          "nonpositive_clock_steps": 0,
+          "sdi_all_zero": false,
+          "rotation_shape": [
+            3,
+            3,
+            734
+          ]
+        }
+      ],
+      "c3d_frames": 735,
+      "point_rate_hz": 100.0,
+      "analog_rate_hz": 1000.0,
+      "analog_candidates": [
+        {
+          "label": "Electric Potential.A",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.B",
+          "min": 1.2499618530273438,
+          "max": 1.2499618530273438,
+          "median": 1.2499618530273438,
+          "range": 0.0
+        },
+        {
+          "label": "Electric Potential.StartStop",
+          "min": -0.008320579305291176,
+          "max": 1.2419464588165283,
+          "median": -0.007366904988884926,
+          "range": 1.2502670381218195
+        },
+        {
+          "label": "Voltage.Right",
+          "min": -0.0067138671875,
+          "max": 0.006103515625,
+          "median": 0.0,
+          "range": 0.0128173828125
+        },
+        {
+          "label": "Voltage.Left",
+          "min": -0.00244140625,
+          "max": 0.00213623046875,
+          "median": 0.0,
+          "range": 0.00457763671875
+        },
+        {
+          "label": "Electric Potential.EEGSync",
+          "min": -0.0025177001953125,
+          "max": 0.0011444091796875,
+          "median": -0.0003814697265625,
+          "range": 0.003662109375
+        }
+      ],
+      "optical_processing_parameter_count": 138,
+      "optical_processing_has_sara": true,
+      "imu_calibration_named_processing_fields": []
+    }
+  ],
+  "pilot_sensor_streams": 105,
+  "pilot_streams_with_length_mismatch": 105,
+  "admitted_evaluation_trials": 0,
+  "conclusion": "Local files provide optical calibration and candidate analog synchronization channels. Their relationship to camera clip origins and IMU clocks is unverified. No implicit truncation, time shift or held-out calibration is permitted.",
+  "source_sha256": {
+    "scripts\\m9_local_metadata_probe.py": "ff5e5306bdf943cbf2d60c62a73c49f2465e03fd2f9b2d63385707f7544dbc52",
+    "data\\external\\kuopio-gait\\readme.txt": "aae0c0dfa7209d96b7044013c42cc69f0166f7aa8a62e7ac7c5824a3e28f07b8",
+    "data\\external\\kuopio-gait\\OpenPose_to_keypoint_table.m": "73f1a8caa6ae28e7ec76292edc3fedc1058bf58e097a34f0de3d06da56f34382"
+  }
+}

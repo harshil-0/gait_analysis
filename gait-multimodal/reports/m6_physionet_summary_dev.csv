@@ -1,0 +1,5 @@
+event,alignment,n_det,n_ref,bias_ms,sd_ms,mae_ms,f1_50ms,f1_100ms,precision_50,recall_50,group
+HS,aligned,5054,4939,1.736,37.085,19.637,0.867,0.946,0.857,0.877,development
+HS,recorded,5054,4939,37.769,45.082,45.012,0.549,0.755,0.543,0.555,development
+TO,aligned,5054,4939,-50.563,42.153,56.111,0.436,0.898,0.431,0.441,development
+TO,recorded,5054,4939,-15.647,48.961,36.352,0.632,0.802,0.624,0.639,development

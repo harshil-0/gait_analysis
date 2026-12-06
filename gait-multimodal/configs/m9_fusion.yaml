@@ -1,0 +1,15 @@
+# Starting implementation settings, not tuned or validated on real joint angles.
+fusion:
+  tau_s: 0.5                   # plan equation 33 starting time constant
+  max_camera_age_s: 0.12      # stale camera samples become missing
+  max_imu_gap_s: 0.10         # never integrate across longer IMU intervals
+  max_coast_s: 0.50           # bound gyro-only propagation without correction
+  calibration_verified: false
+  synchronization_verified: false
+audit:
+  kuopio_root: data/external/kuopio-gait/extracted
+  evidence_manifest: data/processed/m9_pairing_manifest.csv
+  reports_dir: reports
+# An evidence manifest must identify per-trial clock mapping, sensor-to-segment
+# calibration, a common joint-angle definition and an independent reference.
+# Do not set the two verification flags merely to bypass the audit.

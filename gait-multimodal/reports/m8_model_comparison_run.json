@@ -1,0 +1,111 @@
+{
+  "input_hashes": {
+    "m7_participant_features.csv": "e86e8189ef1cd4e37c45b7093f7e16ec038540155bfc6f6ae30c02eb5fc87945",
+    "m8_predictions.csv": "0319b295439ffc3274f62c66faabdc25832b2a03f7925ce589ec09faa9fff751"
+  },
+  "code_hashes": {
+    "dataset.py": "211f2cc93075a1b8ffe580fb4246d89f88b3ece99ae5733eb699afefa2478260",
+    "evaluate.py": "2043f1312044af2cd142d0d44c869368c3ebd22787bf7692baea2cfe757e36d6",
+    "train.py": "b63150a0557744a54309ca1eb6e789fac2964258adee0c08f62235fb2da55d87"
+  },
+  "script_sha256": "21c831a07e3c6f75fac2408f30b58834a7ca5b3bde2c827c1fd2f2aed574430a",
+  "outputs": {
+    "m8_model_comparison_metrics.csv": "7df16619822be7af044d99dfc4d4971df778074ed302e912a4b957d5f36a5a6d",
+    "m8_model_comparison_deltas.csv": "2506abf131be47b8b9a04d1f776f803452cc02780f63c896195f8f2054b755a9",
+    "m8_model_comparison_predictions.csv": "65061e15bfd20f94ffcf60ce6762bcef6b8bab53db32ff37500c76220e1e09fa",
+    "m8_model_comparison_tuning.csv": "392c72b9b841b855d8c423cdf9365b1cd8b37fc7709fe67633bb7f242accffc3",
+    "figures/m8_model_comparison.png": "2739b5dfc090f3d24ce9843b7f12f260d0cc84344adf99bd65b65b00fdd42f62"
+  },
+  "versions": {
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "inner_folds": 3,
+  "inner_seed": 82,
+  "fixed": {
+    "XGBoost": {
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "learning_rate": 0.05,
+      "min_child_weight": 2.0,
+      "reg_lambda": 5.0,
+      "n_jobs": 1,
+      "random_state": 83
+    },
+    "Small MLP": {
+      "activation": "tanh",
+      "solver": "lbfgs",
+      "max_iter": 1500,
+      "max_fun": 20000,
+      "random_state": 83
+    }
+  },
+  "search": {
+    "XGBoost": [
+      {
+        "max_depth": 1,
+        "n_estimators": 64
+      },
+      {
+        "max_depth": 1,
+        "n_estimators": 144
+      },
+      {
+        "max_depth": 2,
+        "n_estimators": 64
+      },
+      {
+        "max_depth": 2,
+        "n_estimators": 144
+      }
+    ],
+    "Small MLP": [
+      {
+        "hidden_layer_sizes": [
+          4
+        ],
+        "alpha": 5.0
+      },
+      {
+        "hidden_layer_sizes": [
+          4
+        ],
+        "alpha": 1.0
+      },
+      {
+        "hidden_layer_sizes": [
+          8
+        ],
+        "alpha": 5.0
+      },
+      {
+        "hidden_layer_sizes": [
+          8
+        ],
+        "alpha": 1.0
+      }
+    ]
+  },
+  "search_metric": "mean ROC AUC across inner folds",
+  "features": [
+    "com_speed_m_s",
+    "hip_rom_deg",
+    "knee_rom_deg",
+    "ankle_rom_deg",
+    "knee_swing_peak_deg",
+    "knee_at_contact_deg",
+    "stride_time_s",
+    "stance_pct",
+    "knee_swing_peak_deg_abs_side_difference",
+    "knee_rom_deg_abs_side_difference",
+    "stride_time_s_abs_side_difference",
+    "stance_pct_abs_side_difference"
+  ],
+  "threshold": 0.5,
+  "bootstrap_resamples": 4000,
+  "bootstrap_seed": 81,
+  "convergence_warnings": 0
+}

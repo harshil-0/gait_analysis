@@ -1,0 +1,14 @@
+# Orbbec Femto Bolt (same camera family as the base paper, Chang et al. 2026)
+# NOTE: fill in real intrinsics from device calibration before metric 3-D lifting.
+camera:
+  model: orbbec_femto_bolt
+  depth_mode: NFOV_UNBINNED   # 640x576 @ 30 fps (paper's setting)
+  depth_resolution: [640, 576]
+  rgb_resolution: [3840, 2160]
+  fps: 30
+  intrinsics:                 # PLACEHOLDER — read from SDK calibration
+    fx: 504.0
+    fy: 504.0
+    cx: 320.0
+    cy: 288.0
+  depth_units_mm: 1.0

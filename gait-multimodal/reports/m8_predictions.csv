@@ -1,0 +1,2009 @@
+participant_id,group,actual,score,predicted,panel,model
+able_Sub01,able,0,0.5,0,primary,Majority
+able_Sub02,able,0,0.5,0,primary,Majority
+able_Sub03,able,0,0.5,0,primary,Majority
+able_Sub04,able,0,0.5,0,primary,Majority
+able_Sub05,able,0,0.5,0,primary,Majority
+able_Sub06,able,0,0.5,0,primary,Majority
+able_Sub07,able,0,0.5,0,primary,Majority
+able_Sub08,able,0,0.5,0,primary,Majority
+able_Sub09,able,0,0.5,0,primary,Majority
+able_Sub10,able,0,0.5,0,primary,Majority
+able_Sub100,able,0,0.5,0,primary,Majority
+able_Sub101,able,0,0.5,0,primary,Majority
+able_Sub102,able,0,0.5,0,primary,Majority
+able_Sub103,able,0,0.5,0,primary,Majority
+able_Sub104,able,0,0.5,0,primary,Majority
+able_Sub105,able,0,0.5,0,primary,Majority
+able_Sub106,able,0,0.5,0,primary,Majority
+able_Sub107,able,0,0.5,0,primary,Majority
+able_Sub108,able,0,0.5,0,primary,Majority
+able_Sub109,able,0,0.5,0,primary,Majority
+able_Sub11,able,0,0.5,0,primary,Majority
+able_Sub110,able,0,0.5,0,primary,Majority
+able_Sub111,able,0,0.5,0,primary,Majority
+able_Sub112,able,0,0.5,0,primary,Majority
+able_Sub113,able,0,0.5,0,primary,Majority
+able_Sub114,able,0,0.5,0,primary,Majority
+able_Sub115,able,0,0.5,0,primary,Majority
+able_Sub117,able,0,0.5,0,primary,Majority
+able_Sub118,able,0,0.5,0,primary,Majority
+able_Sub119,able,0,0.5,0,primary,Majority
+able_Sub12,able,0,0.5,0,primary,Majority
+able_Sub120,able,0,0.5,0,primary,Majority
+able_Sub121,able,0,0.5,0,primary,Majority
+able_Sub122,able,0,0.5,0,primary,Majority
+able_Sub123,able,0,0.5,0,primary,Majority
+able_Sub124,able,0,0.5,0,primary,Majority
+able_Sub125,able,0,0.5,0,primary,Majority
+able_Sub126,able,0,0.5,0,primary,Majority
+able_Sub127,able,0,0.5,0,primary,Majority
+able_Sub128,able,0,0.5,0,primary,Majority
+able_Sub129,able,0,0.5,0,primary,Majority
+able_Sub13,able,0,0.5,0,primary,Majority
+able_Sub130,able,0,0.5,0,primary,Majority
+able_Sub131,able,0,0.5,0,primary,Majority
+able_Sub132,able,0,0.5,0,primary,Majority
+able_Sub133,able,0,0.5,0,primary,Majority
+able_Sub134,able,0,0.5,0,primary,Majority
+able_Sub135,able,0,0.5,0,primary,Majority
+able_Sub136,able,0,0.5,0,primary,Majority
+able_Sub137,able,0,0.5,0,primary,Majority
+able_Sub138,able,0,0.5,0,primary,Majority
+able_Sub14,able,0,0.5,0,primary,Majority
+able_Sub15,able,0,0.5,0,primary,Majority
+able_Sub16,able,0,0.5,0,primary,Majority
+able_Sub17,able,0,0.5,0,primary,Majority
+able_Sub18,able,0,0.5,0,primary,Majority
+able_Sub19,able,0,0.5,0,primary,Majority
+able_Sub20,able,0,0.5,0,primary,Majority
+able_Sub21,able,0,0.5,0,primary,Majority
+able_Sub22,able,0,0.5,0,primary,Majority
+able_Sub23,able,0,0.5,0,primary,Majority
+able_Sub24,able,0,0.5,0,primary,Majority
+able_Sub25,able,0,0.5,0,primary,Majority
+able_Sub26,able,0,0.5,0,primary,Majority
+able_Sub27,able,0,0.5,0,primary,Majority
+able_Sub28,able,0,0.5,0,primary,Majority
+able_Sub29,able,0,0.5,0,primary,Majority
+able_Sub30,able,0,0.5,0,primary,Majority
+able_Sub31,able,0,0.5,0,primary,Majority
+able_Sub32,able,0,0.5,0,primary,Majority
+able_Sub33,able,0,0.5,0,primary,Majority
+able_Sub34,able,0,0.5,0,primary,Majority
+able_Sub35,able,0,0.5,0,primary,Majority
+able_Sub36,able,0,0.5,0,primary,Majority
+able_Sub37,able,0,0.5,0,primary,Majority
+able_Sub38,able,0,0.5,0,primary,Majority
+able_Sub39,able,0,0.5,0,primary,Majority
+able_Sub40,able,0,0.5,0,primary,Majority
+able_Sub41,able,0,0.5,0,primary,Majority
+able_Sub42,able,0,0.5,0,primary,Majority
+able_Sub43,able,0,0.5,0,primary,Majority
+able_Sub44,able,0,0.5,0,primary,Majority
+able_Sub45,able,0,0.5,0,primary,Majority
+able_Sub46,able,0,0.5,0,primary,Majority
+able_Sub47,able,0,0.5,0,primary,Majority
+able_Sub48,able,0,0.5,0,primary,Majority
+able_Sub49,able,0,0.5,0,primary,Majority
+able_Sub50,able,0,0.5,0,primary,Majority
+able_Sub51,able,0,0.5,0,primary,Majority
+able_Sub52,able,0,0.5,0,primary,Majority
+able_Sub53,able,0,0.5,0,primary,Majority
+able_Sub54,able,0,0.5,0,primary,Majority
+able_Sub55,able,0,0.5,0,primary,Majority
+able_Sub56,able,0,0.5,0,primary,Majority
+able_Sub57,able,0,0.5,0,primary,Majority
+able_Sub58,able,0,0.5,0,primary,Majority
+able_Sub59,able,0,0.5,0,primary,Majority
+able_Sub60,able,0,0.5,0,primary,Majority
+able_Sub61,able,0,0.5,0,primary,Majority
+able_Sub62,able,0,0.5,0,primary,Majority
+able_Sub63,able,0,0.5,0,primary,Majority
+able_Sub64,able,0,0.5,0,primary,Majority
+able_Sub65,able,0,0.5,0,primary,Majority
+able_Sub66,able,0,0.5,0,primary,Majority
+able_Sub67,able,0,0.5,0,primary,Majority
+able_Sub68,able,0,0.5,0,primary,Majority
+able_Sub69,able,0,0.5,0,primary,Majority
+able_Sub70,able,0,0.5,0,primary,Majority
+able_Sub71,able,0,0.5,0,primary,Majority
+able_Sub72,able,0,0.5,0,primary,Majority
+able_Sub73,able,0,0.5,0,primary,Majority
+able_Sub74,able,0,0.5,0,primary,Majority
+able_Sub75,able,0,0.5,0,primary,Majority
+able_Sub76,able,0,0.5,0,primary,Majority
+able_Sub77,able,0,0.5,0,primary,Majority
+able_Sub78,able,0,0.5,0,primary,Majority
+able_Sub79,able,0,0.5,0,primary,Majority
+able_Sub80,able,0,0.5,0,primary,Majority
+able_Sub81,able,0,0.5,0,primary,Majority
+able_Sub82,able,0,0.5,0,primary,Majority
+able_Sub83,able,0,0.5,0,primary,Majority
+able_Sub84,able,0,0.5,0,primary,Majority
+able_Sub85,able,0,0.5,0,primary,Majority
+able_Sub86,able,0,0.5,0,primary,Majority
+able_Sub87,able,0,0.5,0,primary,Majority
+able_Sub88,able,0,0.5,0,primary,Majority
+able_Sub89,able,0,0.5,0,primary,Majority
+able_Sub90,able,0,0.5,0,primary,Majority
+able_Sub91,able,0,0.5,0,primary,Majority
+able_Sub92,able,0,0.5,0,primary,Majority
+able_Sub93,able,0,0.5,0,primary,Majority
+able_Sub94,able,0,0.5,0,primary,Majority
+able_Sub95,able,0,0.5,0,primary,Majority
+able_Sub96,able,0,0.5,0,primary,Majority
+able_Sub97,able,0,0.5,0,primary,Majority
+able_Sub98,able,0,0.5,0,primary,Majority
+able_Sub99,able,0,0.5,0,primary,Majority
+stroke_Sub01,stroke,1,0.5,0,primary,Majority
+stroke_Sub02,stroke,1,0.5,0,primary,Majority
+stroke_Sub03,stroke,1,0.5,0,primary,Majority
+stroke_Sub04,stroke,1,0.5,0,primary,Majority
+stroke_Sub05,stroke,1,0.5,0,primary,Majority
+stroke_Sub06,stroke,1,0.5,0,primary,Majority
+stroke_Sub07,stroke,1,0.5,0,primary,Majority
+stroke_Sub08,stroke,1,0.5,0,primary,Majority
+stroke_Sub09,stroke,1,0.5,0,primary,Majority
+stroke_Sub10,stroke,1,0.5,0,primary,Majority
+stroke_Sub11,stroke,1,0.5,0,primary,Majority
+stroke_Sub12,stroke,1,0.5,0,primary,Majority
+stroke_Sub13,stroke,1,0.5,0,primary,Majority
+stroke_Sub14,stroke,1,0.5,0,primary,Majority
+stroke_Sub15,stroke,1,0.5,0,primary,Majority
+stroke_Sub16,stroke,1,0.5,0,primary,Majority
+stroke_Sub17,stroke,1,0.5,0,primary,Majority
+stroke_Sub18,stroke,1,0.5,0,primary,Majority
+stroke_Sub19,stroke,1,0.5,0,primary,Majority
+stroke_Sub20,stroke,1,0.5,0,primary,Majority
+stroke_Sub21,stroke,1,0.5,0,primary,Majority
+stroke_Sub22,stroke,1,0.5,0,primary,Majority
+stroke_Sub23,stroke,1,0.5,0,primary,Majority
+stroke_Sub24,stroke,1,0.5,0,primary,Majority
+stroke_Sub25,stroke,1,0.5,0,primary,Majority
+stroke_Sub26,stroke,1,0.5,0,primary,Majority
+stroke_Sub27,stroke,1,0.5,0,primary,Majority
+stroke_Sub28,stroke,1,0.5,0,primary,Majority
+stroke_Sub29,stroke,1,0.5,0,primary,Majority
+stroke_Sub30,stroke,1,0.5,0,primary,Majority
+stroke_Sub31,stroke,1,0.5,0,primary,Majority
+stroke_Sub32,stroke,1,0.5,0,primary,Majority
+stroke_Sub33,stroke,1,0.5,0,primary,Majority
+stroke_Sub34,stroke,1,0.5,0,primary,Majority
+stroke_Sub35,stroke,1,0.5,0,primary,Majority
+stroke_Sub36,stroke,1,0.5,0,primary,Majority
+stroke_Sub37,stroke,1,0.5,0,primary,Majority
+stroke_Sub38,stroke,1,0.5,0,primary,Majority
+stroke_Sub39,stroke,1,0.5,0,primary,Majority
+stroke_Sub40,stroke,1,0.5,0,primary,Majority
+stroke_Sub41,stroke,1,0.5,0,primary,Majority
+stroke_Sub42,stroke,1,0.5,0,primary,Majority
+stroke_Sub43,stroke,1,0.5,0,primary,Majority
+stroke_Sub44,stroke,1,0.5,0,primary,Majority
+stroke_Sub45,stroke,1,0.5,0,primary,Majority
+stroke_Sub46,stroke,1,0.5,0,primary,Majority
+stroke_Sub47,stroke,1,0.5,0,primary,Majority
+stroke_Sub48,stroke,1,0.5,0,primary,Majority
+stroke_Sub49,stroke,1,0.5,0,primary,Majority
+stroke_Sub50,stroke,1,0.5,0,primary,Majority
+able_Sub01,able,0,0.235607109924,0,primary,Speed
+able_Sub02,able,0,0.517193055685,1,primary,Speed
+able_Sub03,able,0,0.599210777668,1,primary,Speed
+able_Sub04,able,0,0.206977383472,0,primary,Speed
+able_Sub05,able,0,0.735794167998,1,primary,Speed
+able_Sub06,able,0,0.040034724804,0,primary,Speed
+able_Sub07,able,0,0.114626730902,0,primary,Speed
+able_Sub08,able,0,0.117586047044,0,primary,Speed
+able_Sub09,able,0,0.185597772796,0,primary,Speed
+able_Sub10,able,0,0.223995265275,0,primary,Speed
+able_Sub100,able,0,0.0309986778219,0,primary,Speed
+able_Sub101,able,0,0.0418855109758,0,primary,Speed
+able_Sub102,able,0,0.231227918212,0,primary,Speed
+able_Sub103,able,0,0.321678088561,0,primary,Speed
+able_Sub104,able,0,0.00874520793752,0,primary,Speed
+able_Sub105,able,0,0.383019296561,0,primary,Speed
+able_Sub106,able,0,0.0627966592621,0,primary,Speed
+able_Sub107,able,0,0.0663077252322,0,primary,Speed
+able_Sub108,able,0,0.0252171487916,0,primary,Speed
+able_Sub109,able,0,0.0753820031557,0,primary,Speed
+able_Sub11,able,0,0.140662280864,0,primary,Speed
+able_Sub110,able,0,0.099396465782,0,primary,Speed
+able_Sub111,able,0,0.0297896537152,0,primary,Speed
+able_Sub112,able,0,0.103817515351,0,primary,Speed
+able_Sub113,able,0,0.0964014934556,0,primary,Speed
+able_Sub114,able,0,0.156581005405,0,primary,Speed
+able_Sub115,able,0,0.290588338397,0,primary,Speed
+able_Sub117,able,0,0.0686376192029,0,primary,Speed
+able_Sub118,able,0,0.282369333096,0,primary,Speed
+able_Sub119,able,0,0.0920484536452,0,primary,Speed
+able_Sub12,able,0,0.143627778046,0,primary,Speed
+able_Sub120,able,0,0.0491493153108,0,primary,Speed
+able_Sub121,able,0,0.0650884948103,0,primary,Speed
+able_Sub122,able,0,0.119644815568,0,primary,Speed
+able_Sub123,able,0,0.247661429997,0,primary,Speed
+able_Sub124,able,0,0.165822885145,0,primary,Speed
+able_Sub125,able,0,0.0224543852472,0,primary,Speed
+able_Sub126,able,0,0.0157324488848,0,primary,Speed
+able_Sub127,able,0,0.0495031090216,0,primary,Speed
+able_Sub128,able,0,0.000901694558905,0,primary,Speed
+able_Sub129,able,0,0.273553723759,0,primary,Speed
+able_Sub13,able,0,0.235691536769,0,primary,Speed
+able_Sub130,able,0,0.0515683402531,0,primary,Speed
+able_Sub131,able,0,0.0903719680913,0,primary,Speed
+able_Sub132,able,0,0.000888321967351,0,primary,Speed
+able_Sub133,able,0,0.086796294061,0,primary,Speed
+able_Sub134,able,0,0.0173914861082,0,primary,Speed
+able_Sub135,able,0,0.109835216441,0,primary,Speed
+able_Sub136,able,0,0.0248539653911,0,primary,Speed
+able_Sub137,able,0,0.0218013491181,0,primary,Speed
+able_Sub138,able,0,0.139441329014,0,primary,Speed
+able_Sub14,able,0,0.117503685629,0,primary,Speed
+able_Sub15,able,0,0.276285148974,0,primary,Speed
+able_Sub16,able,0,0.116638812195,0,primary,Speed
+able_Sub17,able,0,0.171351528617,0,primary,Speed
+able_Sub18,able,0,0.139585015506,0,primary,Speed
+able_Sub19,able,0,0.296514446261,0,primary,Speed
+able_Sub20,able,0,0.397846435363,0,primary,Speed
+able_Sub21,able,0,0.222008417235,0,primary,Speed
+able_Sub22,able,0,0.371394019205,0,primary,Speed
+able_Sub23,able,0,0.313409218321,0,primary,Speed
+able_Sub24,able,0,0.0923928946509,0,primary,Speed
+able_Sub25,able,0,0.12875113877,0,primary,Speed
+able_Sub26,able,0,0.0395082201559,0,primary,Speed
+able_Sub27,able,0,0.697139638901,1,primary,Speed
+able_Sub28,able,0,0.177412569852,0,primary,Speed
+able_Sub29,able,0,0.0774874472711,0,primary,Speed
+able_Sub30,able,0,0.0162762320274,0,primary,Speed
+able_Sub31,able,0,0.0176926946425,0,primary,Speed
+able_Sub32,able,0,0.216801237175,0,primary,Speed
+able_Sub33,able,0,0.0129961678289,0,primary,Speed
+able_Sub34,able,0,0.0848907651623,0,primary,Speed
+able_Sub35,able,0,0.0323191842717,0,primary,Speed
+able_Sub36,able,0,0.134460816585,0,primary,Speed
+able_Sub37,able,0,0.05182859955,0,primary,Speed
+able_Sub38,able,0,0.0853847637318,0,primary,Speed
+able_Sub39,able,0,0.251906432403,0,primary,Speed
+able_Sub40,able,0,0.0994527901449,0,primary,Speed
+able_Sub41,able,0,0.0513230032633,0,primary,Speed
+able_Sub42,able,0,0.383558171646,0,primary,Speed
+able_Sub43,able,0,0.0126824594963,0,primary,Speed
+able_Sub44,able,0,0.13678418412,0,primary,Speed
+able_Sub45,able,0,0.0165340709342,0,primary,Speed
+able_Sub46,able,0,0.0457686373042,0,primary,Speed
+able_Sub47,able,0,0.102526488024,0,primary,Speed
+able_Sub48,able,0,0.167350572683,0,primary,Speed
+able_Sub49,able,0,0.177389935224,0,primary,Speed
+able_Sub50,able,0,0.343515028223,0,primary,Speed
+able_Sub51,able,0,0.0127270165729,0,primary,Speed
+able_Sub52,able,0,0.275548518338,0,primary,Speed
+able_Sub53,able,0,0.00475051738696,0,primary,Speed
+able_Sub54,able,0,0.0057316689553,0,primary,Speed
+able_Sub55,able,0,0.252099466416,0,primary,Speed
+able_Sub56,able,0,0.00946625607809,0,primary,Speed
+able_Sub57,able,0,0.0489202826473,0,primary,Speed
+able_Sub58,able,0,0.00982821895817,0,primary,Speed
+able_Sub59,able,0,0.217919917981,0,primary,Speed
+able_Sub60,able,0,0.00472076787222,0,primary,Speed
+able_Sub61,able,0,0.181127800352,0,primary,Speed
+able_Sub62,able,0,0.190201754431,0,primary,Speed
+able_Sub63,able,0,0.0071958546783,0,primary,Speed
+able_Sub64,able,0,0.019964302113,0,primary,Speed
+able_Sub65,able,0,0.0747907335518,0,primary,Speed
+able_Sub66,able,0,0.230039618416,0,primary,Speed
+able_Sub67,able,0,0.151533997955,0,primary,Speed
+able_Sub68,able,0,0.00340226959708,0,primary,Speed
+able_Sub69,able,0,0.0296219568614,0,primary,Speed
+able_Sub70,able,0,0.104692389082,0,primary,Speed
+able_Sub71,able,0,0.0272134734542,0,primary,Speed
+able_Sub72,able,0,0.0519120071758,0,primary,Speed
+able_Sub73,able,0,0.114916950042,0,primary,Speed
+able_Sub74,able,0,0.0839225932105,0,primary,Speed
+able_Sub75,able,0,0.225850205593,0,primary,Speed
+able_Sub76,able,0,0.0892960170887,0,primary,Speed
+able_Sub77,able,0,0.098658702059,0,primary,Speed
+able_Sub78,able,0,0.125039488948,0,primary,Speed
+able_Sub79,able,0,0.157969803405,0,primary,Speed
+able_Sub80,able,0,0.00352444354636,0,primary,Speed
+able_Sub81,able,0,0.12309487599,0,primary,Speed
+able_Sub82,able,0,0.00593595851445,0,primary,Speed
+able_Sub83,able,0,0.0305325509387,0,primary,Speed
+able_Sub84,able,0,0.137312223491,0,primary,Speed
+able_Sub85,able,0,0.0966091414761,0,primary,Speed
+able_Sub86,able,0,0.0162409895863,0,primary,Speed
+able_Sub87,able,0,0.0835080929766,0,primary,Speed
+able_Sub88,able,0,0.083620412628,0,primary,Speed
+able_Sub89,able,0,0.0120665713818,0,primary,Speed
+able_Sub90,able,0,0.268869795112,0,primary,Speed
+able_Sub91,able,0,0.0226858488556,0,primary,Speed
+able_Sub92,able,0,0.0912984592936,0,primary,Speed
+able_Sub93,able,0,0.107401088439,0,primary,Speed
+able_Sub94,able,0,0.113425532676,0,primary,Speed
+able_Sub95,able,0,0.0457745516145,0,primary,Speed
+able_Sub96,able,0,0.0734592056972,0,primary,Speed
+able_Sub97,able,0,0.0261346551635,0,primary,Speed
+able_Sub98,able,0,0.101674095042,0,primary,Speed
+able_Sub99,able,0,0.0356415517219,0,primary,Speed
+stroke_Sub01,stroke,1,0.996367267223,1,primary,Speed
+stroke_Sub02,stroke,1,0.498472276158,0,primary,Speed
+stroke_Sub03,stroke,1,0.998920612995,1,primary,Speed
+stroke_Sub04,stroke,1,0.896177885907,1,primary,Speed
+stroke_Sub05,stroke,1,0.998659783477,1,primary,Speed
+stroke_Sub06,stroke,1,0.586436941881,1,primary,Speed
+stroke_Sub07,stroke,1,0.990520151735,1,primary,Speed
+stroke_Sub08,stroke,1,0.972828306705,1,primary,Speed
+stroke_Sub09,stroke,1,0.920376476816,1,primary,Speed
+stroke_Sub10,stroke,1,0.996865069934,1,primary,Speed
+stroke_Sub11,stroke,1,0.996645947089,1,primary,Speed
+stroke_Sub12,stroke,1,0.588005837439,1,primary,Speed
+stroke_Sub13,stroke,1,0.988962110445,1,primary,Speed
+stroke_Sub14,stroke,1,0.922662747384,1,primary,Speed
+stroke_Sub15,stroke,1,0.985674214152,1,primary,Speed
+stroke_Sub16,stroke,1,0.0137381070305,0,primary,Speed
+stroke_Sub17,stroke,1,0.530409800514,1,primary,Speed
+stroke_Sub18,stroke,1,0.992391327886,1,primary,Speed
+stroke_Sub19,stroke,1,0.996161322494,1,primary,Speed
+stroke_Sub20,stroke,1,0.998086697299,1,primary,Speed
+stroke_Sub21,stroke,1,0.992051830437,1,primary,Speed
+stroke_Sub22,stroke,1,0.981750184506,1,primary,Speed
+stroke_Sub23,stroke,1,0.898743201439,1,primary,Speed
+stroke_Sub24,stroke,1,0.992875878013,1,primary,Speed
+stroke_Sub25,stroke,1,0.998924526081,1,primary,Speed
+stroke_Sub26,stroke,1,0.993213162675,1,primary,Speed
+stroke_Sub27,stroke,1,0.784154006321,1,primary,Speed
+stroke_Sub28,stroke,1,0.99756839503,1,primary,Speed
+stroke_Sub29,stroke,1,0.949561199217,1,primary,Speed
+stroke_Sub30,stroke,1,0.982900514401,1,primary,Speed
+stroke_Sub31,stroke,1,0.993457553801,1,primary,Speed
+stroke_Sub32,stroke,1,0.967241621873,1,primary,Speed
+stroke_Sub33,stroke,1,0.997276051736,1,primary,Speed
+stroke_Sub34,stroke,1,0.997280533239,1,primary,Speed
+stroke_Sub35,stroke,1,0.867454746981,1,primary,Speed
+stroke_Sub36,stroke,1,0.997170228343,1,primary,Speed
+stroke_Sub37,stroke,1,0.984325241056,1,primary,Speed
+stroke_Sub38,stroke,1,0.703491088723,1,primary,Speed
+stroke_Sub39,stroke,1,0.141859908072,0,primary,Speed
+stroke_Sub40,stroke,1,0.996838962961,1,primary,Speed
+stroke_Sub41,stroke,1,0.997964897468,1,primary,Speed
+stroke_Sub42,stroke,1,0.996430629679,1,primary,Speed
+stroke_Sub43,stroke,1,0.997226564672,1,primary,Speed
+stroke_Sub44,stroke,1,0.095914947535,0,primary,Speed
+stroke_Sub45,stroke,1,0.854994115198,1,primary,Speed
+stroke_Sub46,stroke,1,0.993438804942,1,primary,Speed
+stroke_Sub47,stroke,1,0.960214977204,1,primary,Speed
+stroke_Sub48,stroke,1,0.992949531389,1,primary,Speed
+stroke_Sub49,stroke,1,0.716774481851,1,primary,Speed
+stroke_Sub50,stroke,1,0.674780272669,1,primary,Speed
+able_Sub01,able,0,0.0845039159944,0,primary,Motion and timing
+able_Sub02,able,0,0.277703043902,0,primary,Motion and timing
+able_Sub03,able,0,0.180278506097,0,primary,Motion and timing
+able_Sub04,able,0,0.44593005292,0,primary,Motion and timing
+able_Sub05,able,0,0.455714987639,0,primary,Motion and timing
+able_Sub06,able,0,0.094577572266,0,primary,Motion and timing
+able_Sub07,able,0,0.0166183005437,0,primary,Motion and timing
+able_Sub08,able,0,0.27533003961,0,primary,Motion and timing
+able_Sub09,able,0,0.322395366505,0,primary,Motion and timing
+able_Sub10,able,0,0.1506308122,0,primary,Motion and timing
+able_Sub100,able,0,0.00174574110274,0,primary,Motion and timing
+able_Sub101,able,0,0.0162261064705,0,primary,Motion and timing
+able_Sub102,able,0,0.031536931795,0,primary,Motion and timing
+able_Sub103,able,0,0.0500793454922,0,primary,Motion and timing
+able_Sub104,able,0,0.00714975876819,0,primary,Motion and timing
+able_Sub105,able,0,0.186152683686,0,primary,Motion and timing
+able_Sub106,able,0,0.0355522418473,0,primary,Motion and timing
+able_Sub107,able,0,0.0382454350894,0,primary,Motion and timing
+able_Sub108,able,0,0.00490034349455,0,primary,Motion and timing
+able_Sub109,able,0,0.00156955482668,0,primary,Motion and timing
+able_Sub11,able,0,0.064388610021,0,primary,Motion and timing
+able_Sub110,able,0,0.00910919318451,0,primary,Motion and timing
+able_Sub111,able,0,0.00691053749314,0,primary,Motion and timing
+able_Sub112,able,0,0.0296766886855,0,primary,Motion and timing
+able_Sub113,able,0,0.0140264205898,0,primary,Motion and timing
+able_Sub114,able,0,0.0504846017999,0,primary,Motion and timing
+able_Sub115,able,0,0.0039691861605,0,primary,Motion and timing
+able_Sub117,able,0,0.0109498897611,0,primary,Motion and timing
+able_Sub118,able,0,0.0412382055791,0,primary,Motion and timing
+able_Sub119,able,0,0.338311561439,0,primary,Motion and timing
+able_Sub12,able,0,0.110065110704,0,primary,Motion and timing
+able_Sub120,able,0,0.412319600201,0,primary,Motion and timing
+able_Sub121,able,0,0.147159214782,0,primary,Motion and timing
+able_Sub122,able,0,0.376538811562,0,primary,Motion and timing
+able_Sub123,able,0,0.22122316158,0,primary,Motion and timing
+able_Sub124,able,0,0.0806059602096,0,primary,Motion and timing
+able_Sub125,able,0,0.0142910376709,0,primary,Motion and timing
+able_Sub126,able,0,0.166600032628,0,primary,Motion and timing
+able_Sub127,able,0,0.0470833188829,0,primary,Motion and timing
+able_Sub128,able,0,0.0272984849674,0,primary,Motion and timing
+able_Sub129,able,0,0.344797912759,0,primary,Motion and timing
+able_Sub13,able,0,0.224785646935,0,primary,Motion and timing
+able_Sub130,able,0,0.205283931878,0,primary,Motion and timing
+able_Sub131,able,0,0.756702098954,1,primary,Motion and timing
+able_Sub132,able,0,0.00268931185906,0,primary,Motion and timing
+able_Sub133,able,0,0.257314160731,0,primary,Motion and timing
+able_Sub134,able,0,0.0198057826159,0,primary,Motion and timing
+able_Sub135,able,0,0.0360108396802,0,primary,Motion and timing
+able_Sub136,able,0,0.00563825311704,0,primary,Motion and timing
+able_Sub137,able,0,0.0195598425774,0,primary,Motion and timing
+able_Sub138,able,0,0.166890051505,0,primary,Motion and timing
+able_Sub14,able,0,0.0318397520471,0,primary,Motion and timing
+able_Sub15,able,0,0.018394761198,0,primary,Motion and timing
+able_Sub16,able,0,0.0172106408867,0,primary,Motion and timing
+able_Sub17,able,0,0.0156286220763,0,primary,Motion and timing
+able_Sub18,able,0,0.0874743654789,0,primary,Motion and timing
+able_Sub19,able,0,0.0224414345435,0,primary,Motion and timing
+able_Sub20,able,0,0.00296166934175,0,primary,Motion and timing
+able_Sub21,able,0,0.240438633763,0,primary,Motion and timing
+able_Sub22,able,0,0.452734696434,0,primary,Motion and timing
+able_Sub23,able,0,0.0204734165282,0,primary,Motion and timing
+able_Sub24,able,0,0.12106800773,0,primary,Motion and timing
+able_Sub25,able,0,0.00527586876548,0,primary,Motion and timing
+able_Sub26,able,0,0.0128593423118,0,primary,Motion and timing
+able_Sub27,able,0,0.324336510482,0,primary,Motion and timing
+able_Sub28,able,0,0.0341219315804,0,primary,Motion and timing
+able_Sub29,able,0,0.0988143905068,0,primary,Motion and timing
+able_Sub30,able,0,0.0056425764613,0,primary,Motion and timing
+able_Sub31,able,0,0.0313116100008,0,primary,Motion and timing
+able_Sub32,able,0,0.0305497909719,0,primary,Motion and timing
+able_Sub33,able,0,0.0500649971789,0,primary,Motion and timing
+able_Sub34,able,0,0.037047557664,0,primary,Motion and timing
+able_Sub35,able,0,0.000935911377762,0,primary,Motion and timing
+able_Sub36,able,0,0.0418117439954,0,primary,Motion and timing
+able_Sub37,able,0,0.00770220362863,0,primary,Motion and timing
+able_Sub38,able,0,0.0615523605366,0,primary,Motion and timing
+able_Sub39,able,0,0.000353985129672,0,primary,Motion and timing
+able_Sub40,able,0,0.315838684414,0,primary,Motion and timing
+able_Sub41,able,0,0.0100898229916,0,primary,Motion and timing
+able_Sub42,able,0,0.0327878392641,0,primary,Motion and timing
+able_Sub43,able,0,0.00636594305925,0,primary,Motion and timing
+able_Sub44,able,0,0.00142062001271,0,primary,Motion and timing
+able_Sub45,able,0,0.00765548471147,0,primary,Motion and timing
+able_Sub46,able,0,0.000441965468854,0,primary,Motion and timing
+able_Sub47,able,0,0.00428886760504,0,primary,Motion and timing
+able_Sub48,able,0,0.00508858307768,0,primary,Motion and timing
+able_Sub49,able,0,0.00543069715953,0,primary,Motion and timing
+able_Sub50,able,0,0.134650864113,0,primary,Motion and timing
+able_Sub51,able,0,0.00099992988817,0,primary,Motion and timing
+able_Sub52,able,0,0.00710726229592,0,primary,Motion and timing
+able_Sub53,able,0,0.00878203661445,0,primary,Motion and timing
+able_Sub54,able,0,0.00562680537517,0,primary,Motion and timing
+able_Sub55,able,0,0.0113424026011,0,primary,Motion and timing
+able_Sub56,able,0,0.00160817513157,0,primary,Motion and timing
+able_Sub57,able,0,0.00427021397303,0,primary,Motion and timing
+able_Sub58,able,0,0.0401351572335,0,primary,Motion and timing
+able_Sub59,able,0,0.0399086299937,0,primary,Motion and timing
+able_Sub60,able,0,0.045611435684,0,primary,Motion and timing
+able_Sub61,able,0,0.007231346239,0,primary,Motion and timing
+able_Sub62,able,0,0.00989322755907,0,primary,Motion and timing
+able_Sub63,able,0,0.00467102021341,0,primary,Motion and timing
+able_Sub64,able,0,0.0105412414334,0,primary,Motion and timing
+able_Sub65,able,0,0.00507471936314,0,primary,Motion and timing
+able_Sub66,able,0,0.12170326172,0,primary,Motion and timing
+able_Sub67,able,0,0.00140767822876,0,primary,Motion and timing
+able_Sub68,able,0,0.0187436662799,0,primary,Motion and timing
+able_Sub69,able,0,0.0260589684231,0,primary,Motion and timing
+able_Sub70,able,0,0.0231711267967,0,primary,Motion and timing
+able_Sub71,able,0,0.0461734211735,0,primary,Motion and timing
+able_Sub72,able,0,0.0275958886343,0,primary,Motion and timing
+able_Sub73,able,0,0.0114358904952,0,primary,Motion and timing
+able_Sub74,able,0,0.00795213966084,0,primary,Motion and timing
+able_Sub75,able,0,0.00322540983788,0,primary,Motion and timing
+able_Sub76,able,0,0.0109245201789,0,primary,Motion and timing
+able_Sub77,able,0,0.00886146675354,0,primary,Motion and timing
+able_Sub78,able,0,0.00431616192026,0,primary,Motion and timing
+able_Sub79,able,0,0.03034144977,0,primary,Motion and timing
+able_Sub80,able,0,0.0684472535538,0,primary,Motion and timing
+able_Sub81,able,0,0.0343738871819,0,primary,Motion and timing
+able_Sub82,able,0,0.00309235053878,0,primary,Motion and timing
+able_Sub83,able,0,0.0241248211034,0,primary,Motion and timing
+able_Sub84,able,0,0.00501877776062,0,primary,Motion and timing
+able_Sub85,able,0,0.0364283602641,0,primary,Motion and timing
+able_Sub86,able,0,0.00388699411782,0,primary,Motion and timing
+able_Sub87,able,0,0.00614975898539,0,primary,Motion and timing
+able_Sub88,able,0,0.687790633152,1,primary,Motion and timing
+able_Sub89,able,0,0.0275747648022,0,primary,Motion and timing
+able_Sub90,able,0,0.00943129464117,0,primary,Motion and timing
+able_Sub91,able,0,0.0369203102259,0,primary,Motion and timing
+able_Sub92,able,0,0.0106862538845,0,primary,Motion and timing
+able_Sub93,able,0,0.0397971112154,0,primary,Motion and timing
+able_Sub94,able,0,0.00874950775285,0,primary,Motion and timing
+able_Sub95,able,0,0.000878708076981,0,primary,Motion and timing
+able_Sub96,able,0,0.000811316946803,0,primary,Motion and timing
+able_Sub97,able,0,0.0155912997908,0,primary,Motion and timing
+able_Sub98,able,0,0.00158150592191,0,primary,Motion and timing
+able_Sub99,able,0,0.0182536148887,0,primary,Motion and timing
+stroke_Sub01,stroke,1,0.999999995861,1,primary,Motion and timing
+stroke_Sub02,stroke,1,0.426676831574,0,primary,Motion and timing
+stroke_Sub03,stroke,1,0.999999999994,1,primary,Motion and timing
+stroke_Sub04,stroke,1,0.998524053431,1,primary,Motion and timing
+stroke_Sub05,stroke,1,0.999999998944,1,primary,Motion and timing
+stroke_Sub06,stroke,1,0.908791384658,1,primary,Motion and timing
+stroke_Sub07,stroke,1,0.999143657403,1,primary,Motion and timing
+stroke_Sub08,stroke,1,0.983330193425,1,primary,Motion and timing
+stroke_Sub09,stroke,1,0.758329494092,1,primary,Motion and timing
+stroke_Sub10,stroke,1,0.999969335154,1,primary,Motion and timing
+stroke_Sub11,stroke,1,0.999937473515,1,primary,Motion and timing
+stroke_Sub12,stroke,1,0.284455297918,0,primary,Motion and timing
+stroke_Sub13,stroke,1,0.999991674478,1,primary,Motion and timing
+stroke_Sub14,stroke,1,0.955599786039,1,primary,Motion and timing
+stroke_Sub15,stroke,1,0.973978846074,1,primary,Motion and timing
+stroke_Sub16,stroke,1,0.222751969624,0,primary,Motion and timing
+stroke_Sub17,stroke,1,0.839140179773,1,primary,Motion and timing
+stroke_Sub18,stroke,1,0.999939685759,1,primary,Motion and timing
+stroke_Sub19,stroke,1,0.999999935148,1,primary,Motion and timing
+stroke_Sub20,stroke,1,0.999999984322,1,primary,Motion and timing
+stroke_Sub21,stroke,1,0.999917896236,1,primary,Motion and timing
+stroke_Sub22,stroke,1,0.999870067676,1,primary,Motion and timing
+stroke_Sub23,stroke,1,0.193219419206,0,primary,Motion and timing
+stroke_Sub24,stroke,1,0.999992234231,1,primary,Motion and timing
+stroke_Sub25,stroke,1,1,1,primary,Motion and timing
+stroke_Sub26,stroke,1,0.999999973391,1,primary,Motion and timing
+stroke_Sub27,stroke,1,0.912863372484,1,primary,Motion and timing
+stroke_Sub28,stroke,1,0.999999758991,1,primary,Motion and timing
+stroke_Sub29,stroke,1,0.999821174808,1,primary,Motion and timing
+stroke_Sub30,stroke,1,0.999906907366,1,primary,Motion and timing
+stroke_Sub31,stroke,1,0.999998285942,1,primary,Motion and timing
+stroke_Sub32,stroke,1,0.978907718007,1,primary,Motion and timing
+stroke_Sub33,stroke,1,0.999650239233,1,primary,Motion and timing
+stroke_Sub34,stroke,1,0.999999384354,1,primary,Motion and timing
+stroke_Sub35,stroke,1,0.999834324354,1,primary,Motion and timing
+stroke_Sub36,stroke,1,0.99999998968,1,primary,Motion and timing
+stroke_Sub37,stroke,1,0.991944881155,1,primary,Motion and timing
+stroke_Sub38,stroke,1,0.98364210519,1,primary,Motion and timing
+stroke_Sub39,stroke,1,0.679746500657,1,primary,Motion and timing
+stroke_Sub40,stroke,1,0.99987087182,1,primary,Motion and timing
+stroke_Sub41,stroke,1,0.99999973405,1,primary,Motion and timing
+stroke_Sub42,stroke,1,0.998532426666,1,primary,Motion and timing
+stroke_Sub43,stroke,1,0.999982497686,1,primary,Motion and timing
+stroke_Sub44,stroke,1,0.184891529097,0,primary,Motion and timing
+stroke_Sub45,stroke,1,0.951433948611,1,primary,Motion and timing
+stroke_Sub46,stroke,1,0.999937315784,1,primary,Motion and timing
+stroke_Sub47,stroke,1,0.997886462586,1,primary,Motion and timing
+stroke_Sub48,stroke,1,0.9999783289,1,primary,Motion and timing
+stroke_Sub49,stroke,1,0.85506781132,1,primary,Motion and timing
+stroke_Sub50,stroke,1,0.796277406502,1,primary,Motion and timing
+able_Sub01,able,0,0.11469221544,0,primary,Speed plus motion
+able_Sub02,able,0,0.316972301804,0,primary,Speed plus motion
+able_Sub03,able,0,0.262862423441,0,primary,Speed plus motion
+able_Sub04,able,0,0.447140296067,0,primary,Speed plus motion
+able_Sub05,able,0,0.539424620177,1,primary,Speed plus motion
+able_Sub06,able,0,0.0578299327291,0,primary,Speed plus motion
+able_Sub07,able,0,0.0157895417302,0,primary,Speed plus motion
+able_Sub08,able,0,0.264819182282,0,primary,Speed plus motion
+able_Sub09,able,0,0.309227374579,0,primary,Speed plus motion
+able_Sub10,able,0,0.184193462127,0,primary,Speed plus motion
+able_Sub100,able,0,0.00174030962863,0,primary,Speed plus motion
+able_Sub101,able,0,0.0139266482428,0,primary,Speed plus motion
+able_Sub102,able,0,0.0323049380322,0,primary,Speed plus motion
+able_Sub103,able,0,0.051368295901,0,primary,Speed plus motion
+able_Sub104,able,0,0.00444549228226,0,primary,Speed plus motion
+able_Sub105,able,0,0.157306813351,0,primary,Speed plus motion
+able_Sub106,able,0,0.0184188062056,0,primary,Speed plus motion
+able_Sub107,able,0,0.0391714461235,0,primary,Speed plus motion
+able_Sub108,able,0,0.00431828019398,0,primary,Speed plus motion
+able_Sub109,able,0,0.00191920161109,0,primary,Speed plus motion
+able_Sub11,able,0,0.0562348964647,0,primary,Speed plus motion
+able_Sub110,able,0,0.0124641472819,0,primary,Speed plus motion
+able_Sub111,able,0,0.0068560153325,0,primary,Speed plus motion
+able_Sub112,able,0,0.0273226403683,0,primary,Speed plus motion
+able_Sub113,able,0,0.0105022017187,0,primary,Speed plus motion
+able_Sub114,able,0,0.0436078001742,0,primary,Speed plus motion
+able_Sub115,able,0,0.00623309995225,0,primary,Speed plus motion
+able_Sub117,able,0,0.0117128998418,0,primary,Speed plus motion
+able_Sub118,able,0,0.0489228533486,0,primary,Speed plus motion
+able_Sub119,able,0,0.288241176313,0,primary,Speed plus motion
+able_Sub12,able,0,0.063596446377,0,primary,Speed plus motion
+able_Sub120,able,0,0.287945135617,0,primary,Speed plus motion
+able_Sub121,able,0,0.178869112885,0,primary,Speed plus motion
+able_Sub122,able,0,0.410383323271,0,primary,Speed plus motion
+able_Sub123,able,0,0.251864409736,0,primary,Speed plus motion
+able_Sub124,able,0,0.0979184575315,0,primary,Speed plus motion
+able_Sub125,able,0,0.00669490853038,0,primary,Speed plus motion
+able_Sub126,able,0,0.108394138081,0,primary,Speed plus motion
+able_Sub127,able,0,0.0323500940747,0,primary,Speed plus motion
+able_Sub128,able,0,0.00578887414266,0,primary,Speed plus motion
+able_Sub129,able,0,0.31242593606,0,primary,Speed plus motion
+able_Sub13,able,0,0.239503622876,0,primary,Speed plus motion
+able_Sub130,able,0,0.181378554682,0,primary,Speed plus motion
+able_Sub131,able,0,0.656251216402,1,primary,Speed plus motion
+able_Sub132,able,0,0.00096353835542,0,primary,Speed plus motion
+able_Sub133,able,0,0.206499002521,0,primary,Speed plus motion
+able_Sub134,able,0,0.0130092330982,0,primary,Speed plus motion
+able_Sub135,able,0,0.0262892108265,0,primary,Speed plus motion
+able_Sub136,able,0,0.0054587716312,0,primary,Speed plus motion
+able_Sub137,able,0,0.0131212315308,0,primary,Speed plus motion
+able_Sub138,able,0,0.1406705977,0,primary,Speed plus motion
+able_Sub14,able,0,0.0276401175225,0,primary,Speed plus motion
+able_Sub15,able,0,0.017480077158,0,primary,Speed plus motion
+able_Sub16,able,0,0.0116900080964,0,primary,Speed plus motion
+able_Sub17,able,0,0.0142086156789,0,primary,Speed plus motion
+able_Sub18,able,0,0.0724882488761,0,primary,Speed plus motion
+able_Sub19,able,0,0.0217206850766,0,primary,Speed plus motion
+able_Sub20,able,0,0.00425149677017,0,primary,Speed plus motion
+able_Sub21,able,0,0.187491622568,0,primary,Speed plus motion
+able_Sub22,able,0,0.457787734297,0,primary,Speed plus motion
+able_Sub23,able,0,0.0244887630026,0,primary,Speed plus motion
+able_Sub24,able,0,0.11562316739,0,primary,Speed plus motion
+able_Sub25,able,0,0.0055100025059,0,primary,Speed plus motion
+able_Sub26,able,0,0.00899549428889,0,primary,Speed plus motion
+able_Sub27,able,0,0.489736275993,0,primary,Speed plus motion
+able_Sub28,able,0,0.0345637791271,0,primary,Speed plus motion
+able_Sub29,able,0,0.102350411081,0,primary,Speed plus motion
+able_Sub30,able,0,0.00393561248728,0,primary,Speed plus motion
+able_Sub31,able,0,0.0180486304457,0,primary,Speed plus motion
+able_Sub32,able,0,0.0282562687966,0,primary,Speed plus motion
+able_Sub33,able,0,0.022817178462,0,primary,Speed plus motion
+able_Sub34,able,0,0.0307282883691,0,primary,Speed plus motion
+able_Sub35,able,0,0.000957296791966,0,primary,Speed plus motion
+able_Sub36,able,0,0.0485127021699,0,primary,Speed plus motion
+able_Sub37,able,0,0.00556703342353,0,primary,Speed plus motion
+able_Sub38,able,0,0.0412057722466,0,primary,Speed plus motion
+able_Sub39,able,0,0.000709305045012,0,primary,Speed plus motion
+able_Sub40,able,0,0.285007706724,0,primary,Speed plus motion
+able_Sub41,able,0,0.0051643946355,0,primary,Speed plus motion
+able_Sub42,able,0,0.0361657403986,0,primary,Speed plus motion
+able_Sub43,able,0,0.00452751496803,0,primary,Speed plus motion
+able_Sub44,able,0,0.00183969230701,0,primary,Speed plus motion
+able_Sub45,able,0,0.00458040940092,0,primary,Speed plus motion
+able_Sub46,able,0,0.000300514241188,0,primary,Speed plus motion
+able_Sub47,able,0,0.00433403745289,0,primary,Speed plus motion
+able_Sub48,able,0,0.00502686680704,0,primary,Speed plus motion
+able_Sub49,able,0,0.00631443141807,0,primary,Speed plus motion
+able_Sub50,able,0,0.141327437911,0,primary,Speed plus motion
+able_Sub51,able,0,0.000528633079595,0,primary,Speed plus motion
+able_Sub52,able,0,0.0126065510948,0,primary,Speed plus motion
+able_Sub53,able,0,0.00583079603393,0,primary,Speed plus motion
+able_Sub54,able,0,0.00370765141575,0,primary,Speed plus motion
+able_Sub55,able,0,0.0101257173607,0,primary,Speed plus motion
+able_Sub56,able,0,0.000938672336568,0,primary,Speed plus motion
+able_Sub57,able,0,0.00387509802092,0,primary,Speed plus motion
+able_Sub58,able,0,0.0188184752184,0,primary,Speed plus motion
+able_Sub59,able,0,0.0333254245572,0,primary,Speed plus motion
+able_Sub60,able,0,0.0169748296648,0,primary,Speed plus motion
+able_Sub61,able,0,0.00701169200822,0,primary,Speed plus motion
+able_Sub62,able,0,0.0129513449706,0,primary,Speed plus motion
+able_Sub63,able,0,0.00202838281752,0,primary,Speed plus motion
+able_Sub64,able,0,0.00792909650576,0,primary,Speed plus motion
+able_Sub65,able,0,0.00456454602307,0,primary,Speed plus motion
+able_Sub66,able,0,0.100898438566,0,primary,Speed plus motion
+able_Sub67,able,0,0.00142230953768,0,primary,Speed plus motion
+able_Sub68,able,0,0.00822867520775,0,primary,Speed plus motion
+able_Sub69,able,0,0.0172209171007,0,primary,Speed plus motion
+able_Sub70,able,0,0.0313782765877,0,primary,Speed plus motion
+able_Sub71,able,0,0.0246187288194,0,primary,Speed plus motion
+able_Sub72,able,0,0.0159523528434,0,primary,Speed plus motion
+able_Sub73,able,0,0.0142442334598,0,primary,Speed plus motion
+able_Sub74,able,0,0.00724872039282,0,primary,Speed plus motion
+able_Sub75,able,0,0.00402093502248,0,primary,Speed plus motion
+able_Sub76,able,0,0.0144516780537,0,primary,Speed plus motion
+able_Sub77,able,0,0.00912041187549,0,primary,Speed plus motion
+able_Sub78,able,0,0.00395471969897,0,primary,Speed plus motion
+able_Sub79,able,0,0.0330266380864,0,primary,Speed plus motion
+able_Sub80,able,0,0.0225592596502,0,primary,Speed plus motion
+able_Sub81,able,0,0.0259914435209,0,primary,Speed plus motion
+able_Sub82,able,0,0.00132733895723,0,primary,Speed plus motion
+able_Sub83,able,0,0.0143617844283,0,primary,Speed plus motion
+able_Sub84,able,0,0.0103570571735,0,primary,Speed plus motion
+able_Sub85,able,0,0.0315586330186,0,primary,Speed plus motion
+able_Sub86,able,0,0.00291613043958,0,primary,Speed plus motion
+able_Sub87,able,0,0.00391783619309,0,primary,Speed plus motion
+able_Sub88,able,0,0.45392284568,0,primary,Speed plus motion
+able_Sub89,able,0,0.0126913220382,0,primary,Speed plus motion
+able_Sub90,able,0,0.0106196152302,0,primary,Speed plus motion
+able_Sub91,able,0,0.0313434966796,0,primary,Speed plus motion
+able_Sub92,able,0,0.0086479293799,0,primary,Speed plus motion
+able_Sub93,able,0,0.0454533271136,0,primary,Speed plus motion
+able_Sub94,able,0,0.0105945749007,0,primary,Speed plus motion
+able_Sub95,able,0,0.000779227023268,0,primary,Speed plus motion
+able_Sub96,able,0,0.000730213411954,0,primary,Speed plus motion
+able_Sub97,able,0,0.00790793456573,0,primary,Speed plus motion
+able_Sub98,able,0,0.001335167479,0,primary,Speed plus motion
+able_Sub99,able,0,0.0109599733287,0,primary,Speed plus motion
+stroke_Sub01,stroke,1,0.999999982363,1,primary,Speed plus motion
+stroke_Sub02,stroke,1,0.473269388839,0,primary,Speed plus motion
+stroke_Sub03,stroke,1,0.999999999914,1,primary,Speed plus motion
+stroke_Sub04,stroke,1,0.998600924123,1,primary,Speed plus motion
+stroke_Sub05,stroke,1,0.999999979238,1,primary,Speed plus motion
+stroke_Sub06,stroke,1,0.941959508539,1,primary,Speed plus motion
+stroke_Sub07,stroke,1,0.999420501864,1,primary,Speed plus motion
+stroke_Sub08,stroke,1,0.989338045291,1,primary,Speed plus motion
+stroke_Sub09,stroke,1,0.861215198918,1,primary,Speed plus motion
+stroke_Sub10,stroke,1,0.99995477948,1,primary,Speed plus motion
+stroke_Sub11,stroke,1,0.999807233373,1,primary,Speed plus motion
+stroke_Sub12,stroke,1,0.326987300508,0,primary,Speed plus motion
+stroke_Sub13,stroke,1,0.999993653533,1,primary,Speed plus motion
+stroke_Sub14,stroke,1,0.983068710702,1,primary,Speed plus motion
+stroke_Sub15,stroke,1,0.984723020321,1,primary,Speed plus motion
+stroke_Sub16,stroke,1,0.0951132835328,0,primary,Speed plus motion
+stroke_Sub17,stroke,1,0.871889949002,1,primary,Speed plus motion
+stroke_Sub18,stroke,1,0.999895046637,1,primary,Speed plus motion
+stroke_Sub19,stroke,1,0.999999819898,1,primary,Speed plus motion
+stroke_Sub20,stroke,1,0.99999994764,1,primary,Speed plus motion
+stroke_Sub21,stroke,1,0.999930313787,1,primary,Speed plus motion
+stroke_Sub22,stroke,1,0.999858283375,1,primary,Speed plus motion
+stroke_Sub23,stroke,1,0.203441103409,0,primary,Speed plus motion
+stroke_Sub24,stroke,1,0.999984336375,1,primary,Speed plus motion
+stroke_Sub25,stroke,1,1,1,primary,Speed plus motion
+stroke_Sub26,stroke,1,0.99999994079,1,primary,Speed plus motion
+stroke_Sub27,stroke,1,0.913672829914,1,primary,Speed plus motion
+stroke_Sub28,stroke,1,0.99999829842,1,primary,Speed plus motion
+stroke_Sub29,stroke,1,0.999736907915,1,primary,Speed plus motion
+stroke_Sub30,stroke,1,0.999847992658,1,primary,Speed plus motion
+stroke_Sub31,stroke,1,0.999997079532,1,primary,Speed plus motion
+stroke_Sub32,stroke,1,0.983301262383,1,primary,Speed plus motion
+stroke_Sub33,stroke,1,0.999334358412,1,primary,Speed plus motion
+stroke_Sub34,stroke,1,0.999996776847,1,primary,Speed plus motion
+stroke_Sub35,stroke,1,0.999701362353,1,primary,Speed plus motion
+stroke_Sub36,stroke,1,0.999999954645,1,primary,Speed plus motion
+stroke_Sub37,stroke,1,0.994505916856,1,primary,Speed plus motion
+stroke_Sub38,stroke,1,0.986132590222,1,primary,Speed plus motion
+stroke_Sub39,stroke,1,0.686060312027,1,primary,Speed plus motion
+stroke_Sub40,stroke,1,0.999705876147,1,primary,Speed plus motion
+stroke_Sub41,stroke,1,0.999999458983,1,primary,Speed plus motion
+stroke_Sub42,stroke,1,0.998224571929,1,primary,Speed plus motion
+stroke_Sub43,stroke,1,0.999964332437,1,primary,Speed plus motion
+stroke_Sub44,stroke,1,0.195390936765,0,primary,Speed plus motion
+stroke_Sub45,stroke,1,0.945143319465,1,primary,Speed plus motion
+stroke_Sub46,stroke,1,0.999917650573,1,primary,Speed plus motion
+stroke_Sub47,stroke,1,0.997422063325,1,primary,Speed plus motion
+stroke_Sub48,stroke,1,0.999961390764,1,primary,Speed plus motion
+stroke_Sub49,stroke,1,0.922185109614,1,primary,Speed plus motion
+stroke_Sub50,stroke,1,0.875456833565,1,primary,Speed plus motion
+able_Sub01,able,0,0.103381375459,0,primary,Random forest
+able_Sub02,able,0,0.456930688404,0,primary,Random forest
+able_Sub03,able,0,0.533377276846,1,primary,Random forest
+able_Sub04,able,0,0.0559445587048,0,primary,Random forest
+able_Sub05,able,0,0.487331733028,0,primary,Random forest
+able_Sub06,able,0,0.0102440746154,0,primary,Random forest
+able_Sub07,able,0,0.0327426914329,0,primary,Random forest
+able_Sub08,able,0,0.317928016811,0,primary,Random forest
+able_Sub09,able,0,0.0962935381,0,primary,Random forest
+able_Sub10,able,0,0.0561317046647,0,primary,Random forest
+able_Sub100,able,0,0,0,primary,Random forest
+able_Sub101,able,0,0.00930190945222,0,primary,Random forest
+able_Sub102,able,0,0.383833617247,0,primary,Random forest
+able_Sub103,able,0,0.169623476856,0,primary,Random forest
+able_Sub104,able,0,0.110495415654,0,primary,Random forest
+able_Sub105,able,0,0.18987932677,0,primary,Random forest
+able_Sub106,able,0,0.0557537595594,0,primary,Random forest
+able_Sub107,able,0,0.123886757583,0,primary,Random forest
+able_Sub108,able,0,0.0229868883158,0,primary,Random forest
+able_Sub109,able,0,0.028123218202,0,primary,Random forest
+able_Sub11,able,0,0.0153668132424,0,primary,Random forest
+able_Sub110,able,0,0.00578231292517,0,primary,Random forest
+able_Sub111,able,0,0.0345906873779,0,primary,Random forest
+able_Sub112,able,0,0.0227606132934,0,primary,Random forest
+able_Sub113,able,0,0.267040087628,0,primary,Random forest
+able_Sub114,able,0,0.0182117319267,0,primary,Random forest
+able_Sub115,able,0,0.225107716711,0,primary,Random forest
+able_Sub117,able,0,0.0279626350646,0,primary,Random forest
+able_Sub118,able,0,0.0287796700733,0,primary,Random forest
+able_Sub119,able,0,0.23705506908,0,primary,Random forest
+able_Sub12,able,0,0.12460592295,0,primary,Random forest
+able_Sub120,able,0,0.361671650035,0,primary,Random forest
+able_Sub121,able,0,0.0904767845823,0,primary,Random forest
+able_Sub122,able,0,0.163270621787,0,primary,Random forest
+able_Sub123,able,0,0.224784613849,0,primary,Random forest
+able_Sub124,able,0,0.0602488469468,0,primary,Random forest
+able_Sub125,able,0,0.0183680285254,0,primary,Random forest
+able_Sub126,able,0,0.27109672103,0,primary,Random forest
+able_Sub127,able,0,0.0869159708021,0,primary,Random forest
+able_Sub128,able,0,0.0140038361326,0,primary,Random forest
+able_Sub129,able,0,0.356733011993,0,primary,Random forest
+able_Sub13,able,0,0.306419204004,0,primary,Random forest
+able_Sub130,able,0,0.110481363438,0,primary,Random forest
+able_Sub131,able,0,0.361975035974,0,primary,Random forest
+able_Sub132,able,0,0.0104668350681,0,primary,Random forest
+able_Sub133,able,0,0.109604050722,0,primary,Random forest
+able_Sub134,able,0,0.0291083027126,0,primary,Random forest
+able_Sub135,able,0,0.270640536829,0,primary,Random forest
+able_Sub136,able,0,0.050625427768,0,primary,Random forest
+able_Sub137,able,0,0.0137396401259,0,primary,Random forest
+able_Sub138,able,0,0.0445707169566,0,primary,Random forest
+able_Sub14,able,0,0.0193006745344,0,primary,Random forest
+able_Sub15,able,0,0.015381131037,0,primary,Random forest
+able_Sub16,able,0,0.0606502988846,0,primary,Random forest
+able_Sub17,able,0,0.0655748138549,0,primary,Random forest
+able_Sub18,able,0,0.324976435365,0,primary,Random forest
+able_Sub19,able,0,0.014816822301,0,primary,Random forest
+able_Sub20,able,0,0.084777734241,0,primary,Random forest
+able_Sub21,able,0,0.0259213306058,0,primary,Random forest
+able_Sub22,able,0,0.134813253049,0,primary,Random forest
+able_Sub23,able,0,0.0133418844298,0,primary,Random forest
+able_Sub24,able,0,0.17920267067,0,primary,Random forest
+able_Sub25,able,0,0,0,primary,Random forest
+able_Sub26,able,0,0.0644302924162,0,primary,Random forest
+able_Sub27,able,0,0.46123192845,0,primary,Random forest
+able_Sub28,able,0,0.0339913525599,0,primary,Random forest
+able_Sub29,able,0,0,0,primary,Random forest
+able_Sub30,able,0,0.00703400517834,0,primary,Random forest
+able_Sub31,able,0,0.0207334058535,0,primary,Random forest
+able_Sub32,able,0,0.0177391571018,0,primary,Random forest
+able_Sub33,able,0,0.0129329727098,0,primary,Random forest
+able_Sub34,able,0,0.00293609671848,0,primary,Random forest
+able_Sub35,able,0,0,0,primary,Random forest
+able_Sub36,able,0,0.015769120967,0,primary,Random forest
+able_Sub37,able,0,0.00559210526316,0,primary,Random forest
+able_Sub38,able,0,0.0270356916475,0,primary,Random forest
+able_Sub39,able,0,0.0873401758912,0,primary,Random forest
+able_Sub40,able,0,0.115345866902,0,primary,Random forest
+able_Sub41,able,0,0.00434227330779,0,primary,Random forest
+able_Sub42,able,0,0.180367892795,0,primary,Random forest
+able_Sub43,able,0,0.0259977077162,0,primary,Random forest
+able_Sub44,able,0,0.00632234865278,0,primary,Random forest
+able_Sub45,able,0,0.021417336647,0,primary,Random forest
+able_Sub46,able,0,0.0112919667226,0,primary,Random forest
+able_Sub47,able,0,0,0,primary,Random forest
+able_Sub48,able,0,0.00643939393939,0,primary,Random forest
+able_Sub49,able,0,0.017940981848,0,primary,Random forest
+able_Sub50,able,0,0.106091098163,0,primary,Random forest
+able_Sub51,able,0,0.0248693251394,0,primary,Random forest
+able_Sub52,able,0,0.00233196159122,0,primary,Random forest
+able_Sub53,able,0,0.0246699837889,0,primary,Random forest
+able_Sub54,able,0,0.046711056132,0,primary,Random forest
+able_Sub55,able,0,0.0530729597444,0,primary,Random forest
+able_Sub56,able,0,0.0174313176589,0,primary,Random forest
+able_Sub57,able,0,0,0,primary,Random forest
+able_Sub58,able,0,0.0273458730944,0,primary,Random forest
+able_Sub59,able,0,0.00890447117906,0,primary,Random forest
+able_Sub60,able,0,0.102055004526,0,primary,Random forest
+able_Sub61,able,0,0.0860841208916,0,primary,Random forest
+able_Sub62,able,0,0.0329294344599,0,primary,Random forest
+able_Sub63,able,0,0.0895110662218,0,primary,Random forest
+able_Sub64,able,0,0.0300039061953,0,primary,Random forest
+able_Sub65,able,0,0.00233196159122,0,primary,Random forest
+able_Sub66,able,0,0.0709152818447,0,primary,Random forest
+able_Sub67,able,0,0.00505052457918,0,primary,Random forest
+able_Sub68,able,0,0.0186214302637,0,primary,Random forest
+able_Sub69,able,0,0.0237116171422,0,primary,Random forest
+able_Sub70,able,0,0.0225891742241,0,primary,Random forest
+able_Sub71,able,0,0.0136953752339,0,primary,Random forest
+able_Sub72,able,0,0.0208344848368,0,primary,Random forest
+able_Sub73,able,0,0.0249769238929,0,primary,Random forest
+able_Sub74,able,0,0.00981240981241,0,primary,Random forest
+able_Sub75,able,0,0.0116676257846,0,primary,Random forest
+able_Sub76,able,0,0.020722308609,0,primary,Random forest
+able_Sub77,able,0,0.00837340986658,0,primary,Random forest
+able_Sub78,able,0,0.0140147525866,0,primary,Random forest
+able_Sub79,able,0,0.0290582509391,0,primary,Random forest
+able_Sub80,able,0,0.0735031286793,0,primary,Random forest
+able_Sub81,able,0,0.00516717325228,0,primary,Random forest
+able_Sub82,able,0,0.0241663723067,0,primary,Random forest
+able_Sub83,able,0,0.00516717325228,0,primary,Random forest
+able_Sub84,able,0,0.0374529589014,0,primary,Random forest
+able_Sub85,able,0,0.14798318528,0,primary,Random forest
+able_Sub86,able,0,0.0134512077365,0,primary,Random forest
+able_Sub87,able,0,0.00791749833666,0,primary,Random forest
+able_Sub88,able,0,0.151853205701,0,primary,Random forest
+able_Sub89,able,0,0.0368283373126,0,primary,Random forest
+able_Sub90,able,0,0.116486190621,0,primary,Random forest
+able_Sub91,able,0,0.0270715610228,0,primary,Random forest
+able_Sub92,able,0,0.0162593205749,0,primary,Random forest
+able_Sub93,able,0,0.0172128453864,0,primary,Random forest
+able_Sub94,able,0,0.0281546636021,0,primary,Random forest
+able_Sub95,able,0,0.00891166664435,0,primary,Random forest
+able_Sub96,able,0,0,0,primary,Random forest
+able_Sub97,able,0,0.0209432878051,0,primary,Random forest
+able_Sub98,able,0,0.0206937980399,0,primary,Random forest
+able_Sub99,able,0,0.0435460968492,0,primary,Random forest
+stroke_Sub01,stroke,1,1,1,primary,Random forest
+stroke_Sub02,stroke,1,0.261403588356,0,primary,Random forest
+stroke_Sub03,stroke,1,0.992328471962,1,primary,Random forest
+stroke_Sub04,stroke,1,0.942725529364,1,primary,Random forest
+stroke_Sub05,stroke,1,1,1,primary,Random forest
+stroke_Sub06,stroke,1,0.660113073744,1,primary,Random forest
+stroke_Sub07,stroke,1,0.97163167958,1,primary,Random forest
+stroke_Sub08,stroke,1,0.953821988224,1,primary,Random forest
+stroke_Sub09,stroke,1,0.872071038464,1,primary,Random forest
+stroke_Sub10,stroke,1,0.985436824615,1,primary,Random forest
+stroke_Sub11,stroke,1,0.946535193853,1,primary,Random forest
+stroke_Sub12,stroke,1,0.642412150161,1,primary,Random forest
+stroke_Sub13,stroke,1,0.994967514144,1,primary,Random forest
+stroke_Sub14,stroke,1,0.767879424429,1,primary,Random forest
+stroke_Sub15,stroke,1,0.856315272354,1,primary,Random forest
+stroke_Sub16,stroke,1,0.25650114757,0,primary,Random forest
+stroke_Sub17,stroke,1,0.518385963915,1,primary,Random forest
+stroke_Sub18,stroke,1,0.954669226621,1,primary,Random forest
+stroke_Sub19,stroke,1,0.983799634402,1,primary,Random forest
+stroke_Sub20,stroke,1,1,1,primary,Random forest
+stroke_Sub21,stroke,1,0.919449272812,1,primary,Random forest
+stroke_Sub22,stroke,1,1,1,primary,Random forest
+stroke_Sub23,stroke,1,0.852882438562,1,primary,Random forest
+stroke_Sub24,stroke,1,0.98751063228,1,primary,Random forest
+stroke_Sub25,stroke,1,1,1,primary,Random forest
+stroke_Sub26,stroke,1,0.999531190203,1,primary,Random forest
+stroke_Sub27,stroke,1,0.79685554661,1,primary,Random forest
+stroke_Sub28,stroke,1,0.998527644231,1,primary,Random forest
+stroke_Sub29,stroke,1,0.881461358284,1,primary,Random forest
+stroke_Sub30,stroke,1,0.948962043445,1,primary,Random forest
+stroke_Sub31,stroke,1,0.999594907407,1,primary,Random forest
+stroke_Sub32,stroke,1,0.965422987569,1,primary,Random forest
+stroke_Sub33,stroke,1,0.905474071027,1,primary,Random forest
+stroke_Sub34,stroke,1,1,1,primary,Random forest
+stroke_Sub35,stroke,1,0.955983960235,1,primary,Random forest
+stroke_Sub36,stroke,1,1,1,primary,Random forest
+stroke_Sub37,stroke,1,0.983185867919,1,primary,Random forest
+stroke_Sub38,stroke,1,0.824175865151,1,primary,Random forest
+stroke_Sub39,stroke,1,0.483709505797,0,primary,Random forest
+stroke_Sub40,stroke,1,0.901263926398,1,primary,Random forest
+stroke_Sub41,stroke,1,0.984978802707,1,primary,Random forest
+stroke_Sub42,stroke,1,0.957531212849,1,primary,Random forest
+stroke_Sub43,stroke,1,1,1,primary,Random forest
+stroke_Sub44,stroke,1,0.230604811814,0,primary,Random forest
+stroke_Sub45,stroke,1,0.847259537398,1,primary,Random forest
+stroke_Sub46,stroke,1,0.97531453681,1,primary,Random forest
+stroke_Sub47,stroke,1,0.97988058026,1,primary,Random forest
+stroke_Sub48,stroke,1,0.988605886928,1,primary,Random forest
+stroke_Sub49,stroke,1,0.791204537742,1,primary,Random forest
+stroke_Sub50,stroke,1,0.755891431259,1,primary,Random forest
+able_Sub01,able,0,0.5,0,speed_overlap,Majority
+able_Sub02,able,0,0.5,0,speed_overlap,Majority
+able_Sub03,able,0,0.5,0,speed_overlap,Majority
+able_Sub04,able,0,0.5,0,speed_overlap,Majority
+able_Sub05,able,0,0.5,0,speed_overlap,Majority
+able_Sub06,able,0,0.5,0,speed_overlap,Majority
+able_Sub07,able,0,0.5,0,speed_overlap,Majority
+able_Sub08,able,0,0.5,0,speed_overlap,Majority
+able_Sub09,able,0,0.5,0,speed_overlap,Majority
+able_Sub10,able,0,0.5,0,speed_overlap,Majority
+able_Sub100,able,0,0.5,0,speed_overlap,Majority
+able_Sub101,able,0,0.5,0,speed_overlap,Majority
+able_Sub102,able,0,0.5,0,speed_overlap,Majority
+able_Sub103,able,0,0.5,0,speed_overlap,Majority
+able_Sub105,able,0,0.5,0,speed_overlap,Majority
+able_Sub106,able,0,0.5,0,speed_overlap,Majority
+able_Sub107,able,0,0.5,0,speed_overlap,Majority
+able_Sub108,able,0,0.5,0,speed_overlap,Majority
+able_Sub109,able,0,0.5,0,speed_overlap,Majority
+able_Sub11,able,0,0.5,0,speed_overlap,Majority
+able_Sub110,able,0,0.5,0,speed_overlap,Majority
+able_Sub111,able,0,0.5,0,speed_overlap,Majority
+able_Sub112,able,0,0.5,0,speed_overlap,Majority
+able_Sub113,able,0,0.5,0,speed_overlap,Majority
+able_Sub114,able,0,0.5,0,speed_overlap,Majority
+able_Sub115,able,0,0.5,0,speed_overlap,Majority
+able_Sub117,able,0,0.5,0,speed_overlap,Majority
+able_Sub118,able,0,0.5,0,speed_overlap,Majority
+able_Sub119,able,0,0.5,0,speed_overlap,Majority
+able_Sub12,able,0,0.5,0,speed_overlap,Majority
+able_Sub120,able,0,0.5,0,speed_overlap,Majority
+able_Sub121,able,0,0.5,0,speed_overlap,Majority
+able_Sub122,able,0,0.5,0,speed_overlap,Majority
+able_Sub123,able,0,0.5,0,speed_overlap,Majority
+able_Sub124,able,0,0.5,0,speed_overlap,Majority
+able_Sub127,able,0,0.5,0,speed_overlap,Majority
+able_Sub129,able,0,0.5,0,speed_overlap,Majority
+able_Sub13,able,0,0.5,0,speed_overlap,Majority
+able_Sub130,able,0,0.5,0,speed_overlap,Majority
+able_Sub131,able,0,0.5,0,speed_overlap,Majority
+able_Sub133,able,0,0.5,0,speed_overlap,Majority
+able_Sub135,able,0,0.5,0,speed_overlap,Majority
+able_Sub136,able,0,0.5,0,speed_overlap,Majority
+able_Sub138,able,0,0.5,0,speed_overlap,Majority
+able_Sub14,able,0,0.5,0,speed_overlap,Majority
+able_Sub15,able,0,0.5,0,speed_overlap,Majority
+able_Sub16,able,0,0.5,0,speed_overlap,Majority
+able_Sub17,able,0,0.5,0,speed_overlap,Majority
+able_Sub18,able,0,0.5,0,speed_overlap,Majority
+able_Sub19,able,0,0.5,0,speed_overlap,Majority
+able_Sub20,able,0,0.5,0,speed_overlap,Majority
+able_Sub21,able,0,0.5,0,speed_overlap,Majority
+able_Sub22,able,0,0.5,0,speed_overlap,Majority
+able_Sub23,able,0,0.5,0,speed_overlap,Majority
+able_Sub24,able,0,0.5,0,speed_overlap,Majority
+able_Sub25,able,0,0.5,0,speed_overlap,Majority
+able_Sub26,able,0,0.5,0,speed_overlap,Majority
+able_Sub27,able,0,0.5,0,speed_overlap,Majority
+able_Sub28,able,0,0.5,0,speed_overlap,Majority
+able_Sub29,able,0,0.5,0,speed_overlap,Majority
+able_Sub32,able,0,0.5,0,speed_overlap,Majority
+able_Sub34,able,0,0.5,0,speed_overlap,Majority
+able_Sub35,able,0,0.5,0,speed_overlap,Majority
+able_Sub36,able,0,0.5,0,speed_overlap,Majority
+able_Sub37,able,0,0.5,0,speed_overlap,Majority
+able_Sub38,able,0,0.5,0,speed_overlap,Majority
+able_Sub39,able,0,0.5,0,speed_overlap,Majority
+able_Sub40,able,0,0.5,0,speed_overlap,Majority
+able_Sub41,able,0,0.5,0,speed_overlap,Majority
+able_Sub42,able,0,0.5,0,speed_overlap,Majority
+able_Sub44,able,0,0.5,0,speed_overlap,Majority
+able_Sub46,able,0,0.5,0,speed_overlap,Majority
+able_Sub47,able,0,0.5,0,speed_overlap,Majority
+able_Sub48,able,0,0.5,0,speed_overlap,Majority
+able_Sub49,able,0,0.5,0,speed_overlap,Majority
+able_Sub50,able,0,0.5,0,speed_overlap,Majority
+able_Sub52,able,0,0.5,0,speed_overlap,Majority
+able_Sub55,able,0,0.5,0,speed_overlap,Majority
+able_Sub57,able,0,0.5,0,speed_overlap,Majority
+able_Sub59,able,0,0.5,0,speed_overlap,Majority
+able_Sub61,able,0,0.5,0,speed_overlap,Majority
+able_Sub62,able,0,0.5,0,speed_overlap,Majority
+able_Sub65,able,0,0.5,0,speed_overlap,Majority
+able_Sub66,able,0,0.5,0,speed_overlap,Majority
+able_Sub67,able,0,0.5,0,speed_overlap,Majority
+able_Sub69,able,0,0.5,0,speed_overlap,Majority
+able_Sub70,able,0,0.5,0,speed_overlap,Majority
+able_Sub71,able,0,0.5,0,speed_overlap,Majority
+able_Sub72,able,0,0.5,0,speed_overlap,Majority
+able_Sub73,able,0,0.5,0,speed_overlap,Majority
+able_Sub74,able,0,0.5,0,speed_overlap,Majority
+able_Sub75,able,0,0.5,0,speed_overlap,Majority
+able_Sub76,able,0,0.5,0,speed_overlap,Majority
+able_Sub77,able,0,0.5,0,speed_overlap,Majority
+able_Sub78,able,0,0.5,0,speed_overlap,Majority
+able_Sub79,able,0,0.5,0,speed_overlap,Majority
+able_Sub81,able,0,0.5,0,speed_overlap,Majority
+able_Sub83,able,0,0.5,0,speed_overlap,Majority
+able_Sub84,able,0,0.5,0,speed_overlap,Majority
+able_Sub85,able,0,0.5,0,speed_overlap,Majority
+able_Sub87,able,0,0.5,0,speed_overlap,Majority
+able_Sub88,able,0,0.5,0,speed_overlap,Majority
+able_Sub90,able,0,0.5,0,speed_overlap,Majority
+able_Sub92,able,0,0.5,0,speed_overlap,Majority
+able_Sub93,able,0,0.5,0,speed_overlap,Majority
+able_Sub94,able,0,0.5,0,speed_overlap,Majority
+able_Sub95,able,0,0.5,0,speed_overlap,Majority
+able_Sub96,able,0,0.5,0,speed_overlap,Majority
+able_Sub97,able,0,0.5,0,speed_overlap,Majority
+able_Sub98,able,0,0.5,0,speed_overlap,Majority
+able_Sub99,able,0,0.5,0,speed_overlap,Majority
+stroke_Sub02,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub06,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub12,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub16,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub17,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub38,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub39,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub44,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub49,stroke,1,0.5,0,speed_overlap,Majority
+stroke_Sub50,stroke,1,0.5,0,speed_overlap,Majority
+able_Sub01,able,0,0.4971867432,0,speed_overlap,Speed
+able_Sub02,able,0,0.744449936637,1,speed_overlap,Speed
+able_Sub03,able,0,0.796101161528,1,speed_overlap,Speed
+able_Sub04,able,0,0.461576669781,0,speed_overlap,Speed
+able_Sub05,able,0,0.871248195974,1,speed_overlap,Speed
+able_Sub06,able,0,0.151612226051,0,speed_overlap,Speed
+able_Sub07,able,0,0.320034780881,0,speed_overlap,Speed
+able_Sub08,able,0,0.325417725832,0,speed_overlap,Speed
+able_Sub09,able,0,0.432854532855,0,speed_overlap,Speed
+able_Sub10,able,0,0.48310654238,0,speed_overlap,Speed
+able_Sub100,able,0,0.124627551725,0,speed_overlap,Speed
+able_Sub101,able,0,0.156877407552,0,speed_overlap,Speed
+able_Sub102,able,0,0.491932010984,0,speed_overlap,Speed
+able_Sub103,able,0,0.589033739409,1,speed_overlap,Speed
+able_Sub105,able,0,0.644122360013,1,speed_overlap,Speed
+able_Sub106,able,0,0.211441456413,0,speed_overlap,Speed
+able_Sub107,able,0,0.219849272279,0,speed_overlap,Speed
+able_Sub108,able,0,0.106066072369,0,speed_overlap,Speed
+able_Sub109,able,0,0.240745604432,0,speed_overlap,Speed
+able_Sub11,able,0,0.365106123098,0,speed_overlap,Speed
+able_Sub110,able,0,0.291126079711,0,speed_overlap,Speed
+able_Sub111,able,0,0.12083814716,0,speed_overlap,Speed
+able_Sub112,able,0,0.299735649925,0,speed_overlap,Speed
+able_Sub113,able,0,0.285185573073,0,speed_overlap,Speed
+able_Sub114,able,0,0.390397483018,0,speed_overlap,Speed
+able_Sub115,able,0,0.558115296196,1,speed_overlap,Speed
+able_Sub117,able,0,0.225325936668,0,speed_overlap,Speed
+able_Sub118,able,0,0.549548715213,1,speed_overlap,Speed
+able_Sub119,able,0,0.276388686466,0,speed_overlap,Speed
+able_Sub12,able,0,0.369937269824,0,speed_overlap,Speed
+able_Sub120,able,0,0.17679487024,0,speed_overlap,Speed
+able_Sub121,able,0,0.216951087602,0,speed_overlap,Speed
+able_Sub122,able,0,0.329120637922,0,speed_overlap,Speed
+able_Sub123,able,0,0.511320425997,1,speed_overlap,Speed
+able_Sub124,able,0,0.404398302006,0,speed_overlap,Speed
+able_Sub127,able,0,0.177736539126,0,speed_overlap,Speed
+able_Sub129,able,0,0.54016270519,1,speed_overlap,Speed
+able_Sub13,able,0,0.497287406051,0,speed_overlap,Speed
+able_Sub130,able,0,0.183184029448,0,speed_overlap,Speed
+able_Sub131,able,0,0.272947525835,0,speed_overlap,Speed
+able_Sub133,able,0,0.265505398704,0,speed_overlap,Speed
+able_Sub135,able,0,0.31116331513,0,speed_overlap,Speed
+able_Sub136,able,0,0.10486080162,0,speed_overlap,Speed
+able_Sub138,able,0,0.36310035972,0,speed_overlap,Speed
+able_Sub14,able,0,0.325268880754,0,speed_overlap,Speed
+able_Sub15,able,0,0.543093265997,1,speed_overlap,Speed
+able_Sub16,able,0,0.323702537545,0,speed_overlap,Speed
+able_Sub17,able,0,0.412552657771,0,speed_overlap,Speed
+able_Sub18,able,0,0.363336917149,0,speed_overlap,Speed
+able_Sub19,able,0,0.564185894311,1,speed_overlap,Speed
+able_Sub20,able,0,0.656431931663,1,speed_overlap,Speed
+able_Sub21,able,0,0.48064925221,0,speed_overlap,Speed
+able_Sub22,able,0,0.634216004124,1,speed_overlap,Speed
+able_Sub23,able,0,0.581028610984,1,speed_overlap,Speed
+able_Sub24,able,0,0.27709196538,0,speed_overlap,Speed
+able_Sub25,able,0,0.345104617187,0,speed_overlap,Speed
+able_Sub26,able,0,0.150099257927,0,speed_overlap,Speed
+able_Sub27,able,0,0.851090994395,1,speed_overlap,Speed
+able_Sub28,able,0,0.421311664,0,speed_overlap,Speed
+able_Sub29,able,0,0.245434075896,0,speed_overlap,Speed
+able_Sub32,able,0,0.474139889603,0,speed_overlap,Speed
+able_Sub34,able,0,0.261480594399,0,speed_overlap,Speed
+able_Sub35,able,0,0.128714666341,0,speed_overlap,Speed
+able_Sub36,able,0,0.354814918796,0,speed_overlap,Speed
+able_Sub37,able,0,0.183864636218,0,speed_overlap,Speed
+able_Sub38,able,0,0.26252800965,0,speed_overlap,Speed
+able_Sub39,able,0,0.516186640615,1,speed_overlap,Speed
+able_Sub40,able,0,0.291236948876,0,speed_overlap,Speed
+able_Sub41,able,0,0.182541254279,0,speed_overlap,Speed
+able_Sub42,able,0,0.644576015686,1,speed_overlap,Speed
+able_Sub44,able,0,0.358700931974,0,speed_overlap,Speed
+able_Sub46,able,0,0.167667080407,0,speed_overlap,Speed
+able_Sub47,able,0,0.297240724291,0,speed_overlap,Speed
+able_Sub48,able,0,0.406667639126,0,speed_overlap,Speed
+able_Sub49,able,0,0.421279295563,0,speed_overlap,Speed
+able_Sub50,able,0,0.60947422747,1,speed_overlap,Speed
+able_Sub52,able,0,0.542304935183,1,speed_overlap,Speed
+able_Sub55,able,0,0.516406590213,1,speed_overlap,Speed
+able_Sub57,able,0,0.176183926916,0,speed_overlap,Speed
+able_Sub59,able,0,0.475546882266,0,speed_overlap,Speed
+able_Sub61,able,0,0.426590692013,0,speed_overlap,Speed
+able_Sub62,able,0,0.439209063282,0,speed_overlap,Speed
+able_Sub65,able,0,0.239418537808,0,speed_overlap,Speed
+able_Sub66,able,0,0.490494707443,0,speed_overlap,Speed
+able_Sub67,able,0,0.382546105094,0,speed_overlap,Speed
+able_Sub69,able,0,0.1203088697,0,speed_overlap,Speed
+able_Sub70,able,0,0.301417509134,0,speed_overlap,Speed
+able_Sub71,able,0,0.112604710362,0,speed_overlap,Speed
+able_Sub72,able,0,0.184082481943,0,speed_overlap,Speed
+able_Sub73,able,0,0.32056587901,0,speed_overlap,Speed
+able_Sub74,able,0,0.259419569276,0,speed_overlap,Speed
+able_Sub75,able,0,0.485387760122,0,speed_overlap,Speed
+able_Sub76,able,0,0.270722994238,0,speed_overlap,Speed
+able_Sub77,able,0,0.289670989269,0,speed_overlap,Speed
+able_Sub78,able,0,0.338665620378,0,speed_overlap,Speed
+able_Sub79,able,0,0.392531975181,0,speed_overlap,Speed
+able_Sub81,able,0,0.335250838053,0,speed_overlap,Speed
+able_Sub83,able,0,0.123172040821,0,speed_overlap,Speed
+able_Sub84,able,0,0.359578984328,0,speed_overlap,Speed
+able_Sub85,able,0,0.285600333974,0,speed_overlap,Speed
+able_Sub87,able,0,0.258533831391,0,speed_overlap,Speed
+able_Sub88,able,0,0.258774045112,0,speed_overlap,Speed
+able_Sub90,able,0,0.535089367425,1,speed_overlap,Speed
+able_Sub92,able,0,0.274852976684,0,speed_overlap,Speed
+able_Sub93,able,0,0.306580188401,0,speed_overlap,Speed
+able_Sub94,able,0,0.31782910988,0,speed_overlap,Speed
+able_Sub95,able,0,0.167683259158,0,speed_overlap,Speed
+able_Sub96,able,0,0.236412984987,0,speed_overlap,Speed
+able_Sub97,able,0,0.109089104715,0,speed_overlap,Speed
+able_Sub98,able,0,0.295584843808,0,speed_overlap,Speed
+able_Sub99,able,0,0.138771872233,0,speed_overlap,Speed
+stroke_Sub02,stroke,1,0.727250802771,1,speed_overlap,Speed
+stroke_Sub06,stroke,1,0.780528837681,1,speed_overlap,Speed
+stroke_Sub12,stroke,1,0.781432418913,1,speed_overlap,Speed
+stroke_Sub16,stroke,1,0.0199134597855,0,speed_overlap,Speed
+stroke_Sub17,stroke,1,0.747245265447,1,speed_overlap,Speed
+stroke_Sub38,stroke,1,0.844713918065,1,speed_overlap,Speed
+stroke_Sub39,stroke,1,0.371517412383,0,speed_overlap,Speed
+stroke_Sub44,stroke,1,0.274673340147,0,speed_overlap,Speed
+stroke_Sub49,stroke,1,0.851666540413,1,speed_overlap,Speed
+stroke_Sub50,stroke,1,0.829492881845,1,speed_overlap,Speed
+able_Sub01,able,0,0.0597204123723,0,speed_overlap,Motion and timing
+able_Sub02,able,0,0.124428514974,0,speed_overlap,Motion and timing
+able_Sub03,able,0,0.029929878956,0,speed_overlap,Motion and timing
+able_Sub04,able,0,0.670099520723,1,speed_overlap,Motion and timing
+able_Sub05,able,0,0.0331885401392,0,speed_overlap,Motion and timing
+able_Sub06,able,0,0.158520234505,0,speed_overlap,Motion and timing
+able_Sub07,able,0,0.000884558238292,0,speed_overlap,Motion and timing
+able_Sub08,able,0,0.279453426793,0,speed_overlap,Motion and timing
+able_Sub09,able,0,0.767709334399,1,speed_overlap,Motion and timing
+able_Sub10,able,0,0.174225336175,0,speed_overlap,Motion and timing
+able_Sub100,able,0,0.000253728923547,0,speed_overlap,Motion and timing
+able_Sub101,able,0,0.00926950924245,0,speed_overlap,Motion and timing
+able_Sub102,able,0,0.00983064713486,0,speed_overlap,Motion and timing
+able_Sub103,able,0,0.0104685461647,0,speed_overlap,Motion and timing
+able_Sub105,able,0,0.0410060694381,0,speed_overlap,Motion and timing
+able_Sub106,able,0,0.0113653554952,0,speed_overlap,Motion and timing
+able_Sub107,able,0,0.0465897853787,0,speed_overlap,Motion and timing
+able_Sub108,able,0,0.00457320064364,0,speed_overlap,Motion and timing
+able_Sub109,able,0,3.0203034651e-05,0,speed_overlap,Motion and timing
+able_Sub11,able,0,0.00872294178647,0,speed_overlap,Motion and timing
+able_Sub110,able,0,0.00364591692166,0,speed_overlap,Motion and timing
+able_Sub111,able,0,0.00737977008749,0,speed_overlap,Motion and timing
+able_Sub112,able,0,0.0503326294739,0,speed_overlap,Motion and timing
+able_Sub113,able,0,0.0106435040435,0,speed_overlap,Motion and timing
+able_Sub114,able,0,0.0632853895767,0,speed_overlap,Motion and timing
+able_Sub115,able,0,4.35140298772e-05,0,speed_overlap,Motion and timing
+able_Sub117,able,0,0.00267806495268,0,speed_overlap,Motion and timing
+able_Sub118,able,0,0.00243852593446,0,speed_overlap,Motion and timing
+able_Sub119,able,0,0.656336224524,1,speed_overlap,Motion and timing
+able_Sub12,able,0,0.0128166961129,0,speed_overlap,Motion and timing
+able_Sub120,able,0,0.377847239474,0,speed_overlap,Motion and timing
+able_Sub121,able,0,0.153286459431,0,speed_overlap,Motion and timing
+able_Sub122,able,0,0.237675933441,0,speed_overlap,Motion and timing
+able_Sub123,able,0,0.228325627258,0,speed_overlap,Motion and timing
+able_Sub124,able,0,0.0695995096723,0,speed_overlap,Motion and timing
+able_Sub127,able,0,0.101449847294,0,speed_overlap,Motion and timing
+able_Sub129,able,0,0.576649277533,1,speed_overlap,Motion and timing
+able_Sub13,able,0,0.0537856437725,0,speed_overlap,Motion and timing
+able_Sub130,able,0,0.139360640477,0,speed_overlap,Motion and timing
+able_Sub131,able,0,0.734872131489,1,speed_overlap,Motion and timing
+able_Sub133,able,0,0.507601047731,1,speed_overlap,Motion and timing
+able_Sub135,able,0,0.00308105757131,0,speed_overlap,Motion and timing
+able_Sub136,able,0,0.000455160923539,0,speed_overlap,Motion and timing
+able_Sub138,able,0,0.180873961139,0,speed_overlap,Motion and timing
+able_Sub14,able,0,0.0131228337976,0,speed_overlap,Motion and timing
+able_Sub15,able,0,0.000662280336744,0,speed_overlap,Motion and timing
+able_Sub16,able,0,0.000925218412676,0,speed_overlap,Motion and timing
+able_Sub17,able,0,0.00140544718584,0,speed_overlap,Motion and timing
+able_Sub18,able,0,0.0409459555246,0,speed_overlap,Motion and timing
+able_Sub19,able,0,0.00351902869106,0,speed_overlap,Motion and timing
+able_Sub20,able,0,3.0485676469e-05,0,speed_overlap,Motion and timing
+able_Sub21,able,0,0.0563652681278,0,speed_overlap,Motion and timing
+able_Sub22,able,0,0.365836114141,0,speed_overlap,Motion and timing
+able_Sub23,able,0,0.00069753734467,0,speed_overlap,Motion and timing
+able_Sub24,able,0,0.353624490096,0,speed_overlap,Motion and timing
+able_Sub25,able,0,0.000674468961619,0,speed_overlap,Motion and timing
+able_Sub26,able,0,0.000252485070301,0,speed_overlap,Motion and timing
+able_Sub27,able,0,0.504536887975,1,speed_overlap,Motion and timing
+able_Sub28,able,0,0.0125690383585,0,speed_overlap,Motion and timing
+able_Sub29,able,0,0.324018302688,0,speed_overlap,Motion and timing
+able_Sub32,able,0,0.0261479500792,0,speed_overlap,Motion and timing
+able_Sub34,able,0,0.0509335177617,0,speed_overlap,Motion and timing
+able_Sub35,able,0,4.16480204975e-05,0,speed_overlap,Motion and timing
+able_Sub36,able,0,0.00610323957281,0,speed_overlap,Motion and timing
+able_Sub37,able,0,0.000283827118303,0,speed_overlap,Motion and timing
+able_Sub38,able,0,0.0277063047078,0,speed_overlap,Motion and timing
+able_Sub39,able,0,7.66081617394e-05,0,speed_overlap,Motion and timing
+able_Sub40,able,0,0.782879738725,1,speed_overlap,Motion and timing
+able_Sub41,able,0,0.000848421200463,0,speed_overlap,Motion and timing
+able_Sub42,able,0,0.00376107437061,0,speed_overlap,Motion and timing
+able_Sub44,able,0,5.84066243897e-05,0,speed_overlap,Motion and timing
+able_Sub46,able,0,2.56951163535e-06,0,speed_overlap,Motion and timing
+able_Sub47,able,0,0.000235374320182,0,speed_overlap,Motion and timing
+able_Sub48,able,0,0.000189296307316,0,speed_overlap,Motion and timing
+able_Sub49,able,0,0.0011010402035,0,speed_overlap,Motion and timing
+able_Sub50,able,0,0.1154939593,0,speed_overlap,Motion and timing
+able_Sub52,able,0,0.00668463725692,0,speed_overlap,Motion and timing
+able_Sub55,able,0,0.000861973991977,0,speed_overlap,Motion and timing
+able_Sub57,able,0,0.000276087766602,0,speed_overlap,Motion and timing
+able_Sub59,able,0,0.0192232151608,0,speed_overlap,Motion and timing
+able_Sub61,able,0,0.000657224535032,0,speed_overlap,Motion and timing
+able_Sub62,able,0,0.00969692694547,0,speed_overlap,Motion and timing
+able_Sub65,able,0,0.000906447621555,0,speed_overlap,Motion and timing
+able_Sub66,able,0,0.322817180258,0,speed_overlap,Motion and timing
+able_Sub67,able,0,0.000208183176652,0,speed_overlap,Motion and timing
+able_Sub69,able,0,0.00347602855583,0,speed_overlap,Motion and timing
+able_Sub70,able,0,0.0324320032495,0,speed_overlap,Motion and timing
+able_Sub71,able,0,0.0351506879632,0,speed_overlap,Motion and timing
+able_Sub72,able,0,0.0117242188072,0,speed_overlap,Motion and timing
+able_Sub73,able,0,0.00541141567616,0,speed_overlap,Motion and timing
+able_Sub74,able,0,0.00459996881171,0,speed_overlap,Motion and timing
+able_Sub75,able,0,0.000197713665151,0,speed_overlap,Motion and timing
+able_Sub76,able,0,0.00503584058327,0,speed_overlap,Motion and timing
+able_Sub77,able,0,0.000486851734059,0,speed_overlap,Motion and timing
+able_Sub78,able,0,0.000292515665995,0,speed_overlap,Motion and timing
+able_Sub79,able,0,0.00156990658583,0,speed_overlap,Motion and timing
+able_Sub81,able,0,0.0115430665473,0,speed_overlap,Motion and timing
+able_Sub83,able,0,0.00295697453559,0,speed_overlap,Motion and timing
+able_Sub84,able,0,0.000735696224644,0,speed_overlap,Motion and timing
+able_Sub85,able,0,0.019658250772,0,speed_overlap,Motion and timing
+able_Sub87,able,0,0.0010322236733,0,speed_overlap,Motion and timing
+able_Sub88,able,0,0.848443740731,1,speed_overlap,Motion and timing
+able_Sub90,able,0,0.00754374796012,0,speed_overlap,Motion and timing
+able_Sub92,able,0,0.0148423756478,0,speed_overlap,Motion and timing
+able_Sub93,able,0,0.0688819298083,0,speed_overlap,Motion and timing
+able_Sub94,able,0,0.00261044700341,0,speed_overlap,Motion and timing
+able_Sub95,able,0,3.82747961313e-05,0,speed_overlap,Motion and timing
+able_Sub96,able,0,8.7893413605e-05,0,speed_overlap,Motion and timing
+able_Sub97,able,0,0.0166974678953,0,speed_overlap,Motion and timing
+able_Sub98,able,0,0.00010142535996,0,speed_overlap,Motion and timing
+able_Sub99,able,0,0.0102825725081,0,speed_overlap,Motion and timing
+stroke_Sub02,stroke,1,0.0688212896577,0,speed_overlap,Motion and timing
+stroke_Sub06,stroke,1,0.998930215843,1,speed_overlap,Motion and timing
+stroke_Sub12,stroke,1,0.069701803244,0,speed_overlap,Motion and timing
+stroke_Sub16,stroke,1,0.329133480569,0,speed_overlap,Motion and timing
+stroke_Sub17,stroke,1,0.00370216965031,0,speed_overlap,Motion and timing
+stroke_Sub38,stroke,1,0.999843324252,1,speed_overlap,Motion and timing
+stroke_Sub39,stroke,1,0.997515012765,1,speed_overlap,Motion and timing
+stroke_Sub44,stroke,1,0.269704234165,0,speed_overlap,Motion and timing
+stroke_Sub49,stroke,1,0.986379101853,1,speed_overlap,Motion and timing
+stroke_Sub50,stroke,1,0.998496512254,1,speed_overlap,Motion and timing
+able_Sub01,able,0,0.086928322259,0,speed_overlap,Speed plus motion
+able_Sub02,able,0,0.192519617527,0,speed_overlap,Speed plus motion
+able_Sub03,able,0,0.0434466136109,0,speed_overlap,Speed plus motion
+able_Sub04,able,0,0.703743199844,1,speed_overlap,Speed plus motion
+able_Sub05,able,0,0.0545907645236,0,speed_overlap,Speed plus motion
+able_Sub06,able,0,0.110234406501,0,speed_overlap,Speed plus motion
+able_Sub07,able,0,0.000797317370642,0,speed_overlap,Speed plus motion
+able_Sub08,able,0,0.327870356155,0,speed_overlap,Speed plus motion
+able_Sub09,able,0,0.784520534227,1,speed_overlap,Speed plus motion
+able_Sub10,able,0,0.311774803295,0,speed_overlap,Speed plus motion
+able_Sub100,able,0,0.000251071535514,0,speed_overlap,Speed plus motion
+able_Sub101,able,0,0.00998417317363,0,speed_overlap,Speed plus motion
+able_Sub102,able,0,0.0110469611898,0,speed_overlap,Speed plus motion
+able_Sub103,able,0,0.00830069691537,0,speed_overlap,Speed plus motion
+able_Sub105,able,0,0.0243877113846,0,speed_overlap,Speed plus motion
+able_Sub106,able,0,0.00423793902179,0,speed_overlap,Speed plus motion
+able_Sub107,able,0,0.0576438846837,0,speed_overlap,Speed plus motion
+able_Sub108,able,0,0.00567832335978,0,speed_overlap,Speed plus motion
+able_Sub109,able,0,3.93775832549e-05,0,speed_overlap,Speed plus motion
+able_Sub11,able,0,0.00930122559694,0,speed_overlap,Speed plus motion
+able_Sub110,able,0,0.00552996497862,0,speed_overlap,Speed plus motion
+able_Sub111,able,0,0.00897281040027,0,speed_overlap,Speed plus motion
+able_Sub112,able,0,0.0337690913397,0,speed_overlap,Speed plus motion
+able_Sub113,able,0,0.0076579836187,0,speed_overlap,Speed plus motion
+able_Sub114,able,0,0.0337036261394,0,speed_overlap,Speed plus motion
+able_Sub115,able,0,3.56237039096e-05,0,speed_overlap,Speed plus motion
+able_Sub117,able,0,0.00354593792569,0,speed_overlap,Speed plus motion
+able_Sub118,able,0,0.00306275683875,0,speed_overlap,Speed plus motion
+able_Sub119,able,0,0.599800181769,1,speed_overlap,Speed plus motion
+able_Sub12,able,0,0.00427620920702,0,speed_overlap,Speed plus motion
+able_Sub120,able,0,0.215948315691,0,speed_overlap,Speed plus motion
+able_Sub121,able,0,0.357820665849,0,speed_overlap,Speed plus motion
+able_Sub122,able,0,0.256145828112,0,speed_overlap,Speed plus motion
+able_Sub123,able,0,0.272631862557,0,speed_overlap,Speed plus motion
+able_Sub124,able,0,0.0595611364305,0,speed_overlap,Speed plus motion
+able_Sub127,able,0,0.0677787246843,0,speed_overlap,Speed plus motion
+able_Sub129,able,0,0.364064254688,0,speed_overlap,Speed plus motion
+able_Sub13,able,0,0.0818807516595,0,speed_overlap,Speed plus motion
+able_Sub130,able,0,0.103335240286,0,speed_overlap,Speed plus motion
+able_Sub131,able,0,0.582104745853,1,speed_overlap,Speed plus motion
+able_Sub133,able,0,0.337887436738,0,speed_overlap,Speed plus motion
+able_Sub135,able,0,0.001166351608,0,speed_overlap,Speed plus motion
+able_Sub136,able,0,0.000451082625792,0,speed_overlap,Speed plus motion
+able_Sub138,able,0,0.166764494735,0,speed_overlap,Speed plus motion
+able_Sub14,able,0,0.0108495507131,0,speed_overlap,Speed plus motion
+able_Sub15,able,0,0.000523865820274,0,speed_overlap,Speed plus motion
+able_Sub16,able,0,0.000535336146016,0,speed_overlap,Speed plus motion
+able_Sub17,able,0,0.00133566306758,0,speed_overlap,Speed plus motion
+able_Sub18,able,0,0.0299496134645,0,speed_overlap,Speed plus motion
+able_Sub19,able,0,0.00277156959996,0,speed_overlap,Speed plus motion
+able_Sub20,able,0,3.54658082872e-05,0,speed_overlap,Speed plus motion
+able_Sub21,able,0,0.0346707465345,0,speed_overlap,Speed plus motion
+able_Sub22,able,0,0.392945468283,0,speed_overlap,Speed plus motion
+able_Sub23,able,0,0.000912274002526,0,speed_overlap,Speed plus motion
+able_Sub24,able,0,0.371293168574,0,speed_overlap,Speed plus motion
+able_Sub25,able,0,0.000777190021659,0,speed_overlap,Speed plus motion
+able_Sub26,able,0,0.000212313525714,0,speed_overlap,Speed plus motion
+able_Sub27,able,0,0.70509268087,1,speed_overlap,Speed plus motion
+able_Sub28,able,0,0.0151368691903,0,speed_overlap,Speed plus motion
+able_Sub29,able,0,0.382301143185,0,speed_overlap,Speed plus motion
+able_Sub32,able,0,0.0188034040345,0,speed_overlap,Speed plus motion
+able_Sub34,able,0,0.034296195821,0,speed_overlap,Speed plus motion
+able_Sub35,able,0,6.15850431389e-05,0,speed_overlap,Speed plus motion
+able_Sub36,able,0,0.00837520309904,0,speed_overlap,Speed plus motion
+able_Sub37,able,0,0.000238993362071,0,speed_overlap,Speed plus motion
+able_Sub38,able,0,0.0164936672647,0,speed_overlap,Speed plus motion
+able_Sub39,able,0,0.000129345336958,0,speed_overlap,Speed plus motion
+able_Sub40,able,0,0.797236137848,1,speed_overlap,Speed plus motion
+able_Sub41,able,0,0.000311191558374,0,speed_overlap,Speed plus motion
+able_Sub42,able,0,0.0040131652172,0,speed_overlap,Speed plus motion
+able_Sub44,able,0,8.71727023117e-05,0,speed_overlap,Speed plus motion
+able_Sub46,able,0,9.64375612626e-07,0,speed_overlap,Speed plus motion
+able_Sub47,able,0,0.00020416173548,0,speed_overlap,Speed plus motion
+able_Sub48,able,0,0.00013029530626,0,speed_overlap,Speed plus motion
+able_Sub49,able,0,0.00120880833996,0,speed_overlap,Speed plus motion
+able_Sub50,able,0,0.096838303187,0,speed_overlap,Speed plus motion
+able_Sub52,able,0,0.0124847905336,0,speed_overlap,Speed plus motion
+able_Sub55,able,0,0.000670189556804,0,speed_overlap,Speed plus motion
+able_Sub57,able,0,0.000324544355887,0,speed_overlap,Speed plus motion
+able_Sub59,able,0,0.0151238081296,0,speed_overlap,Speed plus motion
+able_Sub61,able,0,0.000524421396697,0,speed_overlap,Speed plus motion
+able_Sub62,able,0,0.0146337312491,0,speed_overlap,Speed plus motion
+able_Sub65,able,0,0.000787067889551,0,speed_overlap,Speed plus motion
+able_Sub66,able,0,0.247489839142,0,speed_overlap,Speed plus motion
+able_Sub67,able,0,0.000192201990387,0,speed_overlap,Speed plus motion
+able_Sub69,able,0,0.00259850087677,0,speed_overlap,Speed plus motion
+able_Sub70,able,0,0.0597307037608,0,speed_overlap,Speed plus motion
+able_Sub71,able,0,0.0169511613298,0,speed_overlap,Speed plus motion
+able_Sub72,able,0,0.00572694468417,0,speed_overlap,Speed plus motion
+able_Sub73,able,0,0.0119866372511,0,speed_overlap,Speed plus motion
+able_Sub74,able,0,0.00299494305825,0,speed_overlap,Speed plus motion
+able_Sub75,able,0,0.000208114429835,0,speed_overlap,Speed plus motion
+able_Sub76,able,0,0.01256105282,0,speed_overlap,Speed plus motion
+able_Sub77,able,0,0.000583131579024,0,speed_overlap,Speed plus motion
+able_Sub78,able,0,0.000227704891206,0,speed_overlap,Speed plus motion
+able_Sub79,able,0,0.00223035862733,0,speed_overlap,Speed plus motion
+able_Sub81,able,0,0.0073491678454,0,speed_overlap,Speed plus motion
+able_Sub83,able,0,0.00214191638355,0,speed_overlap,Speed plus motion
+able_Sub84,able,0,0.00227610349864,0,speed_overlap,Speed plus motion
+able_Sub85,able,0,0.015303319281,0,speed_overlap,Speed plus motion
+able_Sub87,able,0,0.000400195089225,0,speed_overlap,Speed plus motion
+able_Sub88,able,0,0.681927829158,1,speed_overlap,Speed plus motion
+able_Sub90,able,0,0.00790718257188,0,speed_overlap,Speed plus motion
+able_Sub92,able,0,0.00928977125095,0,speed_overlap,Speed plus motion
+able_Sub93,able,0,0.0851232824082,0,speed_overlap,Speed plus motion
+able_Sub94,able,0,0.00471766112967,0,speed_overlap,Speed plus motion
+able_Sub95,able,0,4.79906551722e-05,0,speed_overlap,Speed plus motion
+able_Sub96,able,0,7.03940274553e-05,0,speed_overlap,Speed plus motion
+able_Sub97,able,0,0.00629846795742,0,speed_overlap,Speed plus motion
+able_Sub98,able,0,7.04074525392e-05,0,speed_overlap,Speed plus motion
+able_Sub99,able,0,0.00617001460887,0,speed_overlap,Speed plus motion
+stroke_Sub02,stroke,1,0.106564930202,0,speed_overlap,Speed plus motion
+stroke_Sub06,stroke,1,0.999519712154,1,speed_overlap,Speed plus motion
+stroke_Sub12,stroke,1,0.0839036509273,0,speed_overlap,Speed plus motion
+stroke_Sub16,stroke,1,0.0584732207014,0,speed_overlap,Speed plus motion
+stroke_Sub17,stroke,1,0.0067230683691,0,speed_overlap,Speed plus motion
+stroke_Sub38,stroke,1,0.999856785091,1,speed_overlap,Speed plus motion
+stroke_Sub39,stroke,1,0.998364714447,1,speed_overlap,Speed plus motion
+stroke_Sub44,stroke,1,0.341855927097,0,speed_overlap,Speed plus motion
+stroke_Sub49,stroke,1,0.992432726473,1,speed_overlap,Speed plus motion
+stroke_Sub50,stroke,1,0.999154768551,1,speed_overlap,Speed plus motion
+able_Sub01,able,0,0.158864820423,0,speed_overlap,Random forest
+able_Sub02,able,0,0.298252615328,0,speed_overlap,Random forest
+able_Sub03,able,0,0.325519847261,0,speed_overlap,Random forest
+able_Sub04,able,0,0.0651008774167,0,speed_overlap,Random forest
+able_Sub05,able,0,0.365128609968,0,speed_overlap,Random forest
+able_Sub06,able,0,0.0278398579224,0,speed_overlap,Random forest
+able_Sub07,able,0,0.0557952791619,0,speed_overlap,Random forest
+able_Sub08,able,0,0.583458784012,1,speed_overlap,Random forest
+able_Sub09,able,0,0.243718962315,0,speed_overlap,Random forest
+able_Sub10,able,0,0.0499587802839,0,speed_overlap,Random forest
+able_Sub100,able,0,0.0239114010989,0,speed_overlap,Random forest
+able_Sub101,able,0,0.0287332062455,0,speed_overlap,Random forest
+able_Sub102,able,0,0.316431127335,0,speed_overlap,Random forest
+able_Sub103,able,0,0.0745297358505,0,speed_overlap,Random forest
+able_Sub105,able,0,0.168082528522,0,speed_overlap,Random forest
+able_Sub106,able,0,0.0412866298131,0,speed_overlap,Random forest
+able_Sub107,able,0,0.15012506703,0,speed_overlap,Random forest
+able_Sub108,able,0,0.0396528999777,0,speed_overlap,Random forest
+able_Sub109,able,0,0.00539215686275,0,speed_overlap,Random forest
+able_Sub11,able,0,0.0114695340502,0,speed_overlap,Random forest
+able_Sub110,able,0,0.0281810994738,0,speed_overlap,Random forest
+able_Sub111,able,0,0.0832890396142,0,speed_overlap,Random forest
+able_Sub112,able,0,0.0848757792577,0,speed_overlap,Random forest
+able_Sub113,able,0,0.236760650035,0,speed_overlap,Random forest
+able_Sub114,able,0,0.109874604369,0,speed_overlap,Random forest
+able_Sub115,able,0,0.101150689103,0,speed_overlap,Random forest
+able_Sub117,able,0,0.0116431451613,0,speed_overlap,Random forest
+able_Sub118,able,0,0.0446326771449,0,speed_overlap,Random forest
+able_Sub119,able,0,0.467919761061,0,speed_overlap,Random forest
+able_Sub12,able,0,0.119024038656,0,speed_overlap,Random forest
+able_Sub120,able,0,0.556902237897,1,speed_overlap,Random forest
+able_Sub121,able,0,0.188628558451,0,speed_overlap,Random forest
+able_Sub122,able,0,0.28042959808,0,speed_overlap,Random forest
+able_Sub123,able,0,0.358188899371,0,speed_overlap,Random forest
+able_Sub124,able,0,0.0884218841071,0,speed_overlap,Random forest
+able_Sub127,able,0,0.148347918893,0,speed_overlap,Random forest
+able_Sub129,able,0,0.390979186608,0,speed_overlap,Random forest
+able_Sub13,able,0,0.356584679046,0,speed_overlap,Random forest
+able_Sub130,able,0,0.194806866837,0,speed_overlap,Random forest
+able_Sub131,able,0,0.461537506053,0,speed_overlap,Random forest
+able_Sub133,able,0,0.157690776242,0,speed_overlap,Random forest
+able_Sub135,able,0,0.087566801889,0,speed_overlap,Random forest
+able_Sub136,able,0,0.0584837933164,0,speed_overlap,Random forest
+able_Sub138,able,0,0.0383351045096,0,speed_overlap,Random forest
+able_Sub14,able,0,0.0332102192425,0,speed_overlap,Random forest
+able_Sub15,able,0,0.0333907657658,0,speed_overlap,Random forest
+able_Sub16,able,0,0.0503659948925,0,speed_overlap,Random forest
+able_Sub17,able,0,0.127683701764,0,speed_overlap,Random forest
+able_Sub18,able,0,0.29438144717,0,speed_overlap,Random forest
+able_Sub19,able,0,0.0229427085218,0,speed_overlap,Random forest
+able_Sub20,able,0,0.137806570777,0,speed_overlap,Random forest
+able_Sub21,able,0,0.0824324897795,0,speed_overlap,Random forest
+able_Sub22,able,0,0.228874700266,0,speed_overlap,Random forest
+able_Sub23,able,0,0.0416101055807,0,speed_overlap,Random forest
+able_Sub24,able,0,0.33605888442,0,speed_overlap,Random forest
+able_Sub25,able,0,0,0,speed_overlap,Random forest
+able_Sub26,able,0,0.0518659858568,0,speed_overlap,Random forest
+able_Sub27,able,0,0.348862011731,0,speed_overlap,Random forest
+able_Sub28,able,0,0.086917781236,0,speed_overlap,Random forest
+able_Sub29,able,0,0.045989379087,0,speed_overlap,Random forest
+able_Sub32,able,0,0.0160100459937,0,speed_overlap,Random forest
+able_Sub34,able,0,0.0307626746268,0,speed_overlap,Random forest
+able_Sub35,able,0,0.0318353481744,0,speed_overlap,Random forest
+able_Sub36,able,0,0.0210304487179,0,speed_overlap,Random forest
+able_Sub37,able,0,0.00632183908046,0,speed_overlap,Random forest
+able_Sub38,able,0,0.0925693703292,0,speed_overlap,Random forest
+able_Sub39,able,0,0.0822033737685,0,speed_overlap,Random forest
+able_Sub40,able,0,0.251248384222,0,speed_overlap,Random forest
+able_Sub41,able,0,0.0125718390805,0,speed_overlap,Random forest
+able_Sub42,able,0,0.0911493507381,0,speed_overlap,Random forest
+able_Sub44,able,0,0.00509259259259,0,speed_overlap,Random forest
+able_Sub46,able,0,0.0542092618111,0,speed_overlap,Random forest
+able_Sub47,able,0,0.00591397849462,0,speed_overlap,Random forest
+able_Sub48,able,0,0.0151016949153,0,speed_overlap,Random forest
+able_Sub49,able,0,0.0432019732014,0,speed_overlap,Random forest
+able_Sub50,able,0,0.0819064936509,0,speed_overlap,Random forest
+able_Sub52,able,0,0.00763888888889,0,speed_overlap,Random forest
+able_Sub55,able,0,0.0688775653827,0,speed_overlap,Random forest
+able_Sub57,able,0,0.0245516569201,0,speed_overlap,Random forest
+able_Sub59,able,0,0.0550988781008,0,speed_overlap,Random forest
+able_Sub61,able,0,0.0991590031998,0,speed_overlap,Random forest
+able_Sub62,able,0,0.0913889662947,0,speed_overlap,Random forest
+able_Sub65,able,0,0.0194726596803,0,speed_overlap,Random forest
+able_Sub66,able,0,0.114639119727,0,speed_overlap,Random forest
+able_Sub67,able,0,0.0457414369256,0,speed_overlap,Random forest
+able_Sub69,able,0,0.0327286699655,0,speed_overlap,Random forest
+able_Sub70,able,0,0.0500048831835,0,speed_overlap,Random forest
+able_Sub71,able,0,0.0579634276008,0,speed_overlap,Random forest
+able_Sub72,able,0,0.0545146904175,0,speed_overlap,Random forest
+able_Sub73,able,0,0.0743551831366,0,speed_overlap,Random forest
+able_Sub74,able,0,0.041902085994,0,speed_overlap,Random forest
+able_Sub75,able,0,0.0379609361666,0,speed_overlap,Random forest
+able_Sub76,able,0,0.0310062588721,0,speed_overlap,Random forest
+able_Sub77,able,0,0.0265091308885,0,speed_overlap,Random forest
+able_Sub78,able,0,0.0311412037037,0,speed_overlap,Random forest
+able_Sub79,able,0,0.0229070378151,0,speed_overlap,Random forest
+able_Sub81,able,0,0.022546304068,0,speed_overlap,Random forest
+able_Sub83,able,0,0.037869698507,0,speed_overlap,Random forest
+able_Sub84,able,0,0.0308834120068,0,speed_overlap,Random forest
+able_Sub85,able,0,0.021568627451,0,speed_overlap,Random forest
+able_Sub87,able,0,0.00539215686275,0,speed_overlap,Random forest
+able_Sub88,able,0,0.186800962615,0,speed_overlap,Random forest
+able_Sub90,able,0,0.0761365046491,0,speed_overlap,Random forest
+able_Sub92,able,0,0.0378607759532,0,speed_overlap,Random forest
+able_Sub93,able,0,0.0700685058135,0,speed_overlap,Random forest
+able_Sub94,able,0,0.0325351596803,0,speed_overlap,Random forest
+able_Sub95,able,0,0.0294499921505,0,speed_overlap,Random forest
+able_Sub96,able,0,0.0201325103685,0,speed_overlap,Random forest
+able_Sub97,able,0,0.0514468905526,0,speed_overlap,Random forest
+able_Sub98,able,0,0.0491235068974,0,speed_overlap,Random forest
+able_Sub99,able,0,0.084175053019,0,speed_overlap,Random forest
+stroke_Sub02,stroke,1,0.251204517223,0,speed_overlap,Random forest
+stroke_Sub06,stroke,1,0.618521099889,1,speed_overlap,Random forest
+stroke_Sub12,stroke,1,0.540483947688,1,speed_overlap,Random forest
+stroke_Sub16,stroke,1,0.370595932473,0,speed_overlap,Random forest
+stroke_Sub17,stroke,1,0.497304102678,0,speed_overlap,Random forest
+stroke_Sub38,stroke,1,0.835040624992,1,speed_overlap,Random forest
+stroke_Sub39,stroke,1,0.569439246217,1,speed_overlap,Random forest
+stroke_Sub44,stroke,1,0.428036430677,0,speed_overlap,Random forest
+stroke_Sub49,stroke,1,0.768807711813,1,speed_overlap,Random forest
+stroke_Sub50,stroke,1,0.738954398275,1,speed_overlap,Random forest
+able_Sub01,able,0,0.5,1,complete_emg,Majority
+able_Sub02,able,0,0.5,1,complete_emg,Majority
+able_Sub05,able,0,0.5,1,complete_emg,Majority
+able_Sub06,able,0,0.5,1,complete_emg,Majority
+able_Sub07,able,0,0.5,1,complete_emg,Majority
+able_Sub08,able,0,0.5,1,complete_emg,Majority
+able_Sub10,able,0,0.5,1,complete_emg,Majority
+able_Sub102,able,0,0.5,1,complete_emg,Majority
+able_Sub103,able,0,0.5,1,complete_emg,Majority
+able_Sub106,able,0,0.5,1,complete_emg,Majority
+able_Sub112,able,0,0.5,1,complete_emg,Majority
+able_Sub16,able,0,0.5,1,complete_emg,Majority
+able_Sub17,able,0,0.5,1,complete_emg,Majority
+able_Sub18,able,0,0.5,1,complete_emg,Majority
+able_Sub20,able,0,0.5,1,complete_emg,Majority
+able_Sub22,able,0,0.5,1,complete_emg,Majority
+able_Sub24,able,0,0.5,1,complete_emg,Majority
+able_Sub28,able,0,0.5,1,complete_emg,Majority
+able_Sub32,able,0,0.5,1,complete_emg,Majority
+able_Sub33,able,0,0.5,1,complete_emg,Majority
+able_Sub34,able,0,0.5,1,complete_emg,Majority
+able_Sub52,able,0,0.5,1,complete_emg,Majority
+able_Sub55,able,0,0.5,1,complete_emg,Majority
+able_Sub58,able,0,0.5,1,complete_emg,Majority
+able_Sub60,able,0,0.5,1,complete_emg,Majority
+able_Sub67,able,0,0.5,1,complete_emg,Majority
+able_Sub68,able,0,0.5,1,complete_emg,Majority
+able_Sub70,able,0,0.5,1,complete_emg,Majority
+able_Sub71,able,0,0.5,1,complete_emg,Majority
+able_Sub76,able,0,0.5,1,complete_emg,Majority
+able_Sub87,able,0,0.5,1,complete_emg,Majority
+able_Sub88,able,0,0.5,1,complete_emg,Majority
+able_Sub90,able,0,0.5,1,complete_emg,Majority
+able_Sub93,able,0,0.5,1,complete_emg,Majority
+able_Sub98,able,0,0.5,1,complete_emg,Majority
+able_Sub99,able,0,0.5,1,complete_emg,Majority
+stroke_Sub01,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub02,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub03,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub04,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub05,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub06,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub07,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub09,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub10,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub11,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub12,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub14,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub15,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub16,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub17,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub18,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub19,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub20,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub21,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub22,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub23,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub24,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub25,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub26,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub27,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub28,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub29,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub30,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub31,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub32,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub33,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub34,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub35,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub36,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub38,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub39,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub40,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub41,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub42,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub44,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub49,stroke,1,0.5,1,complete_emg,Majority
+stroke_Sub50,stroke,1,0.5,1,complete_emg,Majority
+able_Sub01,able,0,0.253056623239,0,complete_emg,Speed
+able_Sub02,able,0,0.468094584037,0,complete_emg,Speed
+able_Sub05,able,0,0.649744973346,1,complete_emg,Speed
+able_Sub06,able,0,0.0685037856779,0,complete_emg,Speed
+able_Sub07,able,0,0.148831536077,0,complete_emg,Speed
+able_Sub08,able,0,0.151640172375,0,complete_emg,Speed
+able_Sub10,able,0,0.243715403066,0,complete_emg,Speed
+able_Sub102,able,0,0.24954482105,0,complete_emg,Speed
+able_Sub103,able,0,0.320056572626,0,complete_emg,Speed
+able_Sub106,able,0,0.0956182741833,0,complete_emg,Speed
+able_Sub112,able,0,0.138401104025,0,complete_emg,Speed
+able_Sub16,able,0,0.150743250102,0,complete_emg,Speed
+able_Sub17,able,0,0.199932804431,0,complete_emg,Speed
+able_Sub18,able,0,0.171969872341,0,complete_emg,Speed
+able_Sub20,able,0,0.377596887345,0,complete_emg,Speed
+able_Sub22,able,0,0.357693983235,0,complete_emg,Speed
+able_Sub24,able,0,0.127049833253,0,complete_emg,Speed
+able_Sub28,able,0,0.205116481538,0,complete_emg,Speed
+able_Sub32,able,0,0.237878687554,0,complete_emg,Speed
+able_Sub33,able,0,0.0294182214676,0,complete_emg,Speed
+able_Sub34,able,0,0.119386291285,0,complete_emg,Speed
+able_Sub52,able,0,0.284558627267,0,complete_emg,Speed
+able_Sub55,able,0,0.266172062941,0,complete_emg,Speed
+able_Sub58,able,0,0.0238000215002,0,complete_emg,Speed
+able_Sub60,able,0,0.0136123131018,0,complete_emg,Speed
+able_Sub67,able,0,0.182658684554,0,complete_emg,Speed
+able_Sub68,able,0,0.0105677673994,0,complete_emg,Speed
+able_Sub70,able,0,0.139255900802,0,complete_emg,Speed
+able_Sub71,able,0,0.0513562152042,0,complete_emg,Speed
+able_Sub76,able,0,0.12390790314,0,complete_emg,Speed
+able_Sub87,able,0,0.117953856308,0,complete_emg,Speed
+able_Sub88,able,0,0.118070461467,0,complete_emg,Speed
+able_Sub90,able,0,0.279349766781,0,complete_emg,Speed
+able_Sub93,able,0,0.141890254234,0,complete_emg,Speed
+able_Sub98,able,0,0.13629854262,0,complete_emg,Speed
+able_Sub99,able,0,0.0628248875435,0,complete_emg,Speed
+stroke_Sub01,stroke,1,0.982514681336,1,complete_emg,Speed
+stroke_Sub02,stroke,1,0.448613627807,0,complete_emg,Speed
+stroke_Sub03,stroke,1,0.993028066499,1,complete_emg,Speed
+stroke_Sub04,stroke,1,0.804121215562,1,complete_emg,Speed
+stroke_Sub05,stroke,1,0.991778721615,1,complete_emg,Speed
+stroke_Sub06,stroke,1,0.515388723678,1,complete_emg,Speed
+stroke_Sub07,stroke,1,0.964221384458,1,complete_emg,Speed
+stroke_Sub09,stroke,1,0.836376660141,1,complete_emg,Speed
+stroke_Sub10,stroke,1,0.984351359204,1,complete_emg,Speed
+stroke_Sub11,stroke,1,0.983534185156,1,complete_emg,Speed
+stroke_Sub12,stroke,1,0.516605179101,1,complete_emg,Speed
+stroke_Sub14,stroke,1,0.839590497945,1,complete_emg,Speed
+stroke_Sub15,stroke,1,0.951516549062,1,complete_emg,Speed
+stroke_Sub16,stroke,1,0.0330017544082,0,complete_emg,Speed
+stroke_Sub17,stroke,1,0.47258178604,0,complete_emg,Speed
+stroke_Sub18,stroke,1,0.969603416111,1,complete_emg,Speed
+stroke_Sub19,stroke,1,0.981774390761,1,complete_emg,Speed
+stroke_Sub20,stroke,1,0.989226416675,1,complete_emg,Speed
+stroke_Sub21,stroke,1,0.96860167528,1,complete_emg,Speed
+stroke_Sub22,stroke,1,0.942152621459,1,complete_emg,Speed
+stroke_Sub23,stroke,1,0.807373731009,1,complete_emg,Speed
+stroke_Sub24,stroke,1,0.971054901465,1,complete_emg,Speed
+stroke_Sub25,stroke,1,0.993047343196,1,complete_emg,Speed
+stroke_Sub26,stroke,1,0.972081314427,1,complete_emg,Speed
+stroke_Sub27,stroke,1,0.68276341438,1,complete_emg,Speed
+stroke_Sub28,stroke,1,0.98708241196,1,complete_emg,Speed
+stroke_Sub29,stroke,1,0.880564328458,1,complete_emg,Speed
+stroke_Sub30,stroke,1,0.944828544344,1,complete_emg,Speed
+stroke_Sub31,stroke,1,0.9728337855,1,complete_emg,Speed
+stroke_Sub32,stroke,1,0.911889436823,1,complete_emg,Speed
+stroke_Sub33,stroke,1,0.985925409376,1,complete_emg,Speed
+stroke_Sub34,stroke,1,0.98594289724,1,complete_emg,Speed
+stroke_Sub35,stroke,1,0.769593627873,1,complete_emg,Speed
+stroke_Sub36,stroke,1,0.985514579431,1,complete_emg,Speed
+stroke_Sub38,stroke,1,0.610154083562,1,complete_emg,Speed
+stroke_Sub39,stroke,1,0.173931186521,0,complete_emg,Speed
+stroke_Sub40,stroke,1,0.984253238601,1,complete_emg,Speed
+stroke_Sub41,stroke,1,0.988710562268,1,complete_emg,Speed
+stroke_Sub42,stroke,1,0.982744634525,1,complete_emg,Speed
+stroke_Sub44,stroke,1,0.131391904967,0,complete_emg,Speed
+stroke_Sub49,stroke,1,0.621583794955,1,complete_emg,Speed
+stroke_Sub50,stroke,1,0.586008003498,1,complete_emg,Speed
+able_Sub01,able,0,0.170593544642,0,complete_emg,Motion and timing
+able_Sub02,able,0,0.258126474224,0,complete_emg,Motion and timing
+able_Sub05,able,0,0.429388750891,0,complete_emg,Motion and timing
+able_Sub06,able,0,0.132497720517,0,complete_emg,Motion and timing
+able_Sub07,able,0,0.058211363657,0,complete_emg,Motion and timing
+able_Sub08,able,0,0.353074606033,0,complete_emg,Motion and timing
+able_Sub10,able,0,0.182424990532,0,complete_emg,Motion and timing
+able_Sub102,able,0,0.0642448171308,0,complete_emg,Motion and timing
+able_Sub103,able,0,0.0984218401295,0,complete_emg,Motion and timing
+able_Sub106,able,0,0.0687395287982,0,complete_emg,Motion and timing
+able_Sub112,able,0,0.0749089025433,0,complete_emg,Motion and timing
+able_Sub16,able,0,0.0467916345924,0,complete_emg,Motion and timing
+able_Sub17,able,0,0.0401573701589,0,complete_emg,Motion and timing
+able_Sub18,able,0,0.147383356055,0,complete_emg,Motion and timing
+able_Sub20,able,0,0.0171418593611,0,complete_emg,Motion and timing
+able_Sub22,able,0,0.460343786127,0,complete_emg,Motion and timing
+able_Sub24,able,0,0.185807952699,0,complete_emg,Motion and timing
+able_Sub28,able,0,0.0741925079846,0,complete_emg,Motion and timing
+able_Sub32,able,0,0.0591729181624,0,complete_emg,Motion and timing
+able_Sub33,able,0,0.127627093142,0,complete_emg,Motion and timing
+able_Sub34,able,0,0.0841758130814,0,complete_emg,Motion and timing
+able_Sub52,able,0,0.0248434635437,0,complete_emg,Motion and timing
+able_Sub55,able,0,0.0280464425551,0,complete_emg,Motion and timing
+able_Sub58,able,0,0.149692556806,0,complete_emg,Motion and timing
+able_Sub60,able,0,0.214523175947,0,complete_emg,Motion and timing
+able_Sub67,able,0,0.00637516613625,0,complete_emg,Motion and timing
+able_Sub68,able,0,0.0471381121912,0,complete_emg,Motion and timing
+able_Sub70,able,0,0.0702459559715,0,complete_emg,Motion and timing
+able_Sub71,able,0,0.0937484115272,0,complete_emg,Motion and timing
+able_Sub76,able,0,0.0352697992825,0,complete_emg,Motion and timing
+able_Sub87,able,0,0.024793534543,0,complete_emg,Motion and timing
+able_Sub88,able,0,0.614143500134,1,complete_emg,Motion and timing
+able_Sub90,able,0,0.0214058148364,0,complete_emg,Motion and timing
+able_Sub93,able,0,0.0955320645852,0,complete_emg,Motion and timing
+able_Sub98,able,0,0.00802425316137,0,complete_emg,Motion and timing
+able_Sub99,able,0,0.042404775129,0,complete_emg,Motion and timing
+stroke_Sub01,stroke,1,0.999998708115,1,complete_emg,Motion and timing
+stroke_Sub02,stroke,1,0.368598740461,0,complete_emg,Motion and timing
+stroke_Sub03,stroke,1,0.999999998609,1,complete_emg,Motion and timing
+stroke_Sub04,stroke,1,0.981516154864,1,complete_emg,Motion and timing
+stroke_Sub05,stroke,1,0.999999508284,1,complete_emg,Motion and timing
+stroke_Sub06,stroke,1,0.774117614968,1,complete_emg,Motion and timing
+stroke_Sub07,stroke,1,0.986234484007,1,complete_emg,Motion and timing
+stroke_Sub09,stroke,1,0.560430089762,1,complete_emg,Motion and timing
+stroke_Sub10,stroke,1,0.998895223299,1,complete_emg,Motion and timing
+stroke_Sub11,stroke,1,0.997807362876,1,complete_emg,Motion and timing
+stroke_Sub12,stroke,1,0.297138648174,0,complete_emg,Motion and timing
+stroke_Sub14,stroke,1,0.902304911722,1,complete_emg,Motion and timing
+stroke_Sub15,stroke,1,0.837318863723,1,complete_emg,Motion and timing
+stroke_Sub16,stroke,1,0.271562539631,0,complete_emg,Motion and timing
+stroke_Sub17,stroke,1,0.71716842398,1,complete_emg,Motion and timing
+stroke_Sub18,stroke,1,0.998203429975,1,complete_emg,Motion and timing
+stroke_Sub19,stroke,1,0.99998449601,1,complete_emg,Motion and timing
+stroke_Sub20,stroke,1,0.999994717274,1,complete_emg,Motion and timing
+stroke_Sub21,stroke,1,0.998501417752,1,complete_emg,Motion and timing
+stroke_Sub22,stroke,1,0.997686812771,1,complete_emg,Motion and timing
+stroke_Sub23,stroke,1,0.232153359234,0,complete_emg,Motion and timing
+stroke_Sub24,stroke,1,0.999754547002,1,complete_emg,Motion and timing
+stroke_Sub25,stroke,1,1,1,complete_emg,Motion and timing
+stroke_Sub26,stroke,1,0.999997475169,1,complete_emg,Motion and timing
+stroke_Sub27,stroke,1,0.861038360111,1,complete_emg,Motion and timing
+stroke_Sub28,stroke,1,0.999961123434,1,complete_emg,Motion and timing
+stroke_Sub29,stroke,1,0.99627774039,1,complete_emg,Motion and timing
+stroke_Sub30,stroke,1,0.998159135937,1,complete_emg,Motion and timing
+stroke_Sub31,stroke,1,0.99994036813,1,complete_emg,Motion and timing
+stroke_Sub32,stroke,1,0.889334586479,1,complete_emg,Motion and timing
+stroke_Sub33,stroke,1,0.993567652974,1,complete_emg,Motion and timing
+stroke_Sub34,stroke,1,0.999955601559,1,complete_emg,Motion and timing
+stroke_Sub35,stroke,1,0.99709208214,1,complete_emg,Motion and timing
+stroke_Sub36,stroke,1,0.999998538453,1,complete_emg,Motion and timing
+stroke_Sub38,stroke,1,0.926985838089,1,complete_emg,Motion and timing
+stroke_Sub39,stroke,1,0.54023872473,1,complete_emg,Motion and timing
+stroke_Sub40,stroke,1,0.994741451454,1,complete_emg,Motion and timing
+stroke_Sub41,stroke,1,0.999970739917,1,complete_emg,Motion and timing
+stroke_Sub42,stroke,1,0.985905177564,1,complete_emg,Motion and timing
+stroke_Sub44,stroke,1,0.403943849598,0,complete_emg,Motion and timing
+stroke_Sub49,stroke,1,0.807085404732,1,complete_emg,Motion and timing
+stroke_Sub50,stroke,1,0.624012984677,1,complete_emg,Motion and timing
+able_Sub01,able,0,0.219900956773,0,complete_emg,Speed plus motion
+able_Sub02,able,0,0.27468433325,0,complete_emg,Speed plus motion
+able_Sub05,able,0,0.496484552087,0,complete_emg,Speed plus motion
+able_Sub06,able,0,0.0821612889037,0,complete_emg,Speed plus motion
+able_Sub07,able,0,0.0545006350689,0,complete_emg,Speed plus motion
+able_Sub08,able,0,0.319902752976,0,complete_emg,Speed plus motion
+able_Sub10,able,0,0.215245934422,0,complete_emg,Speed plus motion
+able_Sub102,able,0,0.0690420013659,0,complete_emg,Speed plus motion
+able_Sub103,able,0,0.107581307404,0,complete_emg,Speed plus motion
+able_Sub106,able,0,0.0411983706087,0,complete_emg,Speed plus motion
+able_Sub112,able,0,0.072648393897,0,complete_emg,Speed plus motion
+able_Sub16,able,0,0.0351374117292,0,complete_emg,Speed plus motion
+able_Sub17,able,0,0.0373489401198,0,complete_emg,Speed plus motion
+able_Sub18,able,0,0.133569093985,0,complete_emg,Speed plus motion
+able_Sub20,able,0,0.0256470578089,0,complete_emg,Speed plus motion
+able_Sub22,able,0,0.447795169507,0,complete_emg,Speed plus motion
+able_Sub24,able,0,0.169460108083,0,complete_emg,Speed plus motion
+able_Sub28,able,0,0.0726837790875,0,complete_emg,Speed plus motion
+able_Sub32,able,0,0.0581205369566,0,complete_emg,Speed plus motion
+able_Sub33,able,0,0.0647057554929,0,complete_emg,Speed plus motion
+able_Sub34,able,0,0.0710544571538,0,complete_emg,Speed plus motion
+able_Sub52,able,0,0.0433507840345,0,complete_emg,Speed plus motion
+able_Sub55,able,0,0.0246091022476,0,complete_emg,Speed plus motion
+able_Sub58,able,0,0.0801348436304,0,complete_emg,Speed plus motion
+able_Sub60,able,0,0.0831937217496,0,complete_emg,Speed plus motion
+able_Sub67,able,0,0.00608758406004,0,complete_emg,Speed plus motion
+able_Sub68,able,0,0.0188289850644,0,complete_emg,Speed plus motion
+able_Sub70,able,0,0.0885680398756,0,complete_emg,Speed plus motion
+able_Sub71,able,0,0.0520417403683,0,complete_emg,Speed plus motion
+able_Sub76,able,0,0.041553352099,0,complete_emg,Speed plus motion
+able_Sub87,able,0,0.0165129245166,0,complete_emg,Speed plus motion
+able_Sub88,able,0,0.38588436523,0,complete_emg,Speed plus motion
+able_Sub90,able,0,0.0236918821115,0,complete_emg,Speed plus motion
+able_Sub93,able,0,0.110505994288,0,complete_emg,Speed plus motion
+able_Sub98,able,0,0.00683140241506,0,complete_emg,Speed plus motion
+able_Sub99,able,0,0.0262731912543,0,complete_emg,Speed plus motion
+stroke_Sub01,stroke,1,0.999996796251,1,complete_emg,Speed plus motion
+stroke_Sub02,stroke,1,0.380124598572,0,complete_emg,Speed plus motion
+stroke_Sub03,stroke,1,0.9999999927,1,complete_emg,Speed plus motion
+stroke_Sub04,stroke,1,0.984485174957,1,complete_emg,Speed plus motion
+stroke_Sub05,stroke,1,0.999997320133,1,complete_emg,Speed plus motion
+stroke_Sub06,stroke,1,0.841331452695,1,complete_emg,Speed plus motion
+stroke_Sub07,stroke,1,0.991878186592,1,complete_emg,Speed plus motion
+stroke_Sub09,stroke,1,0.752479804896,1,complete_emg,Speed plus motion
+stroke_Sub10,stroke,1,0.998860580165,1,complete_emg,Speed plus motion
+stroke_Sub11,stroke,1,0.997076970976,1,complete_emg,Speed plus motion
+stroke_Sub12,stroke,1,0.339211636686,0,complete_emg,Speed plus motion
+stroke_Sub14,stroke,1,0.955060960956,1,complete_emg,Speed plus motion
+stroke_Sub15,stroke,1,0.917969775232,1,complete_emg,Speed plus motion
+stroke_Sub16,stroke,1,0.138573463254,0,complete_emg,Speed plus motion
+stroke_Sub17,stroke,1,0.798334423388,1,complete_emg,Speed plus motion
+stroke_Sub18,stroke,1,0.998383078922,1,complete_emg,Speed plus motion
+stroke_Sub19,stroke,1,0.999977820639,1,complete_emg,Speed plus motion
+stroke_Sub20,stroke,1,0.999989326132,1,complete_emg,Speed plus motion
+stroke_Sub21,stroke,1,0.999134385716,1,complete_emg,Speed plus motion
+stroke_Sub22,stroke,1,0.998059663251,1,complete_emg,Speed plus motion
+stroke_Sub23,stroke,1,0.271490485343,0,complete_emg,Speed plus motion
+stroke_Sub24,stroke,1,0.999611006569,1,complete_emg,Speed plus motion
+stroke_Sub25,stroke,1,0.999999999998,1,complete_emg,Speed plus motion
+stroke_Sub26,stroke,1,0.999995915019,1,complete_emg,Speed plus motion
+stroke_Sub27,stroke,1,0.886279785258,1,complete_emg,Speed plus motion
+stroke_Sub28,stroke,1,0.999907098246,1,complete_emg,Speed plus motion
+stroke_Sub29,stroke,1,0.994811550809,1,complete_emg,Speed plus motion
+stroke_Sub30,stroke,1,0.99794305209,1,complete_emg,Speed plus motion
+stroke_Sub31,stroke,1,0.999920723112,1,complete_emg,Speed plus motion
+stroke_Sub32,stroke,1,0.920996424329,1,complete_emg,Speed plus motion
+stroke_Sub33,stroke,1,0.991832141106,1,complete_emg,Speed plus motion
+stroke_Sub34,stroke,1,0.999903303855,1,complete_emg,Speed plus motion
+stroke_Sub35,stroke,1,0.995676247883,1,complete_emg,Speed plus motion
+stroke_Sub36,stroke,1,0.999996899891,1,complete_emg,Speed plus motion
+stroke_Sub38,stroke,1,0.937619897351,1,complete_emg,Speed plus motion
+stroke_Sub39,stroke,1,0.538316661758,1,complete_emg,Speed plus motion
+stroke_Sub40,stroke,1,0.994024574229,1,complete_emg,Speed plus motion
+stroke_Sub41,stroke,1,0.999973148538,1,complete_emg,Speed plus motion
+stroke_Sub42,stroke,1,0.98701176252,1,complete_emg,Speed plus motion
+stroke_Sub44,stroke,1,0.381468720395,0,complete_emg,Speed plus motion
+stroke_Sub49,stroke,1,0.893076400176,1,complete_emg,Speed plus motion
+stroke_Sub50,stroke,1,0.74644949839,1,complete_emg,Speed plus motion
+able_Sub01,able,0,0.334143182283,0,complete_emg,EMG
+able_Sub02,able,0,0.955863929399,1,complete_emg,EMG
+able_Sub05,able,0,0.0579236494822,0,complete_emg,EMG
+able_Sub06,able,0,0.0937846452352,0,complete_emg,EMG
+able_Sub07,able,0,0.594193618911,1,complete_emg,EMG
+able_Sub08,able,0,0.201209682051,0,complete_emg,EMG
+able_Sub10,able,0,0.139675402882,0,complete_emg,EMG
+able_Sub102,able,0,0.654692138427,1,complete_emg,EMG
+able_Sub103,able,0,0.0429862076642,0,complete_emg,EMG
+able_Sub106,able,0,0.0136318534848,0,complete_emg,EMG
+able_Sub112,able,0,0.00576177459005,0,complete_emg,EMG
+able_Sub16,able,0,0.488125469743,0,complete_emg,EMG
+able_Sub17,able,0,0.149288983489,0,complete_emg,EMG
+able_Sub18,able,0,0.0752762348293,0,complete_emg,EMG
+able_Sub20,able,0,0.691448063715,1,complete_emg,EMG
+able_Sub22,able,0,0.680222264705,1,complete_emg,EMG
+able_Sub24,able,0,0.0407336178181,0,complete_emg,EMG
+able_Sub28,able,0,0.391916745591,0,complete_emg,EMG
+able_Sub32,able,0,0.314086065016,0,complete_emg,EMG
+able_Sub33,able,0,0.349322090549,0,complete_emg,EMG
+able_Sub34,able,0,0.0538608958109,0,complete_emg,EMG
+able_Sub52,able,0,0.359191985083,0,complete_emg,EMG
+able_Sub55,able,0,0.216118499531,0,complete_emg,EMG
+able_Sub58,able,0,0.0608503341471,0,complete_emg,EMG
+able_Sub60,able,0,0.0101863965339,0,complete_emg,EMG
+able_Sub67,able,0,0.0295298852333,0,complete_emg,EMG
+able_Sub68,able,0,0.0281633653626,0,complete_emg,EMG
+able_Sub70,able,0,0.576140087856,1,complete_emg,EMG
+able_Sub71,able,0,0.0733370246887,0,complete_emg,EMG
+able_Sub76,able,0,0.0249354617201,0,complete_emg,EMG
+able_Sub87,able,0,0.102418644378,0,complete_emg,EMG
+able_Sub88,able,0,0.48583572773,0,complete_emg,EMG
+able_Sub90,able,0,0.015223939193,0,complete_emg,EMG
+able_Sub93,able,0,0.0253408684149,0,complete_emg,EMG
+able_Sub98,able,0,0.0911130761334,0,complete_emg,EMG
+able_Sub99,able,0,0.0134277141803,0,complete_emg,EMG
+stroke_Sub01,stroke,1,0.592699468586,1,complete_emg,EMG
+stroke_Sub02,stroke,1,0.938858679433,1,complete_emg,EMG
+stroke_Sub03,stroke,1,0.98409886281,1,complete_emg,EMG
+stroke_Sub04,stroke,1,0.882747443084,1,complete_emg,EMG
+stroke_Sub05,stroke,1,0.916494330044,1,complete_emg,EMG
+stroke_Sub06,stroke,1,0.921919992651,1,complete_emg,EMG
+stroke_Sub07,stroke,1,0.998183329811,1,complete_emg,EMG
+stroke_Sub09,stroke,1,0.9900939714,1,complete_emg,EMG
+stroke_Sub10,stroke,1,0.957097142899,1,complete_emg,EMG
+stroke_Sub11,stroke,1,0.962985295044,1,complete_emg,EMG
+stroke_Sub12,stroke,1,0.319460861866,0,complete_emg,EMG
+stroke_Sub14,stroke,1,0.611075339168,1,complete_emg,EMG
+stroke_Sub15,stroke,1,0.67988967102,1,complete_emg,EMG
+stroke_Sub16,stroke,1,0.794820425894,1,complete_emg,EMG
+stroke_Sub17,stroke,1,0.805909913892,1,complete_emg,EMG
+stroke_Sub18,stroke,1,0.997752081056,1,complete_emg,EMG
+stroke_Sub19,stroke,1,0.856059731125,1,complete_emg,EMG
+stroke_Sub20,stroke,1,0.68559136144,1,complete_emg,EMG
+stroke_Sub21,stroke,1,0.939769948746,1,complete_emg,EMG
+stroke_Sub22,stroke,1,0.237320978823,0,complete_emg,EMG
+stroke_Sub23,stroke,1,0.691580818649,1,complete_emg,EMG
+stroke_Sub24,stroke,1,0.991642936966,1,complete_emg,EMG
+stroke_Sub25,stroke,1,0.596965420388,1,complete_emg,EMG
+stroke_Sub26,stroke,1,0.928436995968,1,complete_emg,EMG
+stroke_Sub27,stroke,1,0.706882008028,1,complete_emg,EMG
+stroke_Sub28,stroke,1,0.813283931002,1,complete_emg,EMG
+stroke_Sub29,stroke,1,0.90379243182,1,complete_emg,EMG
+stroke_Sub30,stroke,1,0.0340297258225,0,complete_emg,EMG
+stroke_Sub31,stroke,1,0.752049595252,1,complete_emg,EMG
+stroke_Sub32,stroke,1,0.108307182408,0,complete_emg,EMG
+stroke_Sub33,stroke,1,0.973225157321,1,complete_emg,EMG
+stroke_Sub34,stroke,1,0.970791649028,1,complete_emg,EMG
+stroke_Sub35,stroke,1,0.995473172096,1,complete_emg,EMG
+stroke_Sub36,stroke,1,0.374726177166,0,complete_emg,EMG
+stroke_Sub38,stroke,1,0.976505452036,1,complete_emg,EMG
+stroke_Sub39,stroke,1,0.169397998218,0,complete_emg,EMG
+stroke_Sub40,stroke,1,0.973788937285,1,complete_emg,EMG
+stroke_Sub41,stroke,1,0.763049822738,1,complete_emg,EMG
+stroke_Sub42,stroke,1,0.798242808197,1,complete_emg,EMG
+stroke_Sub44,stroke,1,0.930110171397,1,complete_emg,EMG
+stroke_Sub49,stroke,1,0.959389450602,1,complete_emg,EMG
+stroke_Sub50,stroke,1,0.784972150448,1,complete_emg,EMG
+able_Sub01,able,0,0.107453678353,0,complete_emg,Speed plus motion plus EMG
+able_Sub02,able,0,0.847695569072,1,complete_emg,Speed plus motion plus EMG
+able_Sub05,able,0,0.155844897125,0,complete_emg,Speed plus motion plus EMG
+able_Sub06,able,0,0.0173869028144,0,complete_emg,Speed plus motion plus EMG
+able_Sub07,able,0,0.179823423995,0,complete_emg,Speed plus motion plus EMG
+able_Sub08,able,0,0.0950657679602,0,complete_emg,Speed plus motion plus EMG
+able_Sub10,able,0,0.0621226153191,0,complete_emg,Speed plus motion plus EMG
+able_Sub102,able,0,0.103582056062,0,complete_emg,Speed plus motion plus EMG
+able_Sub103,able,0,0.0430224553288,0,complete_emg,Speed plus motion plus EMG
+able_Sub106,able,0,0.00820764305747,0,complete_emg,Speed plus motion plus EMG
+able_Sub112,able,0,0.00439963560676,0,complete_emg,Speed plus motion plus EMG
+able_Sub16,able,0,0.0320433883603,0,complete_emg,Speed plus motion plus EMG
+able_Sub17,able,0,0.0149999212845,0,complete_emg,Speed plus motion plus EMG
+able_Sub18,able,0,0.0738516116168,0,complete_emg,Speed plus motion plus EMG
+able_Sub20,able,0,0.0606327626137,0,complete_emg,Speed plus motion plus EMG
+able_Sub22,able,0,0.583560777022,1,complete_emg,Speed plus motion plus EMG
+able_Sub24,able,0,0.0465056938393,0,complete_emg,Speed plus motion plus EMG
+able_Sub28,able,0,0.178151565082,0,complete_emg,Speed plus motion plus EMG
+able_Sub32,able,0,0.0329389990621,0,complete_emg,Speed plus motion plus EMG
+able_Sub33,able,0,0.0321772602236,0,complete_emg,Speed plus motion plus EMG
+able_Sub34,able,0,0.0127841738222,0,complete_emg,Speed plus motion plus EMG
+able_Sub52,able,0,0.104465929646,0,complete_emg,Speed plus motion plus EMG
+able_Sub55,able,0,0.046008377257,0,complete_emg,Speed plus motion plus EMG
+able_Sub58,able,0,0.0250979353154,0,complete_emg,Speed plus motion plus EMG
+able_Sub60,able,0,0.00884134117143,0,complete_emg,Speed plus motion plus EMG
+able_Sub67,able,0,0.00305013109064,0,complete_emg,Speed plus motion plus EMG
+able_Sub68,able,0,0.006646412377,0,complete_emg,Speed plus motion plus EMG
+able_Sub70,able,0,0.156374052191,0,complete_emg,Speed plus motion plus EMG
+able_Sub71,able,0,0.0261519880494,0,complete_emg,Speed plus motion plus EMG
+able_Sub76,able,0,0.00677827374096,0,complete_emg,Speed plus motion plus EMG
+able_Sub87,able,0,0.0136047636883,0,complete_emg,Speed plus motion plus EMG
+able_Sub88,able,0,0.561997133023,1,complete_emg,Speed plus motion plus EMG
+able_Sub90,able,0,0.00468366041509,0,complete_emg,Speed plus motion plus EMG
+able_Sub93,able,0,0.017653532443,0,complete_emg,Speed plus motion plus EMG
+able_Sub98,able,0,0.00423348410238,0,complete_emg,Speed plus motion plus EMG
+able_Sub99,able,0,0.00516073955258,0,complete_emg,Speed plus motion plus EMG
+stroke_Sub01,stroke,1,0.999996149791,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub02,stroke,1,0.606877844157,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub03,stroke,1,0.999999965428,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub04,stroke,1,0.991962065672,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub05,stroke,1,0.999991305133,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub06,stroke,1,0.948877088804,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub07,stroke,1,0.999510123367,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub09,stroke,1,0.988947215909,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub10,stroke,1,0.998819614149,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub11,stroke,1,0.999599430973,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub12,stroke,1,0.248264743306,0,complete_emg,Speed plus motion plus EMG
+stroke_Sub14,stroke,1,0.981274058647,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub15,stroke,1,0.899533739002,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub16,stroke,1,0.190230511406,0,complete_emg,Speed plus motion plus EMG
+stroke_Sub17,stroke,1,0.803301371428,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub18,stroke,1,0.999944342265,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub19,stroke,1,0.999974209261,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub20,stroke,1,0.999988775437,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub21,stroke,1,0.999387231563,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub22,stroke,1,0.987634069004,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub23,stroke,1,0.531994235384,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub24,stroke,1,0.999854536616,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub25,stroke,1,0.999999999555,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub26,stroke,1,0.999996464433,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub27,stroke,1,0.903856031844,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub28,stroke,1,0.999858590707,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub29,stroke,1,0.995503181828,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub30,stroke,1,0.926687336491,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub31,stroke,1,0.999985542725,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub32,stroke,1,0.366111978016,0,complete_emg,Speed plus motion plus EMG
+stroke_Sub33,stroke,1,0.995641148863,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub34,stroke,1,0.999928708011,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub35,stroke,1,0.999737253905,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub36,stroke,1,0.999972725705,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub38,stroke,1,0.985471740331,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub39,stroke,1,0.406155502785,0,complete_emg,Speed plus motion plus EMG
+stroke_Sub40,stroke,1,0.99877842504,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub41,stroke,1,0.9998843673,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub42,stroke,1,0.977672493263,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub44,stroke,1,0.816909515566,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub49,stroke,1,0.975371007045,1,complete_emg,Speed plus motion plus EMG
+stroke_Sub50,stroke,1,0.812003617718,1,complete_emg,Speed plus motion plus EMG

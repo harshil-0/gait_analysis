@@ -1,0 +1,5 @@
+# The test suite uses generated fixtures and bundled evidence on Python 3.10.
+-r requirements-demo.txt
+ezc3d==1.7.2
+Pillow==12.1.1
+pytest==9.0.2

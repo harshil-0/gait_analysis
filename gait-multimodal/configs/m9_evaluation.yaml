@@ -1,0 +1,22 @@
+# Frozen before the conditional cohort run on 2026-11-03. NOT acquisition proof.
+protocol: conditional_force_assisted_neutral_calibration
+development_subjects: [1, 2, 3, 4, 5]
+evaluation_subjects: [6, 7, 8, 9, 10, 12, 13, 15, 16, 17]
+confidence_min: 0.1
+neutral_duration_s: 0.5
+neutral_max_excursion_deg: 3.0
+tau_grid_s: [0.05, 0.1, 0.25, 0.5, 1.0]
+max_camera_age_s: 0.03
+max_imu_gap_s: 0.1
+max_coast_s: 0.5
+minimum_common_samples: 20
+clock_sensitivity_s: [-0.1, -0.05, 0.0, 0.05, 0.1]
+bootstrap_seed: 42
+bootstrap_replicates: 2000
+evidence_manifest: data/processed/m9_verified_evidence.json
+notes:
+  - Use only camera-visible dominant-leg trials so the single middle-plate contact has a known side.
+  - Exclude provider-invalid trials, missing independent joint centres and ambiguous camera contacts.
+  - Force-assisted clock estimates have no certified uncertainty; strict verification remains false.
+  - Neutral calibration assumes vertical bones in standing and does not establish anatomical axes.
+  - No held-out optical angles are used to select offsets, signs, gains, exclusions or tau.

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="420" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="420"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-420)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="720" height="420" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="211.2075" y="394" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(7%,12%,16%); stroke:none;" transform="translate(0,788) scale(1,-1)">Milestone 2: camera joint-angle error</text>
+			<text x="231.3825" y="373" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,746) scale(1,-1)">Mean of 11 per-subject RMSEs after offline lag alignment</text>
+			<g transform="">
+				<path d="M 85,72 L 675,72 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,115.333333 L 675,115.333333 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,158.666667 L 675,158.666667 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,202 L 675,202 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,245.333333 L 675,245.333333 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,288.666667 L 675,288.666667 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,332 L 675,332 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<g transform="">
+					<rect x="137.67857142857144" y="72.0" width="42.14285714285714" height="159.65213333333335" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,43%,60%); fill-rule: evenodd;"/>
+					<rect x="285.17857142857144" y="72.0" width="42.14285714285717" height="145.0779515151515" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,43%,60%); fill-rule: evenodd;"/>
+					<rect x="432.67857142857144" y="72.0" width="42.14285714285717" height="190.96172727272727" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,43%,60%); fill-rule: evenodd;"/>
+					<rect x="580.1785714285714" y="72.0" width="42.14285714285711" height="227.04019393939387" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,43%,60%); fill-rule: evenodd;"/>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,158.75,240.652133)">
+							<text x="-12.375" y="-4.4" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">18.42</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,306.25,226.077952)">
+							<text x="-12.375" y="-4.4" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">16.74</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,453.75,271.961727)">
+							<text x="-12.375" y="-4.4" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">22.03</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,601.25,308.040194)">
+							<text x="-12.375" y="-4.4" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">26.20</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 85,72 L 675,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 85,72 L 85,67 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 232.5,72 L 232.5,67 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 380,72 L 380,67 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 527.5,72 L 527.5,67 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 675,72 L 675,67 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,158.75,67)">
+							<text x="-20.922" y="-11.0" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-22) scale(1,-1)">Left knee</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,306.25,67)">
+							<text x="-23.9855" y="-11.0" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-22) scale(1,-1)">Right knee</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,453.75,67)">
+							<text x="-22.451" y="-11.0" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-22) scale(1,-1)">Left ankle</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,601.25,67)">
+							<text x="-25.5145" y="-11.0" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-22) scale(1,-1)">Right ankle</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 85,72 L 85,332 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 85,72 L 80,72 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,115.333333 L 80,115.333333 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,158.666667 L 80,158.666667 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,202 L 80,202 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,245.333333 L 80,245.333333 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,288.666667 L 80,288.666667 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,332 L 80,332 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,80,72)">
+							<text x="-5.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,115.333333)">
+							<text x="-5.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">5</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,158.666667)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">10</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,202)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">15</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,245.333333)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">20</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,288.666667)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">25</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,332)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">30</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<g transform=" matrix(0,1,-1,0,25,210)">
+				<text x="-40.158" y="0" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">RMSE (degrees)</text>
+			</g>
+			<text x="236.965" y="20" style="font-family: Times-Roman; font-size: 10px;fill: rgb(40%,44%,49%); stroke:none;" transform="translate(0,40) scale(1,-1)">Pretrained MediaPipe world landmarks compared with Xsens</text>
+		</g>
+	</g>
+</svg>

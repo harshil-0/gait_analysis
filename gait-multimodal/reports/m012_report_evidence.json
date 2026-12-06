@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-24",
+  "method": "local recomputation of M1; aggregates of retained rounded M2 CSV; file inventory",
+  "milestone1": {
+    "fps_assumed": 30.0,
+    "n_candidates": 117,
+    "n_accepted": 116,
+    "subjects": 14,
+    "r": 0.9868778194343519,
+    "mae_mps": 0.02501731668277183,
+    "mape_pct": 4.6210252772731355,
+    "excluded": [
+      {
+        "trial": "participant01_straight_0.3_corridor1",
+        "label_speed": 0.3,
+        "status": "nonfinite_speed",
+        "reason": ""
+      }
+    ],
+    "groups": [
+      {
+        "label_speed": 0.3,
+        "n": 40,
+        "mean_speed": 0.2998255091851766,
+        "sd_speed": 0.013126030554096148,
+        "stride_length_m": 0.7330021920941767,
+        "stride_time_s": 2.449700484564455,
+        "cadence_steps_min": 49.476553118878556,
+        "left_stance_pct": 77.1687072912567,
+        "signed_group_error_pct": -0.05816360494113419
+      },
+      {
+        "label_speed": 0.5,
+        "n": 38,
+        "mean_speed": 0.48740479601597575,
+        "sd_speed": 0.023408457140520766,
+        "stride_length_m": 0.8762137623031502,
+        "stride_time_s": 1.798345073542442,
+        "cadence_steps_min": 66.96968853998733,
+        "left_stance_pct": 72.45815074679591,
+        "signed_group_error_pct": -2.51904079680485
+      },
+      {
+        "label_speed": 0.7,
+        "n": 38,
+        "mean_speed": 0.6554654994088265,
+        "sd_speed": 0.03146403434213547,
+        "stride_length_m": 0.9937333492812751,
+        "stride_time_s": 1.5173797340573656,
+        "cadence_steps_min": 79.41722667175954,
+        "left_stance_pct": 69.67029972087138,
+        "signed_group_error_pct": -6.362071513024783
+      }
+    ]
+  },
+  "milestone2": {
+    "n_subjects": 11,
+    "angles": {
+      "left_knee_flex": {
+        "r_mean": 0.21710000000000002,
+        "r_sd": 0.1029253613061426,
+        "rmse_mean_deg": 18.421400000000002,
+        "rmse_sd_deg": 4.790963577402775
+      },
+      "right_knee_flex": {
+        "r_mean": 0.23012727272727274,
+        "r_sd": 0.09164813245133903,
+        "rmse_mean_deg": 16.739763636363637,
+        "rmse_sd_deg": 2.4485568170956244
+      },
+      "left_ankle_dorsi": {
+        "r_mean": 0.2296,
+        "r_sd": 0.05050265339563853,
+        "rmse_mean_deg": 22.034045454545456,
+        "rmse_sd_deg": 5.770678623587289
+      },
+      "right_ankle_dorsi": {
+        "r_mean": 0.21690000000000004,
+        "r_sd": 0.048225014256089126,
+        "rmse_mean_deg": 26.19694545454545,
+        "rmse_sd_deg": 4.51630247112915
+      }
+    },
+    "detection_mean": 0.7500545454545455,
+    "detection_min": 0.6389,
+    "detection_max": 0.8692,
+    "knee_lr_camera_mean": 0.5797181818181819,
+    "knee_lr_xsens_mean": -0.2669454545454546,
+    "positive_camera_knee_lr_subjects": 11,
+    "frequency": {
+      "all": {
+        "n_subjects": 11,
+        "mean_signed_subject_error_pct": -0.24705454545454544,
+        "mean_absolute_subject_averaged_error_pct": 2.1172181818181817,
+        "mean_absolute_side_error_pct": 3.296444045700495
+      },
+      "detection_at_least_70pct": {
+        "n_subjects": 8,
+        "mean_signed_subject_error_pct": 1.0813625,
+        "mean_absolute_subject_averaged_error_pct": 1.4021624999999998,
+        "mean_absolute_side_error_pct": 1.918221863892311
+      },
+      "detection_below_70pct": {
+        "n_subjects": 3,
+        "mean_signed_subject_error_pct": -3.7895,
+        "mean_absolute_subject_averaged_error_pct": 4.024033333333334,
+        "mean_absolute_side_error_pct": 6.971703197188986
+      }
+    }
+  },
+  "local_inventory": {
+    "multi_gait_posture_trials": 367,
+    "multi_gait_posture_participants": 14,
+    "toronto_xsens_subjects": [
+      "OAW01",
+      "OAW02",
+      "OAW03",
+      "OAW05",
+      "OAW06",
+      "OAW09",
+      "OAW10",
+      "OAW11",
+      "OAW12",
+      "OAW13",
+      "OAW14"
+    ],
+    "toronto_video_files": 28,
+    "toronto_cached_bottom_subjects": [
+      "OAW01",
+      "OAW02",
+      "OAW03",
+      "OAW05",
+      "OAW06",
+      "OAW09",
+      "OAW10",
+      "OAW11",
+      "OAW12",
+      "OAW13",
+      "OAW14"
+    ],
+    "hugadb_trial_files": 364,
+    "stroke_subjects": 50,
+    "able_bodied_subjects": 138,
+    "physionet_trials": 168
+  },
+  "source_sha256": {
+    "scripts\\m012_report_evidence.py": "e36953f204cbc2e1d7980467715869203592fb802fe37e11a2467348422f5387",
+    "scripts\\step1_validate.py": "b513e3fd509caf8a698f9d0e0b4341caf24953b199f6a0e63feb919d6ff6e69e",
+    "scripts\\step2_validate.py": "3c1ea67661a70a70d9d86a5a8580767dc3fbdc16f01577cf34285c1711a94615",
+    "src\\gait\\events\\vision_events.py": "12effc8f7f6af6c76aebc8faffe5db4cbe49197224fe8aa962eb4e8ed5cc3126",
+    "src\\gait\\features\\spatiotemporal.py": "d3d9754cb18b5c51581541db1a588f89dbe34e3867d019088c3e2aa177eace68",
+    "src\\gait\\features\\kinematics.py": "9b786371916f40345d0e9b1fed267f58b71298ff0afe25546b51d8591189038a",
+    "src\\gait\\validation\\align.py": "8e577f1cba34231dc6b1ad360081c546cd58d0f84452476af0e8822d88ecb09a",
+    "reports\\step2_mediapipe_validation.csv": "c6a025d6a4fd823ee6dc527756885c46de8c38a59e2779e76f34828d711db390",
+    "reports\\m1_speed_validation.csv": "0554da8d69d38fbbf6d9cdc156a50476de5785f5758d30ae7893cfe4588a5ae1",
+    "reports\\m1_trial_ledger.csv": "5ba8a54525886f989b519192322538fe3a56348f3aa93f7cd1d319154889656d"
+  }
+}

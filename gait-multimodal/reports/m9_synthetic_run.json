@@ -1,0 +1,26 @@
+{
+  "data_kind": "synthetic_software_verification",
+  "real_data_accuracy_validated": false,
+  "seed": 42,
+  "duration_s": 20,
+  "imu_hz": 100,
+  "camera_hz": 30,
+  "camera_noise_sd_deg": 5,
+  "joint_rate_bias_deg_s": 0.8,
+  "joint_rate_noise_sd_deg_s": 0.8,
+  "settings": {
+    "tau_s": 0.5,
+    "max_camera_age_s": 0.12,
+    "max_imu_gap_s": 0.1,
+    "max_coast_s": 0.5,
+    "calibration_verified": true,
+    "synchronization_verified": true
+  },
+  "note": "No filter setting was fitted to a real reference. Synthetic gains do not establish clinical or public-data performance.",
+  "source_sha256": {
+    "configs\\m9_fusion.yaml": "a4bfcc245fa9b74e0db028934bb6522ad58e7e792b25b9b13317b8a7b5296d06",
+    "scripts\\m9_fusion_demo.py": "83c675312fcde43993c3805cf30ac9ae6b79f3b3bc4887be30d23cee414a0a83",
+    "src\\gait\\fusion\\fusion.py": "44e40bb965e3b566b216dbc51067840b313c3d7e4a2d02faaf3a48507e7fb204",
+    "src\\gait\\validation\\fusion.py": "13ebfcd6ffbc24debc8f15005722bf355af7d5b1f2813958a5de94666ebeb8e4"
+  }
+}

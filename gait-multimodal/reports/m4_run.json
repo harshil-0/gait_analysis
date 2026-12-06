@@ -1,0 +1,679 @@
+{
+  "started_utc": "2026-10-23T16:36:32.951766+00:00",
+  "config": {
+    "dataset": "data/external/multi-gait-posture",
+    "reports": "reports",
+    "participants": "all",
+    "direction": "straight",
+    "cameras": [
+      "posture",
+      "gait"
+    ],
+    "frame_step": 1,
+    "primary_patch": 3,
+    "comparison_patch": 1,
+    "depth_units": "millimetres_in_png_metres_after_load",
+    "reference_frame": "aligned_Xsens_posture_frame",
+    "projection_rounding_tolerance_px": 0.51,
+    "geometry_tolerance_m": 1e-10,
+    "reference_filtering": "none"
+  },
+  "status": "finished",
+  "planned_trials": 117,
+  "participants": [
+    "participant00",
+    "participant01",
+    "participant02",
+    "participant03",
+    "participant04",
+    "participant05",
+    "participant06",
+    "participant07",
+    "participant08",
+    "participant09",
+    "participant10",
+    "participant11",
+    "participant12",
+    "participant13"
+  ],
+  "workers": 4,
+  "finished_utc": "2026-10-23T16:36:41.211099+00:00",
+  "elapsed_s": 8.280834699980915,
+  "evaluated_camera_trials": 230,
+  "excluded_camera_trials": 4,
+  "shard_runs": {
+    "participant00": {
+      "started_utc": "2026-10-23T16:24:34.097146+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant00"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant00"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 174.68984340003226,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:27:28.787237+00:00"
+    },
+    "participant01": {
+      "started_utc": "2026-10-23T16:29:26.353776+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant01"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports/m4_shards/participant01"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "251b8865f830f4318ed2ba7c2fe61c97e0a8f4a6e47fdad73b094c6e09dd3106",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 215.335240000044,
+      "evaluated_camera_trials": 16,
+      "excluded_camera_trials": 2,
+      "finished_utc": "2026-10-23T16:33:01.688870+00:00"
+    },
+    "participant02": {
+      "started_utc": "2026-10-23T16:24:34.097146+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant02"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant02"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 175.14276859996608,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:27:29.240624+00:00"
+    },
+    "participant03": {
+      "started_utc": "2026-10-23T16:24:34.096035+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant03"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant03"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 149.93102630000794,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:27:04.027320+00:00"
+    },
+    "participant04": {
+      "started_utc": "2026-10-23T16:24:34.094026+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant04"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant04"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 150.3979741000221,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:27:04.492497+00:00"
+    },
+    "participant05": {
+      "started_utc": "2026-10-23T16:27:05.269755+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant05"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant05"
+      },
+      "planned_trials": 3,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 133.93674800003646,
+      "evaluated_camera_trials": 6,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:29:19.206513+00:00"
+    },
+    "participant06": {
+      "started_utc": "2026-10-23T16:27:05.677864+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant06"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant06"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 274.07975149998674,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:31:39.757932+00:00"
+    },
+    "participant07": {
+      "started_utc": "2026-10-23T16:27:30.013438+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant07"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant07"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 270.8900762000121,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:32:00.903378+00:00"
+    },
+    "participant08": {
+      "started_utc": "2026-10-23T16:27:30.398253+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant08"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant08"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "269fca0886896bae7474dc50a1a424984b930e54b42943f0a0851e3a855cf397",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 214.3628219999955,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:31:04.760976+00:00"
+    },
+    "participant09": {
+      "started_utc": "2026-10-23T16:29:20.411188+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant09"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant09"
+      },
+      "planned_trials": 6,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "251b8865f830f4318ed2ba7c2fe61c97e0a8f4a6e47fdad73b094c6e09dd3106",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 161.4993897000095,
+      "evaluated_camera_trials": 12,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:32:01.911841+00:00"
+    },
+    "participant10": {
+      "started_utc": "2026-10-23T16:31:06.101628+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant10"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant10"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "251b8865f830f4318ed2ba7c2fe61c97e0a8f4a6e47fdad73b094c6e09dd3106",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 197.80651820002822,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:34:23.908831+00:00"
+    },
+    "participant11": {
+      "started_utc": "2026-10-23T16:31:40.972839+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant11"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant11"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "251b8865f830f4318ed2ba7c2fe61c97e0a8f4a6e47fdad73b094c6e09dd3106",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 173.897485399968,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:34:34.870878+00:00"
+    },
+    "participant12": {
+      "started_utc": "2026-10-23T16:32:02.280868+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant12"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant12"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "251b8865f830f4318ed2ba7c2fe61c97e0a8f4a6e47fdad73b094c6e09dd3106",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 158.85859950003214,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:34:41.139086+00:00"
+    },
+    "participant13": {
+      "started_utc": "2026-10-23T16:32:03.110468+00:00",
+      "config": {
+        "dataset": "data/external/multi-gait-posture",
+        "reports": "reports",
+        "participants": "all",
+        "direction": "straight",
+        "cameras": [
+          "posture",
+          "gait"
+        ],
+        "frame_step": 1,
+        "primary_patch": 3,
+        "comparison_patch": 1,
+        "depth_units": "millimetres_in_png_metres_after_load",
+        "reference_frame": "aligned_Xsens_posture_frame",
+        "projection_rounding_tolerance_px": 0.51,
+        "geometry_tolerance_m": 1e-10,
+        "reference_filtering": "none"
+      },
+      "arguments": {
+        "config": "configs/m4_depth_validation.yaml",
+        "pilot": false,
+        "participants": [
+          "participant13"
+        ],
+        "cameras": null,
+        "frame_step": null,
+        "max_trials": null,
+        "output": "reports\\m4_shards\\participant13"
+      },
+      "planned_trials": 9,
+      "status": "finished",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+      "code_sha256": {
+        "scripts/m4_depth_validate.py": "251b8865f830f4318ed2ba7c2fe61c97e0a8f4a6e47fdad73b094c6e09dd3106",
+        "src/gait/pose/depth_lift.py": "a785e7a14466197a3f4655c897e74fae16f7e7327f3793d75cfd80c0fe0829bf",
+        "src/gait/io/multi_gait_posture.py": "2058266f65da3b411e9ae13e4c293f0c2f1d3f1cfe463e0d231f6506fc4ae282",
+        "src/gait/validation/depth.py": "489ff77503d66cf2d1d2b68a7de1e646e7cc965c40578a3d5e57ae8cbbe04cfc"
+      },
+      "elapsed_s": 151.09813140000915,
+      "evaluated_camera_trials": 18,
+      "excluded_camera_trials": 0,
+      "finished_utc": "2026-10-23T16:34:34.208903+00:00"
+    }
+  },
+  "resumed": true,
+  "cohort_started_utc": "2026-10-23T16:24:34.094026+00:00",
+  "cohort_finished_utc": "2026-10-23T16:34:41.139086+00:00"
+}

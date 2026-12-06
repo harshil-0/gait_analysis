@@ -1,0 +1,1541 @@
+participant_id,group,actual,score,predicted,panel,model
+able_Sub01,able,0,0.235607109924,0,primary,Speed
+able_Sub02,able,0,0.51719305568499996,1,primary,Speed
+able_Sub03,able,0,0.59921077766800002,1,primary,Speed
+able_Sub04,able,0,0.20697738347200001,0,primary,Speed
+able_Sub05,able,0,0.73579416799800001,1,primary,Speed
+able_Sub06,able,0,0.040034724803999999,0,primary,Speed
+able_Sub07,able,0,0.114626730902,0,primary,Speed
+able_Sub08,able,0,0.117586047044,0,primary,Speed
+able_Sub09,able,0,0.18559777279600001,0,primary,Speed
+able_Sub10,able,0,0.22399526527499999,0,primary,Speed
+able_Sub100,able,0,0.030998677821900002,0,primary,Speed
+able_Sub101,able,0,0.041885510975799997,0,primary,Speed
+able_Sub102,able,0,0.23122791821200001,0,primary,Speed
+able_Sub103,able,0,0.321678088561,0,primary,Speed
+able_Sub104,able,0,0.0087452079375200005,0,primary,Speed
+able_Sub105,able,0,0.38301929656099998,0,primary,Speed
+able_Sub106,able,0,0.062796659262099999,0,primary,Speed
+able_Sub107,able,0,0.066307725232199993,0,primary,Speed
+able_Sub108,able,0,0.025217148791599999,0,primary,Speed
+able_Sub109,able,0,0.075382003155699998,0,primary,Speed
+able_Sub11,able,0,0.14066228086400001,0,primary,Speed
+able_Sub110,able,0,0.099396465781999996,0,primary,Speed
+able_Sub111,able,0,0.029789653715199999,0,primary,Speed
+able_Sub112,able,0,0.10381751535100001,0,primary,Speed
+able_Sub113,able,0,0.096401493455600007,0,primary,Speed
+able_Sub114,able,0,0.156581005405,0,primary,Speed
+able_Sub115,able,0,0.29058833839699999,0,primary,Speed
+able_Sub117,able,0,0.068637619202899999,0,primary,Speed
+able_Sub118,able,0,0.28236933309599999,0,primary,Speed
+able_Sub119,able,0,0.092048453645200007,0,primary,Speed
+able_Sub12,able,0,0.14362777804599999,0,primary,Speed
+able_Sub120,able,0,0.049149315310800003,0,primary,Speed
+able_Sub121,able,0,0.065088494810300004,0,primary,Speed
+able_Sub122,able,0,0.119644815568,0,primary,Speed
+able_Sub123,able,0,0.247661429997,0,primary,Speed
+able_Sub124,able,0,0.16582288514499999,0,primary,Speed
+able_Sub125,able,0,0.0224543852472,0,primary,Speed
+able_Sub126,able,0,0.0157324488848,0,primary,Speed
+able_Sub127,able,0,0.049503109021600003,0,primary,Speed
+able_Sub128,able,0,0.00090169455890499995,0,primary,Speed
+able_Sub129,able,0,0.273553723759,0,primary,Speed
+able_Sub13,able,0,0.23569153676900001,0,primary,Speed
+able_Sub130,able,0,0.051568340253100003,0,primary,Speed
+able_Sub131,able,0,0.090371968091300006,0,primary,Speed
+able_Sub132,able,0,0.00088832196735100005,0,primary,Speed
+able_Sub133,able,0,0.086796294061000007,0,primary,Speed
+able_Sub134,able,0,0.017391486108199999,0,primary,Speed
+able_Sub135,able,0,0.109835216441,0,primary,Speed
+able_Sub136,able,0,0.024853965391099998,0,primary,Speed
+able_Sub137,able,0,0.0218013491181,0,primary,Speed
+able_Sub138,able,0,0.139441329014,0,primary,Speed
+able_Sub14,able,0,0.117503685629,0,primary,Speed
+able_Sub15,able,0,0.27628514897400003,0,primary,Speed
+able_Sub16,able,0,0.116638812195,0,primary,Speed
+able_Sub17,able,0,0.17135152861700001,0,primary,Speed
+able_Sub18,able,0,0.139585015506,0,primary,Speed
+able_Sub19,able,0,0.29651444626099999,0,primary,Speed
+able_Sub20,able,0,0.39784643536300002,0,primary,Speed
+able_Sub21,able,0,0.22200841723500001,0,primary,Speed
+able_Sub22,able,0,0.37139401920499998,0,primary,Speed
+able_Sub23,able,0,0.31340921832099999,0,primary,Speed
+able_Sub24,able,0,0.092392894650900004,0,primary,Speed
+able_Sub25,able,0,0.12875113877,0,primary,Speed
+able_Sub26,able,0,0.039508220155899998,0,primary,Speed
+able_Sub27,able,0,0.69713963890099995,1,primary,Speed
+able_Sub28,able,0,0.17741256985199999,0,primary,Speed
+able_Sub29,able,0,0.077487447271100005,0,primary,Speed
+able_Sub30,able,0,0.016276232027400001,0,primary,Speed
+able_Sub31,able,0,0.0176926946425,0,primary,Speed
+able_Sub32,able,0,0.21680123717499999,0,primary,Speed
+able_Sub33,able,0,0.0129961678289,0,primary,Speed
+able_Sub34,able,0,0.0848907651623,0,primary,Speed
+able_Sub35,able,0,0.032319184271699997,0,primary,Speed
+able_Sub36,able,0,0.134460816585,0,primary,Speed
+able_Sub37,able,0,0.05182859955,0,primary,Speed
+able_Sub38,able,0,0.085384763731799998,0,primary,Speed
+able_Sub39,able,0,0.25190643240299998,0,primary,Speed
+able_Sub40,able,0,0.099452790144899994,0,primary,Speed
+able_Sub41,able,0,0.051323003263299999,0,primary,Speed
+able_Sub42,able,0,0.38355817164599998,0,primary,Speed
+able_Sub43,able,0,0.012682459496299999,0,primary,Speed
+able_Sub44,able,0,0.13678418412000001,0,primary,Speed
+able_Sub45,able,0,0.0165340709342,0,primary,Speed
+able_Sub46,able,0,0.045768637304199999,0,primary,Speed
+able_Sub47,able,0,0.102526488024,0,primary,Speed
+able_Sub48,able,0,0.16735057268299999,0,primary,Speed
+able_Sub49,able,0,0.17738993522400001,0,primary,Speed
+able_Sub50,able,0,0.34351502822300001,0,primary,Speed
+able_Sub51,able,0,0.012727016572900001,0,primary,Speed
+able_Sub52,able,0,0.27554851833799998,0,primary,Speed
+able_Sub53,able,0,0.0047505173869599997,0,primary,Speed
+able_Sub54,able,0,0.0057316689553000002,0,primary,Speed
+able_Sub55,able,0,0.25209946641600001,0,primary,Speed
+able_Sub56,able,0,0.0094662560780900008,0,primary,Speed
+able_Sub57,able,0,0.048920282647300001,0,primary,Speed
+able_Sub58,able,0,0.0098282189581699996,0,primary,Speed
+able_Sub59,able,0,0.21791991798099999,0,primary,Speed
+able_Sub60,able,0,0.0047207678722200001,0,primary,Speed
+able_Sub61,able,0,0.18112780035199999,0,primary,Speed
+able_Sub62,able,0,0.19020175443099999,0,primary,Speed
+able_Sub63,able,0,0.0071958546783000002,0,primary,Speed
+able_Sub64,able,0,0.019964302113000001,0,primary,Speed
+able_Sub65,able,0,0.074790733551800007,0,primary,Speed
+able_Sub66,able,0,0.23003961841600001,0,primary,Speed
+able_Sub67,able,0,0.151533997955,0,primary,Speed
+able_Sub68,able,0,0.0034022695970799999,0,primary,Speed
+able_Sub69,able,0,0.029621956861400001,0,primary,Speed
+able_Sub70,able,0,0.104692389082,0,primary,Speed
+able_Sub71,able,0,0.027213473454199999,0,primary,Speed
+able_Sub72,able,0,0.051912007175800003,0,primary,Speed
+able_Sub73,able,0,0.114916950042,0,primary,Speed
+able_Sub74,able,0,0.083922593210499996,0,primary,Speed
+able_Sub75,able,0,0.22585020559300001,0,primary,Speed
+able_Sub76,able,0,0.089296017088699997,0,primary,Speed
+able_Sub77,able,0,0.098658702059,0,primary,Speed
+able_Sub78,able,0,0.12503948894799999,0,primary,Speed
+able_Sub79,able,0,0.157969803405,0,primary,Speed
+able_Sub80,able,0,0.0035244435463600001,0,primary,Speed
+able_Sub81,able,0,0.12309487599000001,0,primary,Speed
+able_Sub82,able,0,0.0059359585144499998,0,primary,Speed
+able_Sub83,able,0,0.030532550938700002,0,primary,Speed
+able_Sub84,able,0,0.137312223491,0,primary,Speed
+able_Sub85,able,0,0.096609141476100002,0,primary,Speed
+able_Sub86,able,0,0.016240989586299999,0,primary,Speed
+able_Sub87,able,0,0.083508092976600001,0,primary,Speed
+able_Sub88,able,0,0.083620412628000004,0,primary,Speed
+able_Sub89,able,0,0.012066571381799999,0,primary,Speed
+able_Sub90,able,0,0.26886979511199999,0,primary,Speed
+able_Sub91,able,0,0.022685848855599999,0,primary,Speed
+able_Sub92,able,0,0.091298459293600004,0,primary,Speed
+able_Sub93,able,0,0.10740108843899999,0,primary,Speed
+able_Sub94,able,0,0.113425532676,0,primary,Speed
+able_Sub95,able,0,0.045774551614500003,0,primary,Speed
+able_Sub96,able,0,0.073459205697200006,0,primary,Speed
+able_Sub97,able,0,0.026134655163500001,0,primary,Speed
+able_Sub98,able,0,0.10167409504200001,0,primary,Speed
+able_Sub99,able,0,0.035641551721899999,0,primary,Speed
+stroke_Sub01,stroke,1,0.99636726722299995,1,primary,Speed
+stroke_Sub02,stroke,1,0.49847227615799999,0,primary,Speed
+stroke_Sub03,stroke,1,0.99892061299500001,1,primary,Speed
+stroke_Sub04,stroke,1,0.89617788590699998,1,primary,Speed
+stroke_Sub05,stroke,1,0.99865978347700002,1,primary,Speed
+stroke_Sub06,stroke,1,0.58643694188100004,1,primary,Speed
+stroke_Sub07,stroke,1,0.99052015173499997,1,primary,Speed
+stroke_Sub08,stroke,1,0.97282830670499998,1,primary,Speed
+stroke_Sub09,stroke,1,0.92037647681599999,1,primary,Speed
+stroke_Sub10,stroke,1,0.99686506993400004,1,primary,Speed
+stroke_Sub11,stroke,1,0.99664594708900001,1,primary,Speed
+stroke_Sub12,stroke,1,0.58800583743900003,1,primary,Speed
+stroke_Sub13,stroke,1,0.98896211044500004,1,primary,Speed
+stroke_Sub14,stroke,1,0.922662747384,1,primary,Speed
+stroke_Sub15,stroke,1,0.98567421415199996,1,primary,Speed
+stroke_Sub16,stroke,1,0.013738107030499999,0,primary,Speed
+stroke_Sub17,stroke,1,0.530409800514,1,primary,Speed
+stroke_Sub18,stroke,1,0.99239132788600004,1,primary,Speed
+stroke_Sub19,stroke,1,0.99616132249400002,1,primary,Speed
+stroke_Sub20,stroke,1,0.99808669729900001,1,primary,Speed
+stroke_Sub21,stroke,1,0.99205183043699996,1,primary,Speed
+stroke_Sub22,stroke,1,0.98175018450600005,1,primary,Speed
+stroke_Sub23,stroke,1,0.89874320143899999,1,primary,Speed
+stroke_Sub24,stroke,1,0.99287587801300003,1,primary,Speed
+stroke_Sub25,stroke,1,0.99892452608100002,1,primary,Speed
+stroke_Sub26,stroke,1,0.99321316267500004,1,primary,Speed
+stroke_Sub27,stroke,1,0.78415400632099996,1,primary,Speed
+stroke_Sub28,stroke,1,0.99756839503000005,1,primary,Speed
+stroke_Sub29,stroke,1,0.949561199217,1,primary,Speed
+stroke_Sub30,stroke,1,0.98290051440100001,1,primary,Speed
+stroke_Sub31,stroke,1,0.99345755380099998,1,primary,Speed
+stroke_Sub32,stroke,1,0.967241621873,1,primary,Speed
+stroke_Sub33,stroke,1,0.99727605173599998,1,primary,Speed
+stroke_Sub34,stroke,1,0.99728053323900001,1,primary,Speed
+stroke_Sub35,stroke,1,0.867454746981,1,primary,Speed
+stroke_Sub36,stroke,1,0.99717022834299995,1,primary,Speed
+stroke_Sub37,stroke,1,0.98432524105600006,1,primary,Speed
+stroke_Sub38,stroke,1,0.70349108872300004,1,primary,Speed
+stroke_Sub39,stroke,1,0.141859908072,0,primary,Speed
+stroke_Sub40,stroke,1,0.99683896296100005,1,primary,Speed
+stroke_Sub41,stroke,1,0.99796489746799999,1,primary,Speed
+stroke_Sub42,stroke,1,0.99643062967899998,1,primary,Speed
+stroke_Sub43,stroke,1,0.99722656467199999,1,primary,Speed
+stroke_Sub44,stroke,1,0.095914947535000003,0,primary,Speed
+stroke_Sub45,stroke,1,0.85499411519799995,1,primary,Speed
+stroke_Sub46,stroke,1,0.99343880494199999,1,primary,Speed
+stroke_Sub47,stroke,1,0.96021497720399995,1,primary,Speed
+stroke_Sub48,stroke,1,0.992949531389,1,primary,Speed
+stroke_Sub49,stroke,1,0.71677448185100001,1,primary,Speed
+stroke_Sub50,stroke,1,0.67478027266899998,1,primary,Speed
+able_Sub01,able,0,0.11469221543999999,0,primary,Speed plus motion
+able_Sub02,able,0,0.31697230180399999,0,primary,Speed plus motion
+able_Sub03,able,0,0.26286242344100003,0,primary,Speed plus motion
+able_Sub04,able,0,0.44714029606700001,0,primary,Speed plus motion
+able_Sub05,able,0,0.53942462017699999,1,primary,Speed plus motion
+able_Sub06,able,0,0.057829932729100003,0,primary,Speed plus motion
+able_Sub07,able,0,0.015789541730199998,0,primary,Speed plus motion
+able_Sub08,able,0,0.26481918228200002,0,primary,Speed plus motion
+able_Sub09,able,0,0.30922737457900001,0,primary,Speed plus motion
+able_Sub10,able,0,0.184193462127,0,primary,Speed plus motion
+able_Sub100,able,0,0.00174030962863,0,primary,Speed plus motion
+able_Sub101,able,0,0.0139266482428,0,primary,Speed plus motion
+able_Sub102,able,0,0.032304938032199998,0,primary,Speed plus motion
+able_Sub103,able,0,0.051368295900999998,0,primary,Speed plus motion
+able_Sub104,able,0,0.0044454922822599998,0,primary,Speed plus motion
+able_Sub105,able,0,0.157306813351,0,primary,Speed plus motion
+able_Sub106,able,0,0.018418806205600002,0,primary,Speed plus motion
+able_Sub107,able,0,0.039171446123500001,0,primary,Speed plus motion
+able_Sub108,able,0,0.0043182801939800003,0,primary,Speed plus motion
+able_Sub109,able,0,0.0019192016110899999,0,primary,Speed plus motion
+able_Sub11,able,0,0.0562348964647,0,primary,Speed plus motion
+able_Sub110,able,0,0.0124641472819,0,primary,Speed plus motion
+able_Sub111,able,0,0.0068560153324999998,0,primary,Speed plus motion
+able_Sub112,able,0,0.0273226403683,0,primary,Speed plus motion
+able_Sub113,able,0,0.0105022017187,0,primary,Speed plus motion
+able_Sub114,able,0,0.043607800174199997,0,primary,Speed plus motion
+able_Sub115,able,0,0.00623309995225,0,primary,Speed plus motion
+able_Sub117,able,0,0.0117128998418,0,primary,Speed plus motion
+able_Sub118,able,0,0.048922853348599998,0,primary,Speed plus motion
+able_Sub119,able,0,0.288241176313,0,primary,Speed plus motion
+able_Sub12,able,0,0.063596446377000002,0,primary,Speed plus motion
+able_Sub120,able,0,0.28794513561700003,0,primary,Speed plus motion
+able_Sub121,able,0,0.17886911288499999,0,primary,Speed plus motion
+able_Sub122,able,0,0.41038332327100002,0,primary,Speed plus motion
+able_Sub123,able,0,0.25186440973599999,0,primary,Speed plus motion
+able_Sub124,able,0,0.097918457531499997,0,primary,Speed plus motion
+able_Sub125,able,0,0.0066949085303799998,0,primary,Speed plus motion
+able_Sub126,able,0,0.108394138081,0,primary,Speed plus motion
+able_Sub127,able,0,0.032350094074699999,0,primary,Speed plus motion
+able_Sub128,able,0,0.0057888741426600004,0,primary,Speed plus motion
+able_Sub129,able,0,0.31242593606000002,0,primary,Speed plus motion
+able_Sub13,able,0,0.23950362287599999,0,primary,Speed plus motion
+able_Sub130,able,0,0.18137855468200001,0,primary,Speed plus motion
+able_Sub131,able,0,0.65625121640200001,1,primary,Speed plus motion
+able_Sub132,able,0,0.00096353835541999997,0,primary,Speed plus motion
+able_Sub133,able,0,0.20649900252100001,0,primary,Speed plus motion
+able_Sub134,able,0,0.0130092330982,0,primary,Speed plus motion
+able_Sub135,able,0,0.026289210826500001,0,primary,Speed plus motion
+able_Sub136,able,0,0.0054587716311999997,0,primary,Speed plus motion
+able_Sub137,able,0,0.0131212315308,0,primary,Speed plus motion
+able_Sub138,able,0,0.14067059770000001,0,primary,Speed plus motion
+able_Sub14,able,0,0.0276401175225,0,primary,Speed plus motion
+able_Sub15,able,0,0.017480077157999999,0,primary,Speed plus motion
+able_Sub16,able,0,0.011690008096400001,0,primary,Speed plus motion
+able_Sub17,able,0,0.0142086156789,0,primary,Speed plus motion
+able_Sub18,able,0,0.072488248876100003,0,primary,Speed plus motion
+able_Sub19,able,0,0.021720685076600001,0,primary,Speed plus motion
+able_Sub20,able,0,0.0042514967701700003,0,primary,Speed plus motion
+able_Sub21,able,0,0.187491622568,0,primary,Speed plus motion
+able_Sub22,able,0,0.45778773429699998,0,primary,Speed plus motion
+able_Sub23,able,0,0.0244887630026,0,primary,Speed plus motion
+able_Sub24,able,0,0.11562316739,0,primary,Speed plus motion
+able_Sub25,able,0,0.0055100025058999998,0,primary,Speed plus motion
+able_Sub26,able,0,0.0089954942888900002,0,primary,Speed plus motion
+able_Sub27,able,0,0.48973627599300001,0,primary,Speed plus motion
+able_Sub28,able,0,0.0345637791271,0,primary,Speed plus motion
+able_Sub29,able,0,0.102350411081,0,primary,Speed plus motion
+able_Sub30,able,0,0.00393561248728,0,primary,Speed plus motion
+able_Sub31,able,0,0.018048630445700001,0,primary,Speed plus motion
+able_Sub32,able,0,0.028256268796599999,0,primary,Speed plus motion
+able_Sub33,able,0,0.022817178462000001,0,primary,Speed plus motion
+able_Sub34,able,0,0.0307282883691,0,primary,Speed plus motion
+able_Sub35,able,0,0.000957296791966,0,primary,Speed plus motion
+able_Sub36,able,0,0.048512702169900002,0,primary,Speed plus motion
+able_Sub37,able,0,0.00556703342353,0,primary,Speed plus motion
+able_Sub38,able,0,0.041205772246599999,0,primary,Speed plus motion
+able_Sub39,able,0,0.00070930504501200001,0,primary,Speed plus motion
+able_Sub40,able,0,0.285007706724,0,primary,Speed plus motion
+able_Sub41,able,0,0.0051643946354999999,0,primary,Speed plus motion
+able_Sub42,able,0,0.036165740398600002,0,primary,Speed plus motion
+able_Sub43,able,0,0.0045275149680299998,0,primary,Speed plus motion
+able_Sub44,able,0,0.0018396923070100001,0,primary,Speed plus motion
+able_Sub45,able,0,0.00458040940092,0,primary,Speed plus motion
+able_Sub46,able,0,0.00030051424118800001,0,primary,Speed plus motion
+able_Sub47,able,0,0.0043340374528899996,0,primary,Speed plus motion
+able_Sub48,able,0,0.0050268668070400004,0,primary,Speed plus motion
+able_Sub49,able,0,0.0063144314180700002,0,primary,Speed plus motion
+able_Sub50,able,0,0.141327437911,0,primary,Speed plus motion
+able_Sub51,able,0,0.000528633079595,0,primary,Speed plus motion
+able_Sub52,able,0,0.0126065510948,0,primary,Speed plus motion
+able_Sub53,able,0,0.0058307960339300004,0,primary,Speed plus motion
+able_Sub54,able,0,0.0037076514157500001,0,primary,Speed plus motion
+able_Sub55,able,0,0.0101257173607,0,primary,Speed plus motion
+able_Sub56,able,0,0.00093867233656800002,0,primary,Speed plus motion
+able_Sub57,able,0,0.0038750980209200001,0,primary,Speed plus motion
+able_Sub58,able,0,0.018818475218400001,0,primary,Speed plus motion
+able_Sub59,able,0,0.033325424557200001,0,primary,Speed plus motion
+able_Sub60,able,0,0.0169748296648,0,primary,Speed plus motion
+able_Sub61,able,0,0.0070116920082200001,0,primary,Speed plus motion
+able_Sub62,able,0,0.0129513449706,0,primary,Speed plus motion
+able_Sub63,able,0,0.0020283828175200001,0,primary,Speed plus motion
+able_Sub64,able,0,0.0079290965057599999,0,primary,Speed plus motion
+able_Sub65,able,0,0.00456454602307,0,primary,Speed plus motion
+able_Sub66,able,0,0.100898438566,0,primary,Speed plus motion
+able_Sub67,able,0,0.00142230953768,0,primary,Speed plus motion
+able_Sub68,able,0,0.0082286752077500008,0,primary,Speed plus motion
+able_Sub69,able,0,0.017220917100699999,0,primary,Speed plus motion
+able_Sub70,able,0,0.031378276587700003,0,primary,Speed plus motion
+able_Sub71,able,0,0.024618728819399999,0,primary,Speed plus motion
+able_Sub72,able,0,0.015952352843399999,0,primary,Speed plus motion
+able_Sub73,able,0,0.0142442334598,0,primary,Speed plus motion
+able_Sub74,able,0,0.0072487203928199998,0,primary,Speed plus motion
+able_Sub75,able,0,0.0040209350224800003,0,primary,Speed plus motion
+able_Sub76,able,0,0.0144516780537,0,primary,Speed plus motion
+able_Sub77,able,0,0.0091204118754900001,0,primary,Speed plus motion
+able_Sub78,able,0,0.0039547196989699997,0,primary,Speed plus motion
+able_Sub79,able,0,0.033026638086400002,0,primary,Speed plus motion
+able_Sub80,able,0,0.0225592596502,0,primary,Speed plus motion
+able_Sub81,able,0,0.0259914435209,0,primary,Speed plus motion
+able_Sub82,able,0,0.0013273389572300001,0,primary,Speed plus motion
+able_Sub83,able,0,0.0143617844283,0,primary,Speed plus motion
+able_Sub84,able,0,0.0103570571735,0,primary,Speed plus motion
+able_Sub85,able,0,0.031558633018599999,0,primary,Speed plus motion
+able_Sub86,able,0,0.0029161304395799999,0,primary,Speed plus motion
+able_Sub87,able,0,0.0039178361930899998,0,primary,Speed plus motion
+able_Sub88,able,0,0.45392284568000002,0,primary,Speed plus motion
+able_Sub89,able,0,0.0126913220382,0,primary,Speed plus motion
+able_Sub90,able,0,0.0106196152302,0,primary,Speed plus motion
+able_Sub91,able,0,0.0313434966796,0,primary,Speed plus motion
+able_Sub92,able,0,0.0086479293799000007,0,primary,Speed plus motion
+able_Sub93,able,0,0.045453327113599999,0,primary,Speed plus motion
+able_Sub94,able,0,0.0105945749007,0,primary,Speed plus motion
+able_Sub95,able,0,0.00077922702326800001,0,primary,Speed plus motion
+able_Sub96,able,0,0.00073021341195399995,0,primary,Speed plus motion
+able_Sub97,able,0,0.0079079345657299994,0,primary,Speed plus motion
+able_Sub98,able,0,0.001335167479,0,primary,Speed plus motion
+able_Sub99,able,0,0.010959973328700001,0,primary,Speed plus motion
+stroke_Sub01,stroke,1,0.99999998236300003,1,primary,Speed plus motion
+stroke_Sub02,stroke,1,0.47326938883899999,0,primary,Speed plus motion
+stroke_Sub03,stroke,1,0.99999999991400002,1,primary,Speed plus motion
+stroke_Sub04,stroke,1,0.99860092412300006,1,primary,Speed plus motion
+stroke_Sub05,stroke,1,0.99999997923799999,1,primary,Speed plus motion
+stroke_Sub06,stroke,1,0.94195950853900001,1,primary,Speed plus motion
+stroke_Sub07,stroke,1,0.999420501864,1,primary,Speed plus motion
+stroke_Sub08,stroke,1,0.989338045291,1,primary,Speed plus motion
+stroke_Sub09,stroke,1,0.86121519891800002,1,primary,Speed plus motion
+stroke_Sub10,stroke,1,0.99995477948,1,primary,Speed plus motion
+stroke_Sub11,stroke,1,0.99980723337300004,1,primary,Speed plus motion
+stroke_Sub12,stroke,1,0.32698730050800001,0,primary,Speed plus motion
+stroke_Sub13,stroke,1,0.99999365353299996,1,primary,Speed plus motion
+stroke_Sub14,stroke,1,0.98306871070199997,1,primary,Speed plus motion
+stroke_Sub15,stroke,1,0.98472302032100001,1,primary,Speed plus motion
+stroke_Sub16,stroke,1,0.095113283532800005,0,primary,Speed plus motion
+stroke_Sub17,stroke,1,0.87188994900200001,1,primary,Speed plus motion
+stroke_Sub18,stroke,1,0.99989504663700002,1,primary,Speed plus motion
+stroke_Sub19,stroke,1,0.99999981989800002,1,primary,Speed plus motion
+stroke_Sub20,stroke,1,0.99999994764,1,primary,Speed plus motion
+stroke_Sub21,stroke,1,0.99993031378700004,1,primary,Speed plus motion
+stroke_Sub22,stroke,1,0.99985828337500005,1,primary,Speed plus motion
+stroke_Sub23,stroke,1,0.20344110340900001,0,primary,Speed plus motion
+stroke_Sub24,stroke,1,0.99998433637499995,1,primary,Speed plus motion
+stroke_Sub25,stroke,1,1,1,primary,Speed plus motion
+stroke_Sub26,stroke,1,0.99999994078999999,1,primary,Speed plus motion
+stroke_Sub27,stroke,1,0.91367282991400001,1,primary,Speed plus motion
+stroke_Sub28,stroke,1,0.99999829841999999,1,primary,Speed plus motion
+stroke_Sub29,stroke,1,0.99973690791500003,1,primary,Speed plus motion
+stroke_Sub30,stroke,1,0.99984799265799995,1,primary,Speed plus motion
+stroke_Sub31,stroke,1,0.99999707953200001,1,primary,Speed plus motion
+stroke_Sub32,stroke,1,0.98330126238299997,1,primary,Speed plus motion
+stroke_Sub33,stroke,1,0.99933435841200002,1,primary,Speed plus motion
+stroke_Sub34,stroke,1,0.99999677684699995,1,primary,Speed plus motion
+stroke_Sub35,stroke,1,0.999701362353,1,primary,Speed plus motion
+stroke_Sub36,stroke,1,0.99999995464500002,1,primary,Speed plus motion
+stroke_Sub37,stroke,1,0.99450591685599998,1,primary,Speed plus motion
+stroke_Sub38,stroke,1,0.98613259022199995,1,primary,Speed plus motion
+stroke_Sub39,stroke,1,0.68606031202700002,1,primary,Speed plus motion
+stroke_Sub40,stroke,1,0.99970587614700002,1,primary,Speed plus motion
+stroke_Sub41,stroke,1,0.99999945898300002,1,primary,Speed plus motion
+stroke_Sub42,stroke,1,0.99822457192900005,1,primary,Speed plus motion
+stroke_Sub43,stroke,1,0.999964332437,1,primary,Speed plus motion
+stroke_Sub44,stroke,1,0.195390936765,0,primary,Speed plus motion
+stroke_Sub45,stroke,1,0.94514331946499996,1,primary,Speed plus motion
+stroke_Sub46,stroke,1,0.99991765057299997,1,primary,Speed plus motion
+stroke_Sub47,stroke,1,0.99742206332500005,1,primary,Speed plus motion
+stroke_Sub48,stroke,1,0.99996139076400004,1,primary,Speed plus motion
+stroke_Sub49,stroke,1,0.92218510961400002,1,primary,Speed plus motion
+stroke_Sub50,stroke,1,0.87545683356500004,1,primary,Speed plus motion
+able_Sub01,able,0,0.103381375459,0,primary,Random forest
+able_Sub02,able,0,0.45693068840399997,0,primary,Random forest
+able_Sub03,able,0,0.533377276846,1,primary,Random forest
+able_Sub04,able,0,0.055944558704800001,0,primary,Random forest
+able_Sub05,able,0,0.48733173302799998,0,primary,Random forest
+able_Sub06,able,0,0.010244074615400001,0,primary,Random forest
+able_Sub07,able,0,0.032742691432899998,0,primary,Random forest
+able_Sub08,able,0,0.31792801681100002,0,primary,Random forest
+able_Sub09,able,0,0.096293538100000006,0,primary,Random forest
+able_Sub10,able,0,0.056131704664700001,0,primary,Random forest
+able_Sub100,able,0,0,0,primary,Random forest
+able_Sub101,able,0,0.0093019094522199999,0,primary,Random forest
+able_Sub102,able,0,0.38383361724699999,0,primary,Random forest
+able_Sub103,able,0,0.16962347685599999,0,primary,Random forest
+able_Sub104,able,0,0.11049541565400001,0,primary,Random forest
+able_Sub105,able,0,0.18987932677,0,primary,Random forest
+able_Sub106,able,0,0.055753759559399999,0,primary,Random forest
+able_Sub107,able,0,0.123886757583,0,primary,Random forest
+able_Sub108,able,0,0.022986888315800001,0,primary,Random forest
+able_Sub109,able,0,0.028123218201999999,0,primary,Random forest
+able_Sub11,able,0,0.015366813242399999,0,primary,Random forest
+able_Sub110,able,0,0.00578231292517,0,primary,Random forest
+able_Sub111,able,0,0.034590687377899998,0,primary,Random forest
+able_Sub112,able,0,0.022760613293400001,0,primary,Random forest
+able_Sub113,able,0,0.26704008762800002,0,primary,Random forest
+able_Sub114,able,0,0.0182117319267,0,primary,Random forest
+able_Sub115,able,0,0.22510771671099999,0,primary,Random forest
+able_Sub117,able,0,0.027962635064599999,0,primary,Random forest
+able_Sub118,able,0,0.028779670073299998,0,primary,Random forest
+able_Sub119,able,0,0.23705506908000001,0,primary,Random forest
+able_Sub12,able,0,0.12460592295,0,primary,Random forest
+able_Sub120,able,0,0.36167165003500001,0,primary,Random forest
+able_Sub121,able,0,0.090476784582300004,0,primary,Random forest
+able_Sub122,able,0,0.163270621787,0,primary,Random forest
+able_Sub123,able,0,0.224784613849,0,primary,Random forest
+able_Sub124,able,0,0.060248846946800001,0,primary,Random forest
+able_Sub125,able,0,0.018368028525399999,0,primary,Random forest
+able_Sub126,able,0,0.27109672102999999,0,primary,Random forest
+able_Sub127,able,0,0.086915970802100007,0,primary,Random forest
+able_Sub128,able,0,0.014003836132600001,0,primary,Random forest
+able_Sub129,able,0,0.356733011993,0,primary,Random forest
+able_Sub13,able,0,0.30641920400400002,0,primary,Random forest
+able_Sub130,able,0,0.110481363438,0,primary,Random forest
+able_Sub131,able,0,0.36197503597399999,0,primary,Random forest
+able_Sub132,able,0,0.0104668350681,0,primary,Random forest
+able_Sub133,able,0,0.109604050722,0,primary,Random forest
+able_Sub134,able,0,0.029108302712599999,0,primary,Random forest
+able_Sub135,able,0,0.27064053682900002,0,primary,Random forest
+able_Sub136,able,0,0.050625427767999998,0,primary,Random forest
+able_Sub137,able,0,0.0137396401259,0,primary,Random forest
+able_Sub138,able,0,0.044570716956599997,0,primary,Random forest
+able_Sub14,able,0,0.0193006745344,0,primary,Random forest
+able_Sub15,able,0,0.015381131037,0,primary,Random forest
+able_Sub16,able,0,0.060650298884600003,0,primary,Random forest
+able_Sub17,able,0,0.065574813854899994,0,primary,Random forest
+able_Sub18,able,0,0.32497643536499998,0,primary,Random forest
+able_Sub19,able,0,0.014816822301,0,primary,Random forest
+able_Sub20,able,0,0.084777734241000005,0,primary,Random forest
+able_Sub21,able,0,0.0259213306058,0,primary,Random forest
+able_Sub22,able,0,0.13481325304899999,0,primary,Random forest
+able_Sub23,able,0,0.013341884429799999,0,primary,Random forest
+able_Sub24,able,0,0.17920267067000001,0,primary,Random forest
+able_Sub25,able,0,0,0,primary,Random forest
+able_Sub26,able,0,0.064430292416200005,0,primary,Random forest
+able_Sub27,able,0,0.46123192844999999,0,primary,Random forest
+able_Sub28,able,0,0.033991352559899997,0,primary,Random forest
+able_Sub29,able,0,0,0,primary,Random forest
+able_Sub30,able,0,0.0070340051783400002,0,primary,Random forest
+able_Sub31,able,0,0.0207334058535,0,primary,Random forest
+able_Sub32,able,0,0.017739157101800001,0,primary,Random forest
+able_Sub33,able,0,0.012932972709799999,0,primary,Random forest
+able_Sub34,able,0,0.0029360967184799999,0,primary,Random forest
+able_Sub35,able,0,0,0,primary,Random forest
+able_Sub36,able,0,0.015769120966999998,0,primary,Random forest
+able_Sub37,able,0,0.0055921052631599999,0,primary,Random forest
+able_Sub38,able,0,0.027035691647499999,0,primary,Random forest
+able_Sub39,able,0,0.087340175891199995,0,primary,Random forest
+able_Sub40,able,0,0.11534586690199999,0,primary,Random forest
+able_Sub41,able,0,0.0043422733077899999,0,primary,Random forest
+able_Sub42,able,0,0.18036789279500001,0,primary,Random forest
+able_Sub43,able,0,0.0259977077162,0,primary,Random forest
+able_Sub44,able,0,0.0063223486527800004,0,primary,Random forest
+able_Sub45,able,0,0.021417336647000001,0,primary,Random forest
+able_Sub46,able,0,0.011291966722599999,0,primary,Random forest
+able_Sub47,able,0,0,0,primary,Random forest
+able_Sub48,able,0,0.0064393939393899997,0,primary,Random forest
+able_Sub49,able,0,0.017940981847999998,0,primary,Random forest
+able_Sub50,able,0,0.106091098163,0,primary,Random forest
+able_Sub51,able,0,0.0248693251394,0,primary,Random forest
+able_Sub52,able,0,0.0023319615912200001,0,primary,Random forest
+able_Sub53,able,0,0.0246699837889,0,primary,Random forest
+able_Sub54,able,0,0.046711056132000002,0,primary,Random forest
+able_Sub55,able,0,0.053072959744400003,0,primary,Random forest
+able_Sub56,able,0,0.017431317658899999,0,primary,Random forest
+able_Sub57,able,0,0,0,primary,Random forest
+able_Sub58,able,0,0.027345873094400001,0,primary,Random forest
+able_Sub59,able,0,0.0089044711790600001,0,primary,Random forest
+able_Sub60,able,0,0.102055004526,0,primary,Random forest
+able_Sub61,able,0,0.086084120891600002,0,primary,Random forest
+able_Sub62,able,0,0.032929434459900001,0,primary,Random forest
+able_Sub63,able,0,0.089511066221799995,0,primary,Random forest
+able_Sub64,able,0,0.030003906195299999,0,primary,Random forest
+able_Sub65,able,0,0.0023319615912200001,0,primary,Random forest
+able_Sub66,able,0,0.070915281844700001,0,primary,Random forest
+able_Sub67,able,0,0.0050505245791799998,0,primary,Random forest
+able_Sub68,able,0,0.018621430263700001,0,primary,Random forest
+able_Sub69,able,0,0.023711617142199999,0,primary,Random forest
+able_Sub70,able,0,0.022589174224099999,0,primary,Random forest
+able_Sub71,able,0,0.013695375233899999,0,primary,Random forest
+able_Sub72,able,0,0.020834484836800001,0,primary,Random forest
+able_Sub73,able,0,0.024976923892899999,0,primary,Random forest
+able_Sub74,able,0,0.0098124098124099998,0,primary,Random forest
+able_Sub75,able,0,0.0116676257846,0,primary,Random forest
+able_Sub76,able,0,0.020722308609000002,0,primary,Random forest
+able_Sub77,able,0,0.0083734098665800005,0,primary,Random forest
+able_Sub78,able,0,0.0140147525866,0,primary,Random forest
+able_Sub79,able,0,0.0290582509391,0,primary,Random forest
+able_Sub80,able,0,0.073503128679300006,0,primary,Random forest
+able_Sub81,able,0,0.0051671732522799996,0,primary,Random forest
+able_Sub82,able,0,0.024166372306700001,0,primary,Random forest
+able_Sub83,able,0,0.0051671732522799996,0,primary,Random forest
+able_Sub84,able,0,0.037452958901399998,0,primary,Random forest
+able_Sub85,able,0,0.14798318528000001,0,primary,Random forest
+able_Sub86,able,0,0.0134512077365,0,primary,Random forest
+able_Sub87,able,0,0.0079174983366600005,0,primary,Random forest
+able_Sub88,able,0,0.151853205701,0,primary,Random forest
+able_Sub89,able,0,0.036828337312599997,0,primary,Random forest
+able_Sub90,able,0,0.116486190621,0,primary,Random forest
+able_Sub91,able,0,0.027071561022799999,0,primary,Random forest
+able_Sub92,able,0,0.0162593205749,0,primary,Random forest
+able_Sub93,able,0,0.0172128453864,0,primary,Random forest
+able_Sub94,able,0,0.028154663602100002,0,primary,Random forest
+able_Sub95,able,0,0.0089116666443500008,0,primary,Random forest
+able_Sub96,able,0,0,0,primary,Random forest
+able_Sub97,able,0,0.020943287805099998,0,primary,Random forest
+able_Sub98,able,0,0.020693798039899999,0,primary,Random forest
+able_Sub99,able,0,0.043546096849200001,0,primary,Random forest
+stroke_Sub01,stroke,1,1,1,primary,Random forest
+stroke_Sub02,stroke,1,0.26140358835600003,0,primary,Random forest
+stroke_Sub03,stroke,1,0.99232847196200002,1,primary,Random forest
+stroke_Sub04,stroke,1,0.942725529364,1,primary,Random forest
+stroke_Sub05,stroke,1,1,1,primary,Random forest
+stroke_Sub06,stroke,1,0.66011307374399997,1,primary,Random forest
+stroke_Sub07,stroke,1,0.97163167957999996,1,primary,Random forest
+stroke_Sub08,stroke,1,0.95382198822399999,1,primary,Random forest
+stroke_Sub09,stroke,1,0.87207103846400003,1,primary,Random forest
+stroke_Sub10,stroke,1,0.98543682461500004,1,primary,Random forest
+stroke_Sub11,stroke,1,0.946535193853,1,primary,Random forest
+stroke_Sub12,stroke,1,0.64241215016099995,1,primary,Random forest
+stroke_Sub13,stroke,1,0.99496751414399998,1,primary,Random forest
+stroke_Sub14,stroke,1,0.76787942442900003,1,primary,Random forest
+stroke_Sub15,stroke,1,0.85631527235399996,1,primary,Random forest
+stroke_Sub16,stroke,1,0.25650114756999998,0,primary,Random forest
+stroke_Sub17,stroke,1,0.51838596391500003,1,primary,Random forest
+stroke_Sub18,stroke,1,0.95466922662099996,1,primary,Random forest
+stroke_Sub19,stroke,1,0.98379963440200002,1,primary,Random forest
+stroke_Sub20,stroke,1,1,1,primary,Random forest
+stroke_Sub21,stroke,1,0.91944927281199995,1,primary,Random forest
+stroke_Sub22,stroke,1,1,1,primary,Random forest
+stroke_Sub23,stroke,1,0.85288243856199997,1,primary,Random forest
+stroke_Sub24,stroke,1,0.98751063228000002,1,primary,Random forest
+stroke_Sub25,stroke,1,1,1,primary,Random forest
+stroke_Sub26,stroke,1,0.99953119020299996,1,primary,Random forest
+stroke_Sub27,stroke,1,0.79685554661000002,1,primary,Random forest
+stroke_Sub28,stroke,1,0.99852764423100004,1,primary,Random forest
+stroke_Sub29,stroke,1,0.88146135828399996,1,primary,Random forest
+stroke_Sub30,stroke,1,0.94896204344500001,1,primary,Random forest
+stroke_Sub31,stroke,1,0.99959490740699997,1,primary,Random forest
+stroke_Sub32,stroke,1,0.96542298756900002,1,primary,Random forest
+stroke_Sub33,stroke,1,0.90547407102699995,1,primary,Random forest
+stroke_Sub34,stroke,1,1,1,primary,Random forest
+stroke_Sub35,stroke,1,0.95598396023499999,1,primary,Random forest
+stroke_Sub36,stroke,1,1,1,primary,Random forest
+stroke_Sub37,stroke,1,0.98318586791899998,1,primary,Random forest
+stroke_Sub38,stroke,1,0.82417586515100005,1,primary,Random forest
+stroke_Sub39,stroke,1,0.48370950579700001,0,primary,Random forest
+stroke_Sub40,stroke,1,0.90126392639800001,1,primary,Random forest
+stroke_Sub41,stroke,1,0.984978802707,1,primary,Random forest
+stroke_Sub42,stroke,1,0.957531212849,1,primary,Random forest
+stroke_Sub43,stroke,1,1,1,primary,Random forest
+stroke_Sub44,stroke,1,0.230604811814,0,primary,Random forest
+stroke_Sub45,stroke,1,0.84725953739799997,1,primary,Random forest
+stroke_Sub46,stroke,1,0.97531453681000002,1,primary,Random forest
+stroke_Sub47,stroke,1,0.97988058026000002,1,primary,Random forest
+stroke_Sub48,stroke,1,0.988605886928,1,primary,Random forest
+stroke_Sub49,stroke,1,0.79120453774199995,1,primary,Random forest
+stroke_Sub50,stroke,1,0.75589143125900005,1,primary,Random forest
+able_Sub01,able,0,0.028292467817664146,0,primary,XGBoost
+able_Sub01,able,0,0.13078089651362482,0,primary,Small MLP
+able_Sub02,able,0,0.44139301776885986,0,primary,XGBoost
+able_Sub02,able,0,0.083704247234732548,0,primary,Small MLP
+able_Sub03,able,0,0.64223974943161011,1,primary,XGBoost
+able_Sub03,able,0,0.27589234404312502,0,primary,Small MLP
+able_Sub04,able,0,0.052130166441202164,0,primary,XGBoost
+able_Sub04,able,0,0.43274645775303533,0,primary,Small MLP
+able_Sub05,able,0,0.73248118162155151,1,primary,XGBoost
+able_Sub05,able,0,0.55947781468172408,1,primary,Small MLP
+able_Sub06,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub06,able,0,0.079868010480569726,0,primary,Small MLP
+able_Sub07,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub07,able,0,0.042384615385908243,0,primary,Small MLP
+able_Sub08,able,0,0.44845855236053467,0,primary,XGBoost
+able_Sub08,able,0,0.27410490996106784,0,primary,Small MLP
+able_Sub09,able,0,0.043734434992074966,0,primary,XGBoost
+able_Sub09,able,0,0.29850011372547791,0,primary,Small MLP
+able_Sub10,able,0,0.018536416813731194,0,primary,XGBoost
+able_Sub10,able,0,0.18868566665795436,0,primary,Small MLP
+able_Sub100,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub100,able,0,0.021823590656337172,0,primary,Small MLP
+able_Sub101,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub101,able,0,0.038361205306935119,0,primary,Small MLP
+able_Sub102,able,0,0.1890852302312851,0,primary,XGBoost
+able_Sub102,able,0,0.057922639333154856,0,primary,Small MLP
+able_Sub103,able,0,0.026150954887270927,0,primary,XGBoost
+able_Sub103,able,0,0.077743091689591884,0,primary,Small MLP
+able_Sub104,able,0,0.066494293510913849,0,primary,XGBoost
+able_Sub104,able,0,0.026364137891296303,0,primary,Small MLP
+able_Sub105,able,0,0.012846061028540134,0,primary,XGBoost
+able_Sub105,able,0,0.18011344876868654,0,primary,Small MLP
+able_Sub106,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub106,able,0,0.043943277801727854,0,primary,Small MLP
+able_Sub107,able,0,0.078425347805023193,0,primary,XGBoost
+able_Sub107,able,0,0.06242281586743708,0,primary,Small MLP
+able_Sub108,able,0,0.052130166441202164,0,primary,XGBoost
+able_Sub108,able,0,0.026046987646572942,0,primary,Small MLP
+able_Sub109,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub109,able,0,0.02229498196280905,0,primary,Small MLP
+able_Sub11,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub11,able,0,0.080877445074399673,0,primary,Small MLP
+able_Sub110,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub110,able,0,0.036857597248706186,0,primary,Small MLP
+able_Sub111,able,0,0.052130166441202164,0,primary,XGBoost
+able_Sub111,able,0,0.029705054764125507,0,primary,Small MLP
+able_Sub112,able,0,0.061735965311527252,0,primary,XGBoost
+able_Sub112,able,0,0.052351126231475024,0,primary,Small MLP
+able_Sub113,able,0,0.1868697851896286,0,primary,XGBoost
+able_Sub113,able,0,0.034596740072412445,0,primary,Small MLP
+able_Sub114,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub114,able,0,0.068322679862372782,0,primary,Small MLP
+able_Sub115,able,0,0.026150954887270927,0,primary,XGBoost
+able_Sub115,able,0,0.030281570036131765,0,primary,Small MLP
+able_Sub117,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub117,able,0,0.036204170129584018,0,primary,Small MLP
+able_Sub118,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub118,able,0,0.078113545123423819,0,primary,Small MLP
+able_Sub119,able,0,0.11661910265684128,0,primary,XGBoost
+able_Sub119,able,0,0.28571543025901269,0,primary,Small MLP
+able_Sub12,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub12,able,0,0.09084462425958667,0,primary,Small MLP
+able_Sub120,able,0,0.73241132497787476,1,primary,XGBoost
+able_Sub120,able,0,0.2995174886935415,0,primary,Small MLP
+able_Sub121,able,0,0.014670311473309994,0,primary,XGBoost
+able_Sub121,able,0,0.18162199918983735,0,primary,Small MLP
+able_Sub122,able,0,0.016861490905284882,0,primary,XGBoost
+able_Sub122,able,0,0.3987809279439109,0,primary,Small MLP
+able_Sub123,able,0,0.019401555880904198,0,primary,XGBoost
+able_Sub123,able,0,0.2699917890875973,0,primary,Small MLP
+able_Sub124,able,0,0.057444259524345398,0,primary,XGBoost
+able_Sub124,able,0,0.11442527546483526,0,primary,Small MLP
+able_Sub125,able,0,0.052130166441202164,0,primary,XGBoost
+able_Sub125,able,0,0.0218664082534543,0,primary,Small MLP
+able_Sub126,able,0,0.32126948237419128,0,primary,XGBoost
+able_Sub126,able,0,0.12432498971117126,0,primary,Small MLP
+able_Sub127,able,0,0.07139953225851059,0,primary,XGBoost
+able_Sub127,able,0,0.049431563026038114,0,primary,Small MLP
+able_Sub128,able,0,0.016244944185018539,0,primary,XGBoost
+able_Sub128,able,0,0.019117406788061658,0,primary,Small MLP
+able_Sub129,able,0,0.1876334547996521,0,primary,XGBoost
+able_Sub129,able,0,0.30969214881034718,0,primary,Small MLP
+able_Sub13,able,0,0.30472075939178467,0,primary,XGBoost
+able_Sub13,able,0,0.27058469229197679,0,primary,Small MLP
+able_Sub130,able,0,0.066758252680301666,0,primary,XGBoost
+able_Sub130,able,0,0.19303555206247849,0,primary,Small MLP
+able_Sub131,able,0,0.30472075939178467,0,primary,XGBoost
+able_Sub131,able,0,0.65275193179248758,1,primary,Small MLP
+able_Sub132,able,0,0.013945478014647961,0,primary,XGBoost
+able_Sub132,able,0,0.010016764437707231,0,primary,Small MLP
+able_Sub133,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub133,able,0,0.21444875918645037,0,primary,Small MLP
+able_Sub134,able,0,0.019577972590923309,0,primary,XGBoost
+able_Sub134,able,0,0.03040553135846831,0,primary,Small MLP
+able_Sub135,able,0,0.04308011382818222,0,primary,XGBoost
+able_Sub135,able,0,0.048195601324944999,0,primary,Small MLP
+able_Sub136,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub136,able,0,0.018964446625059219,0,primary,Small MLP
+able_Sub137,able,0,0.015605981461703777,0,primary,XGBoost
+able_Sub137,able,0,0.029252625037263537,0,primary,Small MLP
+able_Sub138,able,0,0.012826526537537575,0,primary,XGBoost
+able_Sub138,able,0,0.15860468617690676,0,primary,Small MLP
+able_Sub14,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub14,able,0,0.045831782656138215,0,primary,Small MLP
+able_Sub15,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub15,able,0,0.038343051259693714,0,primary,Small MLP
+able_Sub16,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub16,able,0,0.029837961143895156,0,primary,Small MLP
+able_Sub17,able,0,0.07139953225851059,0,primary,XGBoost
+able_Sub17,able,0,0.031990691785317604,0,primary,Small MLP
+able_Sub18,able,0,0.17121310532093048,0,primary,XGBoost
+able_Sub18,able,0,0.091619913136139264,0,primary,Small MLP
+able_Sub19,able,0,0.052130166441202164,0,primary,XGBoost
+able_Sub19,able,0,0.041738661943883336,0,primary,Small MLP
+able_Sub20,able,0,0.052130166441202164,0,primary,XGBoost
+able_Sub20,able,0,0.018843372510704622,0,primary,Small MLP
+able_Sub21,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub21,able,0,0.21204635188830093,0,primary,Small MLP
+able_Sub22,able,0,0.015939775854349136,0,primary,XGBoost
+able_Sub22,able,0,0.47016861931439752,0,primary,Small MLP
+able_Sub23,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub23,able,0,0.046826371248673428,0,primary,Small MLP
+able_Sub24,able,0,0.11947451531887054,0,primary,XGBoost
+able_Sub24,able,0,0.12973882433253603,0,primary,Small MLP
+able_Sub25,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub25,able,0,0.019737361241483058,0,primary,Small MLP
+able_Sub26,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub26,able,0,0.025451242175413735,0,primary,Small MLP
+able_Sub27,able,0,0.56090116500854492,1,primary,XGBoost
+able_Sub27,able,0,0.48162144063171869,0,primary,Small MLP
+able_Sub28,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub28,able,0,0.053850028317805256,0,primary,Small MLP
+able_Sub29,able,0,0.016740700230002403,0,primary,XGBoost
+able_Sub29,able,0,0.11393079249832797,0,primary,Small MLP
+able_Sub30,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub30,able,0,0.01585178296396339,0,primary,Small MLP
+able_Sub31,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub31,able,0,0.033477404891507544,0,primary,Small MLP
+able_Sub32,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub32,able,0,0.047716256889656479,0,primary,Small MLP
+able_Sub33,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub33,able,0,0.040228413516386542,0,primary,Small MLP
+able_Sub34,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub34,able,0,0.048322755633638886,0,primary,Small MLP
+able_Sub35,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub35,able,0,0.01015563509486769,0,primary,Small MLP
+able_Sub36,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub36,able,0,0.067148819757561595,0,primary,Small MLP
+able_Sub37,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub37,able,0,0.019831773601881066,0,primary,Small MLP
+able_Sub38,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub38,able,0,0.061812651926806308,0,primary,Small MLP
+able_Sub39,able,0,0.043734434992074966,0,primary,XGBoost
+able_Sub39,able,0,0.0092915221630839508,0,primary,Small MLP
+able_Sub40,able,0,0.018078962340950966,0,primary,XGBoost
+able_Sub40,able,0,0.28100691242959147,0,primary,Small MLP
+able_Sub41,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub41,able,0,0.01936348647444807,0,primary,Small MLP
+able_Sub42,able,0,0.012846061028540134,0,primary,XGBoost
+able_Sub42,able,0,0.06166390857222382,0,primary,Small MLP
+able_Sub43,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub43,able,0,0.017138251886688362,0,primary,Small MLP
+able_Sub44,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub44,able,0,0.012547519947946456,0,primary,Small MLP
+able_Sub45,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub45,able,0,0.017331995401862803,0,primary,Small MLP
+able_Sub46,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub46,able,0,0.0078315451589012035,0,primary,Small MLP
+able_Sub47,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub47,able,0,0.018022505971501977,0,primary,Small MLP
+able_Sub48,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub48,able,0,0.01948256021498216,0,primary,Small MLP
+able_Sub49,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub49,able,0,0.020619916703696211,0,primary,Small MLP
+able_Sub50,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub50,able,0,0.16336296722788837,0,primary,Small MLP
+able_Sub51,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub51,able,0,0.0086751372354345584,0,primary,Small MLP
+able_Sub52,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub52,able,0,0.028168340661961534,0,primary,Small MLP
+able_Sub53,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub53,able,0,0.01851837592778802,0,primary,Small MLP
+able_Sub54,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub54,able,0,0.015456413423765252,0,primary,Small MLP
+able_Sub55,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub55,able,0,0.026322960732916338,0,primary,Small MLP
+able_Sub56,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub56,able,0,0.0099384931693791735,0,primary,Small MLP
+able_Sub57,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub57,able,0,0.016570597729197525,0,primary,Small MLP
+able_Sub58,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub58,able,0,0.036248336211922354,0,primary,Small MLP
+able_Sub59,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub59,able,0,0.053816469684272797,0,primary,Small MLP
+able_Sub60,able,0,0.017132949084043503,0,primary,XGBoost
+able_Sub60,able,0,0.03561814615487801,0,primary,Small MLP
+able_Sub61,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub61,able,0,0.022494368965255859,0,primary,Small MLP
+able_Sub62,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub62,able,0,0.029031939936317114,0,primary,Small MLP
+able_Sub63,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub63,able,0,0.012824403832246782,0,primary,Small MLP
+able_Sub64,able,0,0.017701102420687675,0,primary,XGBoost
+able_Sub64,able,0,0.021874477044329797,0,primary,Small MLP
+able_Sub65,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub65,able,0,0.017698218467893875,0,primary,Small MLP
+able_Sub66,able,0,0.027423594146966934,0,primary,XGBoost
+able_Sub66,able,0,0.11228383678419067,0,primary,Small MLP
+able_Sub67,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub67,able,0,0.011383031989637932,0,primary,Small MLP
+able_Sub68,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub68,able,0,0.021814294131098311,0,primary,Small MLP
+able_Sub69,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub69,able,0,0.034577215388233329,0,primary,Small MLP
+able_Sub70,able,0,0.017837692052125931,0,primary,XGBoost
+able_Sub70,able,0,0.049878601984566596,0,primary,Small MLP
+able_Sub71,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub71,able,0,0.042521414477596692,0,primary,Small MLP
+able_Sub72,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub72,able,0,0.033283307321685399,0,primary,Small MLP
+able_Sub73,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub73,able,0,0.0308688569819205,0,primary,Small MLP
+able_Sub74,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub74,able,0,0.021795866546223855,0,primary,Small MLP
+able_Sub75,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub75,able,0,0.017345620935187319,0,primary,Small MLP
+able_Sub76,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub76,able,0,0.031189700312946066,0,primary,Small MLP
+able_Sub77,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub77,able,0,0.02542044759793222,0,primary,Small MLP
+able_Sub78,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub78,able,0,0.017003318862442753,0,primary,Small MLP
+able_Sub79,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub79,able,0,0.059929567569021638,0,primary,Small MLP
+able_Sub80,able,0,0.015939775854349136,0,primary,XGBoost
+able_Sub80,able,0,0.040701770911225912,0,primary,Small MLP
+able_Sub81,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub81,able,0,0.046123330214469238,0,primary,Small MLP
+able_Sub82,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub82,able,0,0.011003030411343798,0,primary,Small MLP
+able_Sub83,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub83,able,0,0.032159994025349414,0,primary,Small MLP
+able_Sub84,able,0,0.013666016981005669,0,primary,XGBoost
+able_Sub84,able,0,0.025874564330028785,0,primary,Small MLP
+able_Sub85,able,0,0.013046613894402981,0,primary,XGBoost
+able_Sub85,able,0,0.050397056540426553,0,primary,Small MLP
+able_Sub86,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub86,able,0,0.014367361734829786,0,primary,Small MLP
+able_Sub87,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub87,able,0,0.016793817062969642,0,primary,Small MLP
+able_Sub88,able,0,0.012826526537537575,0,primary,XGBoost
+able_Sub88,able,0,0.44694255827822021,0,primary,Small MLP
+able_Sub89,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub89,able,0,0.028874206910295675,0,primary,Small MLP
+able_Sub90,able,0,0.043734434992074966,0,primary,XGBoost
+able_Sub90,able,0,0.025617529002005084,0,primary,Small MLP
+able_Sub91,able,0,0.018078962340950966,0,primary,XGBoost
+able_Sub91,able,0,0.047123863231639695,0,primary,Small MLP
+able_Sub92,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub92,able,0,0.023086149667740138,0,primary,Small MLP
+able_Sub93,able,0,0.016576068475842476,0,primary,XGBoost
+able_Sub93,able,0,0.062631987820077284,0,primary,Small MLP
+able_Sub94,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub94,able,0,0.026243514696491495,0,primary,Small MLP
+able_Sub95,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub95,able,0,0.0096705877984165876,0,primary,Small MLP
+able_Sub96,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub96,able,0,0.0093614307928239562,0,primary,Small MLP
+able_Sub97,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub97,able,0,0.021983008523768277,0,primary,Small MLP
+able_Sub98,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub98,able,0,0.011398888379609493,0,primary,Small MLP
+able_Sub99,able,0,0.0125691844150424,0,primary,XGBoost
+able_Sub99,able,0,0.026073395949749511,0,primary,Small MLP
+stroke_Sub01,stroke,1,0.9903138279914856,1,primary,XGBoost
+stroke_Sub01,stroke,1,0.9830829458519641,1,primary,Small MLP
+stroke_Sub02,stroke,1,0.40308260917663574,0,primary,XGBoost
+stroke_Sub02,stroke,1,0.4888684292645572,0,primary,Small MLP
+stroke_Sub03,stroke,1,0.9903138279914856,1,primary,XGBoost
+stroke_Sub03,stroke,1,0.99419660674485,1,primary,Small MLP
+stroke_Sub04,stroke,1,0.9903138279914856,1,primary,XGBoost
+stroke_Sub04,stroke,1,0.98522032644962731,1,primary,Small MLP
+stroke_Sub05,stroke,1,0.9903138279914856,1,primary,XGBoost
+stroke_Sub05,stroke,1,0.99411653303735137,1,primary,Small MLP
+stroke_Sub06,stroke,1,0.93667036294937134,1,primary,XGBoost
+stroke_Sub06,stroke,1,0.8985557106023202,1,primary,Small MLP
+stroke_Sub07,stroke,1,0.98253160715103149,1,primary,XGBoost
+stroke_Sub07,stroke,1,0.98814345434682072,1,primary,Small MLP
+stroke_Sub08,stroke,1,0.98286956548690796,1,primary,XGBoost
+stroke_Sub08,stroke,1,0.96982532955178102,1,primary,Small MLP
+stroke_Sub09,stroke,1,0.97987842559814453,1,primary,XGBoost
+stroke_Sub09,stroke,1,0.83420342903159705,1,primary,Small MLP
+stroke_Sub10,stroke,1,0.98366421461105347,1,primary,XGBoost
+stroke_Sub10,stroke,1,0.99238627482311703,1,primary,Small MLP
+stroke_Sub11,stroke,1,0.95167791843414307,1,primary,XGBoost
+stroke_Sub11,stroke,1,0.99083218153875996,1,primary,Small MLP
+stroke_Sub12,stroke,1,0.771453857421875,1,primary,XGBoost
+stroke_Sub12,stroke,1,0.33174052814376409,0,primary,Small MLP
+stroke_Sub13,stroke,1,0.9903138279914856,1,primary,XGBoost
+stroke_Sub13,stroke,1,0.9931902185013427,1,primary,Small MLP
+stroke_Sub14,stroke,1,0.90894263982772827,1,primary,XGBoost
+stroke_Sub14,stroke,1,0.95808489880198677,1,primary,Small MLP
+stroke_Sub15,stroke,1,0.95609563589096069,1,primary,XGBoost
+stroke_Sub15,stroke,1,0.95869687276629811,1,primary,Small MLP
+stroke_Sub16,stroke,1,0.43551456928253174,0,primary,XGBoost
+stroke_Sub16,stroke,1,0.036894350375863708,0,primary,Small MLP
+stroke_Sub17,stroke,1,0.79225754737854004,1,primary,XGBoost
+stroke_Sub17,stroke,1,0.8486121194360835,1,primary,Small MLP
+stroke_Sub18,stroke,1,0.938762366771698,1,primary,XGBoost
+stroke_Sub18,stroke,1,0.99155981263305804,1,primary,Small MLP
+stroke_Sub19,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub19,stroke,1,0.98305777886479817,1,primary,Small MLP
+stroke_Sub20,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub20,stroke,1,0.99403300099656178,1,primary,Small MLP
+stroke_Sub21,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub21,stroke,1,0.99196715208955066,1,primary,Small MLP
+stroke_Sub22,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub22,stroke,1,0.99119413369694553,1,primary,Small MLP
+stroke_Sub23,stroke,1,0.89462155103683472,1,primary,XGBoost
+stroke_Sub23,stroke,1,0.22751037977398392,0,primary,Small MLP
+stroke_Sub24,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub24,stroke,1,0.99310376454204785,1,primary,Small MLP
+stroke_Sub25,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub25,stroke,1,0.99419716936381453,1,primary,Small MLP
+stroke_Sub26,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub26,stroke,1,0.99403739135747904,1,primary,Small MLP
+stroke_Sub27,stroke,1,0.89511990547180176,1,primary,XGBoost
+stroke_Sub27,stroke,1,0.88623091612593696,1,primary,Small MLP
+stroke_Sub28,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub28,stroke,1,0.98294684919768127,1,primary,Small MLP
+stroke_Sub29,stroke,1,0.93099296092987061,1,primary,XGBoost
+stroke_Sub29,stroke,1,0.98026698053021188,1,primary,Small MLP
+stroke_Sub30,stroke,1,0.89805042743682861,1,primary,XGBoost
+stroke_Sub30,stroke,1,0.98583204455263307,1,primary,Small MLP
+stroke_Sub31,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub31,stroke,1,0.98283413950677512,1,primary,Small MLP
+stroke_Sub32,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub32,stroke,1,0.9558401467507498,1,primary,Small MLP
+stroke_Sub33,stroke,1,0.96936339139938354,1,primary,XGBoost
+stroke_Sub33,stroke,1,0.97882991558859567,1,primary,Small MLP
+stroke_Sub34,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub34,stroke,1,0.99467995152774247,1,primary,Small MLP
+stroke_Sub35,stroke,1,0.93859809637069702,1,primary,XGBoost
+stroke_Sub35,stroke,1,0.98005215621928277,1,primary,Small MLP
+stroke_Sub36,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub36,stroke,1,0.99738586279594976,1,primary,Small MLP
+stroke_Sub37,stroke,1,0.98164260387420654,1,primary,XGBoost
+stroke_Sub37,stroke,1,0.96878874370660639,1,primary,Small MLP
+stroke_Sub38,stroke,1,0.97412532567977905,1,primary,XGBoost
+stroke_Sub38,stroke,1,0.99660117915487945,1,primary,Small MLP
+stroke_Sub39,stroke,1,0.68806028366088867,1,primary,XGBoost
+stroke_Sub39,stroke,1,0.9598185509236804,1,primary,Small MLP
+stroke_Sub40,stroke,1,0.89805042743682861,1,primary,XGBoost
+stroke_Sub40,stroke,1,0.98004460160921603,1,primary,Small MLP
+stroke_Sub41,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub41,stroke,1,0.98301178800521982,1,primary,Small MLP
+stroke_Sub42,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub42,stroke,1,0.98529721271993009,1,primary,Small MLP
+stroke_Sub43,stroke,1,0.94024002552032471,1,primary,XGBoost
+stroke_Sub43,stroke,1,0.98219335926875084,1,primary,Small MLP
+stroke_Sub44,stroke,1,0.17031893134117126,0,primary,XGBoost
+stroke_Sub44,stroke,1,0.19938446266766044,0,primary,Small MLP
+stroke_Sub45,stroke,1,0.87575429677963257,1,primary,XGBoost
+stroke_Sub45,stroke,1,0.91795279345990544,1,primary,Small MLP
+stroke_Sub46,stroke,1,0.9903138279914856,1,primary,XGBoost
+stroke_Sub46,stroke,1,0.98163145567736443,1,primary,Small MLP
+stroke_Sub47,stroke,1,0.9903138279914856,1,primary,XGBoost
+stroke_Sub47,stroke,1,0.97430510121452785,1,primary,Small MLP
+stroke_Sub48,stroke,1,0.93980401754379272,1,primary,XGBoost
+stroke_Sub48,stroke,1,0.98204994928917699,1,primary,Small MLP
+stroke_Sub49,stroke,1,0.98063218593597412,1,primary,XGBoost
+stroke_Sub49,stroke,1,0.89256573948511364,1,primary,Small MLP
+stroke_Sub50,stroke,1,0.98470520973205566,1,primary,XGBoost
+stroke_Sub50,stroke,1,0.83824864589366854,1,primary,Small MLP
+able_Sub01,able,0,0.4971867432,0,speed_overlap,Speed
+able_Sub02,able,0,0.74444993663699999,1,speed_overlap,Speed
+able_Sub03,able,0,0.79610116152800003,1,speed_overlap,Speed
+able_Sub04,able,0,0.46157666978099998,0,speed_overlap,Speed
+able_Sub05,able,0,0.87124819597400005,1,speed_overlap,Speed
+able_Sub06,able,0,0.151612226051,0,speed_overlap,Speed
+able_Sub07,able,0,0.32003478088100001,0,speed_overlap,Speed
+able_Sub08,able,0,0.32541772583200002,0,speed_overlap,Speed
+able_Sub09,able,0,0.43285453285499997,0,speed_overlap,Speed
+able_Sub10,able,0,0.48310654238,0,speed_overlap,Speed
+able_Sub100,able,0,0.12462755172499999,0,speed_overlap,Speed
+able_Sub101,able,0,0.156877407552,0,speed_overlap,Speed
+able_Sub102,able,0,0.49193201098400002,0,speed_overlap,Speed
+able_Sub103,able,0,0.58903373940899995,1,speed_overlap,Speed
+able_Sub105,able,0,0.64412236001300005,1,speed_overlap,Speed
+able_Sub106,able,0,0.211441456413,0,speed_overlap,Speed
+able_Sub107,able,0,0.219849272279,0,speed_overlap,Speed
+able_Sub108,able,0,0.10606607236899999,0,speed_overlap,Speed
+able_Sub109,able,0,0.24074560443199999,0,speed_overlap,Speed
+able_Sub11,able,0,0.365106123098,0,speed_overlap,Speed
+able_Sub110,able,0,0.29112607971100002,0,speed_overlap,Speed
+able_Sub111,able,0,0.12083814716000001,0,speed_overlap,Speed
+able_Sub112,able,0,0.29973564992500001,0,speed_overlap,Speed
+able_Sub113,able,0,0.28518557307300002,0,speed_overlap,Speed
+able_Sub114,able,0,0.39039748301799998,0,speed_overlap,Speed
+able_Sub115,able,0,0.55811529619599998,1,speed_overlap,Speed
+able_Sub117,able,0,0.22532593666799999,0,speed_overlap,Speed
+able_Sub118,able,0,0.54954871521299997,1,speed_overlap,Speed
+able_Sub119,able,0,0.27638868646600001,0,speed_overlap,Speed
+able_Sub12,able,0,0.36993726982399999,0,speed_overlap,Speed
+able_Sub120,able,0,0.17679487024000001,0,speed_overlap,Speed
+able_Sub121,able,0,0.21695108760199999,0,speed_overlap,Speed
+able_Sub122,able,0,0.32912063792200003,0,speed_overlap,Speed
+able_Sub123,able,0,0.51132042599700001,1,speed_overlap,Speed
+able_Sub124,able,0,0.40439830200600002,0,speed_overlap,Speed
+able_Sub127,able,0,0.17773653912599999,0,speed_overlap,Speed
+able_Sub129,able,0,0.54016270518999998,1,speed_overlap,Speed
+able_Sub13,able,0,0.49728740605100002,0,speed_overlap,Speed
+able_Sub130,able,0,0.183184029448,0,speed_overlap,Speed
+able_Sub131,able,0,0.27294752583499998,0,speed_overlap,Speed
+able_Sub133,able,0,0.26550539870399997,0,speed_overlap,Speed
+able_Sub135,able,0,0.31116331513000001,0,speed_overlap,Speed
+able_Sub136,able,0,0.10486080162,0,speed_overlap,Speed
+able_Sub138,able,0,0.36310035971999999,0,speed_overlap,Speed
+able_Sub14,able,0,0.32526888075400001,0,speed_overlap,Speed
+able_Sub15,able,0,0.54309326599700003,1,speed_overlap,Speed
+able_Sub16,able,0,0.323702537545,0,speed_overlap,Speed
+able_Sub17,able,0,0.41255265777099998,0,speed_overlap,Speed
+able_Sub18,able,0,0.36333691714900002,0,speed_overlap,Speed
+able_Sub19,able,0,0.56418589431099997,1,speed_overlap,Speed
+able_Sub20,able,0,0.65643193166299996,1,speed_overlap,Speed
+able_Sub21,able,0,0.48064925220999999,0,speed_overlap,Speed
+able_Sub22,able,0,0.63421600412400003,1,speed_overlap,Speed
+able_Sub23,able,0,0.58102861098400005,1,speed_overlap,Speed
+able_Sub24,able,0,0.27709196538000003,0,speed_overlap,Speed
+able_Sub25,able,0,0.34510461718699997,0,speed_overlap,Speed
+able_Sub26,able,0,0.15009925792699999,0,speed_overlap,Speed
+able_Sub27,able,0,0.85109099439500002,1,speed_overlap,Speed
+able_Sub28,able,0,0.42131166399999997,0,speed_overlap,Speed
+able_Sub29,able,0,0.245434075896,0,speed_overlap,Speed
+able_Sub32,able,0,0.47413988960300002,0,speed_overlap,Speed
+able_Sub34,able,0,0.26148059439900001,0,speed_overlap,Speed
+able_Sub35,able,0,0.12871466634100001,0,speed_overlap,Speed
+able_Sub36,able,0,0.35481491879600002,0,speed_overlap,Speed
+able_Sub37,able,0,0.183864636218,0,speed_overlap,Speed
+able_Sub38,able,0,0.26252800965,0,speed_overlap,Speed
+able_Sub39,able,0,0.51618664061499997,1,speed_overlap,Speed
+able_Sub40,able,0,0.29123694887599999,0,speed_overlap,Speed
+able_Sub41,able,0,0.182541254279,0,speed_overlap,Speed
+able_Sub42,able,0,0.64457601568599998,1,speed_overlap,Speed
+able_Sub44,able,0,0.35870093197399999,0,speed_overlap,Speed
+able_Sub46,able,0,0.16766708040700001,0,speed_overlap,Speed
+able_Sub47,able,0,0.29724072429100001,0,speed_overlap,Speed
+able_Sub48,able,0,0.40666763912600001,0,speed_overlap,Speed
+able_Sub49,able,0,0.42127929556299998,0,speed_overlap,Speed
+able_Sub50,able,0,0.60947422747000002,1,speed_overlap,Speed
+able_Sub52,able,0,0.54230493518300005,1,speed_overlap,Speed
+able_Sub55,able,0,0.51640659021299995,1,speed_overlap,Speed
+able_Sub57,able,0,0.17618392691599999,0,speed_overlap,Speed
+able_Sub59,able,0,0.475546882266,0,speed_overlap,Speed
+able_Sub61,able,0,0.42659069201299998,0,speed_overlap,Speed
+able_Sub62,able,0,0.43920906328199999,0,speed_overlap,Speed
+able_Sub65,able,0,0.23941853780799999,0,speed_overlap,Speed
+able_Sub66,able,0,0.490494707443,0,speed_overlap,Speed
+able_Sub67,able,0,0.382546105094,0,speed_overlap,Speed
+able_Sub69,able,0,0.1203088697,0,speed_overlap,Speed
+able_Sub70,able,0,0.30141750913400001,0,speed_overlap,Speed
+able_Sub71,able,0,0.112604710362,0,speed_overlap,Speed
+able_Sub72,able,0,0.184082481943,0,speed_overlap,Speed
+able_Sub73,able,0,0.32056587901,0,speed_overlap,Speed
+able_Sub74,able,0,0.25941956927600002,0,speed_overlap,Speed
+able_Sub75,able,0,0.48538776012200002,0,speed_overlap,Speed
+able_Sub76,able,0,0.270722994238,0,speed_overlap,Speed
+able_Sub77,able,0,0.28967098926899998,0,speed_overlap,Speed
+able_Sub78,able,0,0.33866562037800002,0,speed_overlap,Speed
+able_Sub79,able,0,0.39253197518100003,0,speed_overlap,Speed
+able_Sub81,able,0,0.33525083805299999,0,speed_overlap,Speed
+able_Sub83,able,0,0.123172040821,0,speed_overlap,Speed
+able_Sub84,able,0,0.35957898432800001,0,speed_overlap,Speed
+able_Sub85,able,0,0.28560033397399998,0,speed_overlap,Speed
+able_Sub87,able,0,0.258533831391,0,speed_overlap,Speed
+able_Sub88,able,0,0.25877404511199997,0,speed_overlap,Speed
+able_Sub90,able,0,0.53508936742500002,1,speed_overlap,Speed
+able_Sub92,able,0,0.27485297668399999,0,speed_overlap,Speed
+able_Sub93,able,0,0.30658018840099999,0,speed_overlap,Speed
+able_Sub94,able,0,0.31782910988000002,0,speed_overlap,Speed
+able_Sub95,able,0,0.167683259158,0,speed_overlap,Speed
+able_Sub96,able,0,0.236412984987,0,speed_overlap,Speed
+able_Sub97,able,0,0.109089104715,0,speed_overlap,Speed
+able_Sub98,able,0,0.29558484380799999,0,speed_overlap,Speed
+able_Sub99,able,0,0.138771872233,0,speed_overlap,Speed
+stroke_Sub02,stroke,1,0.72725080277099996,1,speed_overlap,Speed
+stroke_Sub06,stroke,1,0.78052883768100001,1,speed_overlap,Speed
+stroke_Sub12,stroke,1,0.78143241891299997,1,speed_overlap,Speed
+stroke_Sub16,stroke,1,0.0199134597855,0,speed_overlap,Speed
+stroke_Sub17,stroke,1,0.74724526544699998,1,speed_overlap,Speed
+stroke_Sub38,stroke,1,0.84471391806499996,1,speed_overlap,Speed
+stroke_Sub39,stroke,1,0.37151741238300001,0,speed_overlap,Speed
+stroke_Sub44,stroke,1,0.27467334014700001,0,speed_overlap,Speed
+stroke_Sub49,stroke,1,0.85166654041300005,1,speed_overlap,Speed
+stroke_Sub50,stroke,1,0.82949288184500003,1,speed_overlap,Speed
+able_Sub01,able,0,0.086928322259000004,0,speed_overlap,Speed plus motion
+able_Sub02,able,0,0.192519617527,0,speed_overlap,Speed plus motion
+able_Sub03,able,0,0.043446613610899999,0,speed_overlap,Speed plus motion
+able_Sub04,able,0,0.70374319984400002,1,speed_overlap,Speed plus motion
+able_Sub05,able,0,0.054590764523599997,0,speed_overlap,Speed plus motion
+able_Sub06,able,0,0.110234406501,0,speed_overlap,Speed plus motion
+able_Sub07,able,0,0.00079731737064200003,0,speed_overlap,Speed plus motion
+able_Sub08,able,0,0.32787035615499999,0,speed_overlap,Speed plus motion
+able_Sub09,able,0,0.78452053422699997,1,speed_overlap,Speed plus motion
+able_Sub10,able,0,0.31177480329500001,0,speed_overlap,Speed plus motion
+able_Sub100,able,0,0.00025107153551400002,0,speed_overlap,Speed plus motion
+able_Sub101,able,0,0.00998417317363,0,speed_overlap,Speed plus motion
+able_Sub102,able,0,0.0110469611898,0,speed_overlap,Speed plus motion
+able_Sub103,able,0,0.0083006969153700001,0,speed_overlap,Speed plus motion
+able_Sub105,able,0,0.024387711384600001,0,speed_overlap,Speed plus motion
+able_Sub106,able,0,0.00423793902179,0,speed_overlap,Speed plus motion
+able_Sub107,able,0,0.057643884683699999,0,speed_overlap,Speed plus motion
+able_Sub108,able,0,0.0056783233597799999,0,speed_overlap,Speed plus motion
+able_Sub109,able,0,3.9377583254899997e-05,0,speed_overlap,Speed plus motion
+able_Sub11,able,0,0.0093012255969400007,0,speed_overlap,Speed plus motion
+able_Sub110,able,0,0.0055299649786200002,0,speed_overlap,Speed plus motion
+able_Sub111,able,0,0.0089728104002700006,0,speed_overlap,Speed plus motion
+able_Sub112,able,0,0.033769091339699998,0,speed_overlap,Speed plus motion
+able_Sub113,able,0,0.0076579836187000002,0,speed_overlap,Speed plus motion
+able_Sub114,able,0,0.033703626139399999,0,speed_overlap,Speed plus motion
+able_Sub115,able,0,3.5623703909600002e-05,0,speed_overlap,Speed plus motion
+able_Sub117,able,0,0.0035459379256899998,0,speed_overlap,Speed plus motion
+able_Sub118,able,0,0.0030627568387499998,0,speed_overlap,Speed plus motion
+able_Sub119,able,0,0.59980018176899996,1,speed_overlap,Speed plus motion
+able_Sub12,able,0,0.0042762092070199997,0,speed_overlap,Speed plus motion
+able_Sub120,able,0,0.21594831569100001,0,speed_overlap,Speed plus motion
+able_Sub121,able,0,0.35782066584900002,0,speed_overlap,Speed plus motion
+able_Sub122,able,0,0.25614582811199998,0,speed_overlap,Speed plus motion
+able_Sub123,able,0,0.272631862557,0,speed_overlap,Speed plus motion
+able_Sub124,able,0,0.059561136430499997,0,speed_overlap,Speed plus motion
+able_Sub127,able,0,0.067778724684300004,0,speed_overlap,Speed plus motion
+able_Sub129,able,0,0.36406425468800002,0,speed_overlap,Speed plus motion
+able_Sub13,able,0,0.081880751659499998,0,speed_overlap,Speed plus motion
+able_Sub130,able,0,0.103335240286,0,speed_overlap,Speed plus motion
+able_Sub131,able,0,0.58210474585299998,1,speed_overlap,Speed plus motion
+able_Sub133,able,0,0.33788743673799998,0,speed_overlap,Speed plus motion
+able_Sub135,able,0,0.0011663516080000001,0,speed_overlap,Speed plus motion
+able_Sub136,able,0,0.00045108262579199998,0,speed_overlap,Speed plus motion
+able_Sub138,able,0,0.16676449473499999,0,speed_overlap,Speed plus motion
+able_Sub14,able,0,0.0108495507131,0,speed_overlap,Speed plus motion
+able_Sub15,able,0,0.00052386582027399997,0,speed_overlap,Speed plus motion
+able_Sub16,able,0,0.00053533614601600004,0,speed_overlap,Speed plus motion
+able_Sub17,able,0,0.0013356630675799999,0,speed_overlap,Speed plus motion
+able_Sub18,able,0,0.029949613464500001,0,speed_overlap,Speed plus motion
+able_Sub19,able,0,0.0027715695999599999,0,speed_overlap,Speed plus motion
+able_Sub20,able,0,3.5465808287200003e-05,0,speed_overlap,Speed plus motion
+able_Sub21,able,0,0.034670746534500002,0,speed_overlap,Speed plus motion
+able_Sub22,able,0,0.39294546828299998,0,speed_overlap,Speed plus motion
+able_Sub23,able,0,0.00091227400252600005,0,speed_overlap,Speed plus motion
+able_Sub24,able,0,0.37129316857400002,0,speed_overlap,Speed plus motion
+able_Sub25,able,0,0.00077719002165899998,0,speed_overlap,Speed plus motion
+able_Sub26,able,0,0.000212313525714,0,speed_overlap,Speed plus motion
+able_Sub27,able,0,0.70509268086999999,1,speed_overlap,Speed plus motion
+able_Sub28,able,0,0.0151368691903,0,speed_overlap,Speed plus motion
+able_Sub29,able,0,0.38230114318500003,0,speed_overlap,Speed plus motion
+able_Sub32,able,0,0.018803404034499999,0,speed_overlap,Speed plus motion
+able_Sub34,able,0,0.034296195820999999,0,speed_overlap,Speed plus motion
+able_Sub35,able,0,6.1585043138900005e-05,0,speed_overlap,Speed plus motion
+able_Sub36,able,0,0.0083752030990399996,0,speed_overlap,Speed plus motion
+able_Sub37,able,0,0.00023899336207100001,0,speed_overlap,Speed plus motion
+able_Sub38,able,0,0.016493667264700002,0,speed_overlap,Speed plus motion
+able_Sub39,able,0,0.000129345336958,0,speed_overlap,Speed plus motion
+able_Sub40,able,0,0.79723613784799996,1,speed_overlap,Speed plus motion
+able_Sub41,able,0,0.00031119155837399997,0,speed_overlap,Speed plus motion
+able_Sub42,able,0,0.0040131652172000001,0,speed_overlap,Speed plus motion
+able_Sub44,able,0,8.7172702311700005e-05,0,speed_overlap,Speed plus motion
+able_Sub46,able,0,9.6437561262599999e-07,0,speed_overlap,Speed plus motion
+able_Sub47,able,0,0.00020416173547999999,0,speed_overlap,Speed plus motion
+able_Sub48,able,0,0.00013029530626,0,speed_overlap,Speed plus motion
+able_Sub49,able,0,0.0012088083399600001,0,speed_overlap,Speed plus motion
+able_Sub50,able,0,0.096838303186999999,0,speed_overlap,Speed plus motion
+able_Sub52,able,0,0.0124847905336,0,speed_overlap,Speed plus motion
+able_Sub55,able,0,0.00067018955680400001,0,speed_overlap,Speed plus motion
+able_Sub57,able,0,0.00032454435588700001,0,speed_overlap,Speed plus motion
+able_Sub59,able,0,0.0151238081296,0,speed_overlap,Speed plus motion
+able_Sub61,able,0,0.00052442139669699997,0,speed_overlap,Speed plus motion
+able_Sub62,able,0,0.0146337312491,0,speed_overlap,Speed plus motion
+able_Sub65,able,0,0.00078706788955100004,0,speed_overlap,Speed plus motion
+able_Sub66,able,0,0.24748983914200001,0,speed_overlap,Speed plus motion
+able_Sub67,able,0,0.000192201990387,0,speed_overlap,Speed plus motion
+able_Sub69,able,0,0.00259850087677,0,speed_overlap,Speed plus motion
+able_Sub70,able,0,0.059730703760800002,0,speed_overlap,Speed plus motion
+able_Sub71,able,0,0.016951161329799999,0,speed_overlap,Speed plus motion
+able_Sub72,able,0,0.0057269446841699996,0,speed_overlap,Speed plus motion
+able_Sub73,able,0,0.0119866372511,0,speed_overlap,Speed plus motion
+able_Sub74,able,0,0.0029949430582499998,0,speed_overlap,Speed plus motion
+able_Sub75,able,0,0.000208114429835,0,speed_overlap,Speed plus motion
+able_Sub76,able,0,0.01256105282,0,speed_overlap,Speed plus motion
+able_Sub77,able,0,0.00058313157902400005,0,speed_overlap,Speed plus motion
+able_Sub78,able,0,0.00022770489120599999,0,speed_overlap,Speed plus motion
+able_Sub79,able,0,0.00223035862733,0,speed_overlap,Speed plus motion
+able_Sub81,able,0,0.0073491678454000002,0,speed_overlap,Speed plus motion
+able_Sub83,able,0,0.0021419163835500001,0,speed_overlap,Speed plus motion
+able_Sub84,able,0,0.0022761034986400002,0,speed_overlap,Speed plus motion
+able_Sub85,able,0,0.015303319281,0,speed_overlap,Speed plus motion
+able_Sub87,able,0,0.000400195089225,0,speed_overlap,Speed plus motion
+able_Sub88,able,0,0.68192782915799999,1,speed_overlap,Speed plus motion
+able_Sub90,able,0,0.0079071825718800004,0,speed_overlap,Speed plus motion
+able_Sub92,able,0,0.0092897712509500008,0,speed_overlap,Speed plus motion
+able_Sub93,able,0,0.085123282408199996,0,speed_overlap,Speed plus motion
+able_Sub94,able,0,0.0047176611296700002,0,speed_overlap,Speed plus motion
+able_Sub95,able,0,4.79906551722e-05,0,speed_overlap,Speed plus motion
+able_Sub96,able,0,7.03940274553e-05,0,speed_overlap,Speed plus motion
+able_Sub97,able,0,0.0062984679574200004,0,speed_overlap,Speed plus motion
+able_Sub98,able,0,7.0407452539199993e-05,0,speed_overlap,Speed plus motion
+able_Sub99,able,0,0.0061700146088700001,0,speed_overlap,Speed plus motion
+stroke_Sub02,stroke,1,0.106564930202,0,speed_overlap,Speed plus motion
+stroke_Sub06,stroke,1,0.99951971215400004,1,speed_overlap,Speed plus motion
+stroke_Sub12,stroke,1,0.083903650927299997,0,speed_overlap,Speed plus motion
+stroke_Sub16,stroke,1,0.0584732207014,0,speed_overlap,Speed plus motion
+stroke_Sub17,stroke,1,0.0067230683691000001,0,speed_overlap,Speed plus motion
+stroke_Sub38,stroke,1,0.99985678509099996,1,speed_overlap,Speed plus motion
+stroke_Sub39,stroke,1,0.99836471444700003,1,speed_overlap,Speed plus motion
+stroke_Sub44,stroke,1,0.34185592709700002,0,speed_overlap,Speed plus motion
+stroke_Sub49,stroke,1,0.99243272647299996,1,speed_overlap,Speed plus motion
+stroke_Sub50,stroke,1,0.99915476855100005,1,speed_overlap,Speed plus motion
+able_Sub01,able,0,0.15886482042300001,0,speed_overlap,Random forest
+able_Sub02,able,0,0.29825261532800001,0,speed_overlap,Random forest
+able_Sub03,able,0,0.32551984726099997,0,speed_overlap,Random forest
+able_Sub04,able,0,0.065100877416699995,0,speed_overlap,Random forest
+able_Sub05,able,0,0.36512860996800001,0,speed_overlap,Random forest
+able_Sub06,able,0,0.027839857922399999,0,speed_overlap,Random forest
+able_Sub07,able,0,0.055795279161899997,0,speed_overlap,Random forest
+able_Sub08,able,0,0.58345878401200002,1,speed_overlap,Random forest
+able_Sub09,able,0,0.24371896231500001,0,speed_overlap,Random forest
+able_Sub10,able,0,0.049958780283900002,0,speed_overlap,Random forest
+able_Sub100,able,0,0.023911401098900002,0,speed_overlap,Random forest
+able_Sub101,able,0,0.0287332062455,0,speed_overlap,Random forest
+able_Sub102,able,0,0.31643112733500001,0,speed_overlap,Random forest
+able_Sub103,able,0,0.074529735850500003,0,speed_overlap,Random forest
+able_Sub105,able,0,0.16808252852200001,0,speed_overlap,Random forest
+able_Sub106,able,0,0.041286629813100002,0,speed_overlap,Random forest
+able_Sub107,able,0,0.15012506703,0,speed_overlap,Random forest
+able_Sub108,able,0,0.039652899977700003,0,speed_overlap,Random forest
+able_Sub109,able,0,0.0053921568627500003,0,speed_overlap,Random forest
+able_Sub11,able,0,0.0114695340502,0,speed_overlap,Random forest
+able_Sub110,able,0,0.0281810994738,0,speed_overlap,Random forest
+able_Sub111,able,0,0.083289039614200006,0,speed_overlap,Random forest
+able_Sub112,able,0,0.084875779257699999,0,speed_overlap,Random forest
+able_Sub113,able,0,0.23676065003499999,0,speed_overlap,Random forest
+able_Sub114,able,0,0.109874604369,0,speed_overlap,Random forest
+able_Sub115,able,0,0.101150689103,0,speed_overlap,Random forest
+able_Sub117,able,0,0.0116431451613,0,speed_overlap,Random forest
+able_Sub118,able,0,0.044632677144899997,0,speed_overlap,Random forest
+able_Sub119,able,0,0.46791976106099997,0,speed_overlap,Random forest
+able_Sub12,able,0,0.119024038656,0,speed_overlap,Random forest
+able_Sub120,able,0,0.556902237897,1,speed_overlap,Random forest
+able_Sub121,able,0,0.18862855845099999,0,speed_overlap,Random forest
+able_Sub122,able,0,0.28042959808000001,0,speed_overlap,Random forest
+able_Sub123,able,0,0.35818889937100001,0,speed_overlap,Random forest
+able_Sub124,able,0,0.088421884107100002,0,speed_overlap,Random forest
+able_Sub127,able,0,0.148347918893,0,speed_overlap,Random forest
+able_Sub129,able,0,0.39097918660800002,0,speed_overlap,Random forest
+able_Sub13,able,0,0.356584679046,0,speed_overlap,Random forest
+able_Sub130,able,0,0.19480686683699999,0,speed_overlap,Random forest
+able_Sub131,able,0,0.46153750605299998,0,speed_overlap,Random forest
+able_Sub133,able,0,0.15769077624200001,0,speed_overlap,Random forest
+able_Sub135,able,0,0.087566801888999998,0,speed_overlap,Random forest
+able_Sub136,able,0,0.058483793316400003,0,speed_overlap,Random forest
+able_Sub138,able,0,0.038335104509600003,0,speed_overlap,Random forest
+able_Sub14,able,0,0.033210219242499998,0,speed_overlap,Random forest
+able_Sub15,able,0,0.033390765765800003,0,speed_overlap,Random forest
+able_Sub16,able,0,0.050365994892500002,0,speed_overlap,Random forest
+able_Sub17,able,0,0.12768370176400001,0,speed_overlap,Random forest
+able_Sub18,able,0,0.29438144716999998,0,speed_overlap,Random forest
+able_Sub19,able,0,0.022942708521800002,0,speed_overlap,Random forest
+able_Sub20,able,0,0.13780657077700001,0,speed_overlap,Random forest
+able_Sub21,able,0,0.082432489779500004,0,speed_overlap,Random forest
+able_Sub22,able,0,0.22887470026599999,0,speed_overlap,Random forest
+able_Sub23,able,0,0.041610105580700003,0,speed_overlap,Random forest
+able_Sub24,able,0,0.33605888441999998,0,speed_overlap,Random forest
+able_Sub25,able,0,0,0,speed_overlap,Random forest
+able_Sub26,able,0,0.051865985856800002,0,speed_overlap,Random forest
+able_Sub27,able,0,0.34886201173100001,0,speed_overlap,Random forest
+able_Sub28,able,0,0.086917781235999997,0,speed_overlap,Random forest
+able_Sub29,able,0,0.045989379087000001,0,speed_overlap,Random forest
+able_Sub32,able,0,0.016010045993700001,0,speed_overlap,Random forest
+able_Sub34,able,0,0.030762674626800001,0,speed_overlap,Random forest
+able_Sub35,able,0,0.031835348174400001,0,speed_overlap,Random forest
+able_Sub36,able,0,0.0210304487179,0,speed_overlap,Random forest
+able_Sub37,able,0,0.0063218390804599999,0,speed_overlap,Random forest
+able_Sub38,able,0,0.092569370329199999,0,speed_overlap,Random forest
+able_Sub39,able,0,0.082203373768499996,0,speed_overlap,Random forest
+able_Sub40,able,0,0.25124838422200002,0,speed_overlap,Random forest
+able_Sub41,able,0,0.0125718390805,0,speed_overlap,Random forest
+able_Sub42,able,0,0.091149350738100002,0,speed_overlap,Random forest
+able_Sub44,able,0,0.0050925925925899996,0,speed_overlap,Random forest
+able_Sub46,able,0,0.054209261811100001,0,speed_overlap,Random forest
+able_Sub47,able,0,0.0059139784946199998,0,speed_overlap,Random forest
+able_Sub48,able,0,0.0151016949153,0,speed_overlap,Random forest
+able_Sub49,able,0,0.043201973201399999,0,speed_overlap,Random forest
+able_Sub50,able,0,0.081906493650899997,0,speed_overlap,Random forest
+able_Sub52,able,0,0.0076388888888899997,0,speed_overlap,Random forest
+able_Sub55,able,0,0.068877565382699998,0,speed_overlap,Random forest
+able_Sub57,able,0,0.024551656920100001,0,speed_overlap,Random forest
+able_Sub59,able,0,0.055098878100799997,0,speed_overlap,Random forest
+able_Sub61,able,0,0.099159003199800005,0,speed_overlap,Random forest
+able_Sub62,able,0,0.091388966294700003,0,speed_overlap,Random forest
+able_Sub65,able,0,0.0194726596803,0,speed_overlap,Random forest
+able_Sub66,able,0,0.114639119727,0,speed_overlap,Random forest
+able_Sub67,able,0,0.045741436925600003,0,speed_overlap,Random forest
+able_Sub69,able,0,0.032728669965500001,0,speed_overlap,Random forest
+able_Sub70,able,0,0.0500048831835,0,speed_overlap,Random forest
+able_Sub71,able,0,0.057963427600799998,0,speed_overlap,Random forest
+able_Sub72,able,0,0.054514690417499997,0,speed_overlap,Random forest
+able_Sub73,able,0,0.0743551831366,0,speed_overlap,Random forest
+able_Sub74,able,0,0.041902085993999999,0,speed_overlap,Random forest
+able_Sub75,able,0,0.037960936166599998,0,speed_overlap,Random forest
+able_Sub76,able,0,0.031006258872100002,0,speed_overlap,Random forest
+able_Sub77,able,0,0.026509130888500002,0,speed_overlap,Random forest
+able_Sub78,able,0,0.0311412037037,0,speed_overlap,Random forest
+able_Sub79,able,0,0.0229070378151,0,speed_overlap,Random forest
+able_Sub81,able,0,0.022546304068000001,0,speed_overlap,Random forest
+able_Sub83,able,0,0.037869698506999998,0,speed_overlap,Random forest
+able_Sub84,able,0,0.030883412006800001,0,speed_overlap,Random forest
+able_Sub85,able,0,0.021568627451000001,0,speed_overlap,Random forest
+able_Sub87,able,0,0.0053921568627500003,0,speed_overlap,Random forest
+able_Sub88,able,0,0.18680096261500001,0,speed_overlap,Random forest
+able_Sub90,able,0,0.076136504649100004,0,speed_overlap,Random forest
+able_Sub92,able,0,0.037860775953199997,0,speed_overlap,Random forest
+able_Sub93,able,0,0.070068505813500007,0,speed_overlap,Random forest
+able_Sub94,able,0,0.032535159680299998,0,speed_overlap,Random forest
+able_Sub95,able,0,0.029449992150499999,0,speed_overlap,Random forest
+able_Sub96,able,0,0.020132510368500001,0,speed_overlap,Random forest
+able_Sub97,able,0,0.051446890552600003,0,speed_overlap,Random forest
+able_Sub98,able,0,0.049123506897399999,0,speed_overlap,Random forest
+able_Sub99,able,0,0.084175053018999996,0,speed_overlap,Random forest
+stroke_Sub02,stroke,1,0.25120451722300002,0,speed_overlap,Random forest
+stroke_Sub06,stroke,1,0.61852109988899995,1,speed_overlap,Random forest
+stroke_Sub12,stroke,1,0.54048394768800001,1,speed_overlap,Random forest
+stroke_Sub16,stroke,1,0.37059593247299999,0,speed_overlap,Random forest
+stroke_Sub17,stroke,1,0.49730410267800002,0,speed_overlap,Random forest
+stroke_Sub38,stroke,1,0.83504062499200005,1,speed_overlap,Random forest
+stroke_Sub39,stroke,1,0.56943924621700004,1,speed_overlap,Random forest
+stroke_Sub44,stroke,1,0.42803643067699998,0,speed_overlap,Random forest
+stroke_Sub49,stroke,1,0.76880771181300001,1,speed_overlap,Random forest
+stroke_Sub50,stroke,1,0.73895439827499998,1,speed_overlap,Random forest
+able_Sub01,able,0,0.060999467968940735,0,speed_overlap,XGBoost
+able_Sub01,able,0,0.13247575071715864,0,speed_overlap,Small MLP
+able_Sub02,able,0,0.39233961701393127,0,speed_overlap,XGBoost
+able_Sub02,able,0,0.064887527653152741,0,speed_overlap,Small MLP
+able_Sub03,able,0,0.43995523452758789,0,speed_overlap,XGBoost
+able_Sub03,able,0,0.0075137718335213715,0,speed_overlap,Small MLP
+able_Sub04,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub04,able,0,0.86978711140368625,1,speed_overlap,Small MLP
+able_Sub05,able,0,0.57873058319091797,1,speed_overlap,XGBoost
+able_Sub05,able,0,0.011343080093962208,0,speed_overlap,Small MLP
+able_Sub06,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub06,able,0,0.1466312516583588,0,speed_overlap,Small MLP
+able_Sub07,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub07,able,0,0.014605513938157379,0,speed_overlap,Small MLP
+able_Sub08,able,0,0.47920861840248108,0,speed_overlap,XGBoost
+able_Sub08,able,0,0.34824208566151932,0,speed_overlap,Small MLP
+able_Sub09,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub09,able,0,0.75568491721363107,1,speed_overlap,Small MLP
+able_Sub10,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub10,able,0,0.10148860142365071,0,speed_overlap,Small MLP
+able_Sub100,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub100,able,0,0.0048841941604291905,0,speed_overlap,Small MLP
+able_Sub101,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub101,able,0,0.0057839809508124949,0,speed_overlap,Small MLP
+able_Sub102,able,0,0.19134975969791412,0,speed_overlap,XGBoost
+able_Sub102,able,0,0.00668073212456473,0,speed_overlap,Small MLP
+able_Sub103,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub103,able,0,0.0058514439375451253,0,speed_overlap,Small MLP
+able_Sub105,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub105,able,0,0.0082403697851132895,0,speed_overlap,Small MLP
+able_Sub106,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub106,able,0,0.0051958061014506576,0,speed_overlap,Small MLP
+able_Sub107,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub107,able,0,0.0078639676335376663,0,speed_overlap,Small MLP
+able_Sub108,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub108,able,0,0.0017176683400276461,0,speed_overlap,Small MLP
+able_Sub109,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub109,able,0,0.02236215753844981,0,speed_overlap,Small MLP
+able_Sub11,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub11,able,0,0.045164482048152856,0,speed_overlap,Small MLP
+able_Sub110,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub110,able,0,0.039409197967400854,0,speed_overlap,Small MLP
+able_Sub111,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub111,able,0,0.043898229209937301,0,speed_overlap,Small MLP
+able_Sub112,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub112,able,0,0.075238828470214097,0,speed_overlap,Small MLP
+able_Sub113,able,0,0.10054828226566315,0,speed_overlap,XGBoost
+able_Sub113,able,0,0.041240718711297711,0,speed_overlap,Small MLP
+able_Sub114,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub114,able,0,0.074984302343128237,0,speed_overlap,Small MLP
+able_Sub115,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub115,able,0,0.0008833686001181347,0,speed_overlap,Small MLP
+able_Sub117,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub117,able,0,0.001562414715317825,0,speed_overlap,Small MLP
+able_Sub118,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub118,able,0,0.0014002831606283032,0,speed_overlap,Small MLP
+able_Sub119,able,0,0.55092811584472656,1,speed_overlap,XGBoost
+able_Sub119,able,0,0.49081338459684587,0,speed_overlap,Small MLP
+able_Sub12,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub12,able,0,0.0053232804584759799,0,speed_overlap,Small MLP
+able_Sub120,able,0,0.53926920890808105,1,speed_overlap,XGBoost
+able_Sub120,able,0,0.049325274635115941,0,speed_overlap,Small MLP
+able_Sub121,able,0,0.019992424175143242,0,speed_overlap,XGBoost
+able_Sub121,able,0,0.30289438620141762,0,speed_overlap,Small MLP
+able_Sub122,able,0,0.24020735919475555,0,speed_overlap,XGBoost
+able_Sub122,able,0,0.017954634087458243,0,speed_overlap,Small MLP
+able_Sub123,able,0,0.24032197892665863,0,speed_overlap,XGBoost
+able_Sub123,able,0,0.34043899915458253,0,speed_overlap,Small MLP
+able_Sub124,able,0,0.020669961348176003,0,speed_overlap,XGBoost
+able_Sub124,able,0,0.017755787515245241,0,speed_overlap,Small MLP
+able_Sub127,able,0,0.02727154828608036,0,speed_overlap,XGBoost
+able_Sub127,able,0,0.009690488604834362,0,speed_overlap,Small MLP
+able_Sub129,able,0,0.10049892216920853,0,speed_overlap,XGBoost
+able_Sub129,able,0,0.24011375808811691,0,speed_overlap,Small MLP
+able_Sub13,able,0,0.52935332059860229,1,speed_overlap,XGBoost
+able_Sub13,able,0,0.01514115509588088,0,speed_overlap,Small MLP
+able_Sub130,able,0,0.029599960893392563,0,speed_overlap,XGBoost
+able_Sub130,able,0,0.14876701372669443,0,speed_overlap,Small MLP
+able_Sub131,able,0,0.65802150964736938,1,speed_overlap,XGBoost
+able_Sub131,able,0,0.57761490542616178,1,speed_overlap,Small MLP
+able_Sub133,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub133,able,0,0.36167091839176768,0,speed_overlap,Small MLP
+able_Sub135,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub135,able,0,0.029190511676214177,0,speed_overlap,Small MLP
+able_Sub136,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub136,able,0,0.025447305768573871,0,speed_overlap,Small MLP
+able_Sub138,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub138,able,0,0.20595242858607052,0,speed_overlap,Small MLP
+able_Sub14,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub14,able,0,0.046677735262247534,0,speed_overlap,Small MLP
+able_Sub15,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub15,able,0,0.026203540351962627,0,speed_overlap,Small MLP
+able_Sub16,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub16,able,0,0.026121185572177612,0,speed_overlap,Small MLP
+able_Sub17,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub17,able,0,0.029057951082745094,0,speed_overlap,Small MLP
+able_Sub18,able,0,0.19134975969791412,0,speed_overlap,XGBoost
+able_Sub18,able,0,0.065324954762320614,0,speed_overlap,Small MLP
+able_Sub19,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub19,able,0,0.020892749191693594,0,speed_overlap,Small MLP
+able_Sub20,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub20,able,0,0.0086860083946581849,0,speed_overlap,Small MLP
+able_Sub21,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub21,able,0,0.072877663015609398,0,speed_overlap,Small MLP
+able_Sub22,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub22,able,0,0.14192994114758084,0,speed_overlap,Small MLP
+able_Sub23,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub23,able,0,0.0011517661817099555,0,speed_overlap,Small MLP
+able_Sub24,able,0,0.51459771394729614,1,speed_overlap,XGBoost
+able_Sub24,able,0,0.25296451936456377,0,speed_overlap,Small MLP
+able_Sub25,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub25,able,0,0.0011063299328985296,0,speed_overlap,Small MLP
+able_Sub26,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub26,able,0,0.00090546373750767224,0,speed_overlap,Small MLP
+able_Sub27,able,0,0.38695833086967468,0,speed_overlap,XGBoost
+able_Sub27,able,0,0.69315420077249001,1,speed_overlap,Small MLP
+able_Sub28,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub28,able,0,0.0061085477760289119,0,speed_overlap,Small MLP
+able_Sub29,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub29,able,0,0.38231678395407215,0,speed_overlap,Small MLP
+able_Sub32,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub32,able,0,0.057168335094692248,0,speed_overlap,Small MLP
+able_Sub34,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub34,able,0,0.065928903626364097,0,speed_overlap,Small MLP
+able_Sub35,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub35,able,0,0.0091733359739450508,0,speed_overlap,Small MLP
+able_Sub36,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub36,able,0,0.033148143678859973,0,speed_overlap,Small MLP
+able_Sub37,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub37,able,0,0.010959335320316566,0,speed_overlap,Small MLP
+able_Sub38,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub38,able,0,0.047732122689485172,0,speed_overlap,Small MLP
+able_Sub39,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub39,able,0,0.010017992614525125,0,speed_overlap,Small MLP
+able_Sub40,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub40,able,0,0.77018488359023152,1,speed_overlap,Small MLP
+able_Sub41,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub41,able,0,0.011542750345157357,0,speed_overlap,Small MLP
+able_Sub42,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub42,able,0,0.023882257832506762,0,speed_overlap,Small MLP
+able_Sub44,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub44,able,0,0.0094396715357362004,0,speed_overlap,Small MLP
+able_Sub46,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub46,able,0,0.021170697519569744,0,speed_overlap,Small MLP
+able_Sub47,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub47,able,0,0.010867590554368462,0,speed_overlap,Small MLP
+able_Sub48,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub48,able,0,0.010132242482979335,0,speed_overlap,Small MLP
+able_Sub49,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub49,able,0,0.016112270483688972,0,speed_overlap,Small MLP
+able_Sub50,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub50,able,0,0.14092647643316583,0,speed_overlap,Small MLP
+able_Sub52,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub52,able,0,0.038996405282801481,0,speed_overlap,Small MLP
+able_Sub55,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub55,able,0,0.026304388769738118,0,speed_overlap,Small MLP
+able_Sub57,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub57,able,0,0.011666603629510539,0,speed_overlap,Small MLP
+able_Sub59,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub59,able,0,0.043062104836032025,0,speed_overlap,Small MLP
+able_Sub61,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub61,able,0,0.013314392432767028,0,speed_overlap,Small MLP
+able_Sub62,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub62,able,0,0.042135062658217523,0,speed_overlap,Small MLP
+able_Sub65,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub65,able,0,0.014098005381705305,0,speed_overlap,Small MLP
+able_Sub66,able,0,0.028066018596291542,0,speed_overlap,XGBoost
+able_Sub66,able,0,0.24260174403687418,0,speed_overlap,Small MLP
+able_Sub67,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub67,able,0,0.010388899076736015,0,speed_overlap,Small MLP
+able_Sub69,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub69,able,0,0.020327917861686084,0,speed_overlap,Small MLP
+able_Sub70,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub70,able,0,0.10208323855771069,0,speed_overlap,Small MLP
+able_Sub71,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub71,able,0,0.054474037407839779,0,speed_overlap,Small MLP
+able_Sub72,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub72,able,0,0.038520406583627577,0,speed_overlap,Small MLP
+able_Sub73,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub73,able,0,0.047347545247814579,0,speed_overlap,Small MLP
+able_Sub74,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub74,able,0,0.021114996040337994,0,speed_overlap,Small MLP
+able_Sub75,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub75,able,0,0.0109529028991972,0,speed_overlap,Small MLP
+able_Sub76,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub76,able,0,0.039507930690689662,0,speed_overlap,Small MLP
+able_Sub77,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub77,able,0,0.01341741002824259,0,speed_overlap,Small MLP
+able_Sub78,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub78,able,0,0.02416550311061974,0,speed_overlap,Small MLP
+able_Sub79,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub79,able,0,0.019409144377006676,0,speed_overlap,Small MLP
+able_Sub81,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub81,able,0,0.030746193885584777,0,speed_overlap,Small MLP
+able_Sub83,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub83,able,0,0.019536527834665571,0,speed_overlap,Small MLP
+able_Sub84,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub84,able,0,0.019815413067853029,0,speed_overlap,Small MLP
+able_Sub85,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub85,able,0,0.040827252882632385,0,speed_overlap,Small MLP
+able_Sub87,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub87,able,0,0.012012530402746706,0,speed_overlap,Small MLP
+able_Sub88,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub88,able,0,0.66058108952513339,1,speed_overlap,Small MLP
+able_Sub90,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub90,able,0,0.02903354994089952,0,speed_overlap,Small MLP
+able_Sub92,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub92,able,0,0.032237447666000459,0,speed_overlap,Small MLP
+able_Sub93,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub93,able,0,0.13085738678400874,0,speed_overlap,Small MLP
+able_Sub94,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub94,able,0,0.024698598486652595,0,speed_overlap,Small MLP
+able_Sub95,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub95,able,0,0.0087460531234936825,0,speed_overlap,Small MLP
+able_Sub96,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub96,able,0,0.02273801989365154,0,speed_overlap,Small MLP
+able_Sub97,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub97,able,0,0.03928646630614218,0,speed_overlap,Small MLP
+able_Sub98,able,0,0.048841338604688644,0,speed_overlap,XGBoost
+able_Sub98,able,0,0.022736285804324612,0,speed_overlap,Small MLP
+able_Sub99,able,0,0.095892250537872314,0,speed_overlap,XGBoost
+able_Sub99,able,0,0.038806298005064396,0,speed_overlap,Small MLP
+stroke_Sub02,stroke,1,0.39361831545829773,0,speed_overlap,XGBoost
+stroke_Sub02,stroke,1,0.1455181499115823,0,speed_overlap,Small MLP
+stroke_Sub06,stroke,1,0.54810667037963867,1,speed_overlap,XGBoost
+stroke_Sub06,stroke,1,0.9755015980355467,1,speed_overlap,Small MLP
+stroke_Sub12,stroke,1,0.10607500374317169,0,speed_overlap,XGBoost
+stroke_Sub12,stroke,1,0.14765663171331211,0,speed_overlap,Small MLP
+stroke_Sub16,stroke,1,0.43215832114219666,0,speed_overlap,XGBoost
+stroke_Sub16,stroke,1,0.099732140370055955,0,speed_overlap,Small MLP
+stroke_Sub17,stroke,1,0.94507068395614624,1,speed_overlap,XGBoost
+stroke_Sub17,stroke,1,0.040994666434777734,0,speed_overlap,Small MLP
+stroke_Sub38,stroke,1,0.91627687215805054,1,speed_overlap,XGBoost
+stroke_Sub38,stroke,1,0.99092638977938596,1,speed_overlap,Small MLP
+stroke_Sub39,stroke,1,0.73165261745452881,1,speed_overlap,XGBoost
+stroke_Sub39,stroke,1,0.97069690941946796,1,speed_overlap,Small MLP
+stroke_Sub44,stroke,1,0.50750273466110229,1,speed_overlap,XGBoost
+stroke_Sub44,stroke,1,0.1562663452323273,0,speed_overlap,Small MLP
+stroke_Sub49,stroke,1,0.97278624773025513,1,speed_overlap,XGBoost
+stroke_Sub49,stroke,1,0.96014620076207891,1,speed_overlap,Small MLP
+stroke_Sub50,stroke,1,0.9587598443031311,1,speed_overlap,XGBoost
+stroke_Sub50,stroke,1,0.99451095189171934,1,speed_overlap,Small MLP

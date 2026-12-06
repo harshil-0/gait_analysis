@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="440" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 440" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="440"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-440)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="720" height="440" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="202.64" y="415" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,830) scale(1,-1)">Conditional local-data fusion comparison</text>
+			<text x="209.661" y="394" style="font-family: Times-Roman; font-size: 10.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,788) scale(1,-1)">157 trials, 7 evaluation participants; participant bootstrap 95% intervals</text>
+			<text x="362.8895" y="44" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,88) scale(1,-1)">Method</text>
+			<g transform=" matrix(0,1,-1,0,25,215)">
+				<text x="-99.8965" y="0" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">Equal-participant mean trial RMSE (degrees)</text>
+			</g>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 85,85 L 675,85 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 183.333333,85 L 183.333333,80 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 380,85 L 380,80 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 576.666667,85 L 576.666667,80 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,183.333333,80)">
+							<text x="-15.549999999999999" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">Camera</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,380,80)">
+							<text x="-9.719999999999999" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">IMU</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,576.666667,80)">
+							<text x="-11.945" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">Fused</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 85,85 L 85,350 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 85,85 L 80,85 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,151.25 L 80,151.25 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,217.5 L 80,217.5 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,283.75 L 80,283.75 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 85,350 L 80,350 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,80,85)">
+							<text x="-5.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,151.25)">
+							<text x="-5.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">5</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,217.5)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">10</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,283.75)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">15</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,80,350)">
+							<text x="-10.0" y="-4.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-8) scale(1,-1)">20</text>
+						</g>
+					</g>
+				</g>
+				<path d="M 183.333333,85 L 183.333333,350 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 380,85 L 380,350 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 576.666667,85 L 576.666667,350 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,151.25 L 675,151.25 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,217.5 L 675,217.5 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,283.75 L 675,283.75 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<path d="M 85,350 L 675,350 Z" style="stroke: rgb(87%,89%,90%); stroke-linecap: butt; stroke-width: 0.25;"/>
+				<g transform="">
+					<circle cx="183.33333333333331" cy="228.30320645396222" r="4.0" style="stroke: none; stroke-linecap: butt; stroke-width: 0.1; fill: rgb(21%,43%,60%); fill-rule: evenodd;"/>
+					<circle cx="380.0" cy="220.03606520979983" r="4.0" style="stroke: none; stroke-linecap: butt; stroke-width: 0.1; fill: rgb(21%,43%,60%); fill-rule: evenodd;"/>
+					<circle cx="576.6666666666666" cy="216.53751791910406" r="4.0" style="stroke: none; stroke-linecap: butt; stroke-width: 0.1; fill: rgb(21%,43%,60%); fill-rule: evenodd;"/>
+					<polyline points="183.3333 188.1496, 183.3333 272.7971" style="stroke: rgb(40%,44%,49%); stroke-linecap: round; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+					<polyline points="380 168.9857, 380 286.3061" style="stroke: rgb(40%,44%,49%); stroke-linecap: round; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+					<polyline points="576.6667 183.4842, 576.6667 264.5021" style="stroke: rgb(40%,44%,49%); stroke-linecap: round; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="190.74800000000002" y="15" style="font-family: Times-Roman; font-size: 9.5px;fill: rgb(40%,44%,49%); stroke:none;" transform="translate(0,30) scale(1,-1)">Force-assisted timing and assumed neutral calibration; strict accuracy remains unverified</text>
+		</g>
+	</g>
+</svg>

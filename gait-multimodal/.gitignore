@@ -1,0 +1,35 @@
+# Data (large / private) — keep folders, ignore contents
+data/raw/**
+data/interim/**
+data/processed/**
+data/external/**
+!data/**/.gitkeep
+!data/**/.gitignore
+
+# Local inputs and research intermediates
+/models/*.task
+/reports/figures/_probe_frame.png
+/reports/m7_participant_metadata.csv
+# Regenerable Milestone 4 point data and worker shards; keep CSV summaries.
+reports/m4_depth_points.parquet
+reports/m4_shards/**
+reports/m4_pilot/m4_depth_points.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

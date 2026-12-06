@@ -1,0 +1,4 @@
+data_kind,method,evaluation_subjects,evaluation_trials,equal_subject_mean_trial_rmse_deg,ci95_low_deg,ci95_high_deg,equal_subject_mean_trial_mae_deg,equal_subject_mean_trial_bias_deg,equal_subject_mean_trial_coverage_pct
+conditional_real_data_NOT_verified_sensor_accuracy,camera,7,157,10.815336336148091,7.784874542476356,14.1733687090952,9.497715351954223,-7.69638857207534,83.20829119705888
+conditional_real_data_NOT_verified_sensor_accuracy,imu,7,157,10.191401147909419,6.338544462895757,15.192915493083545,9.792216963585672,-9.445472427010644,100.0
+conditional_real_data_NOT_verified_sensor_accuracy,fused,7,157,9.92735984295125,7.432773029545532,13.54733081335486,9.326604554897674,-6.560101532817,100.0

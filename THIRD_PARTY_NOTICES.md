@@ -1,0 +1,16 @@
+# Dataset and software attribution
+
+The published tables, plots and research model were produced by the Gait Multimodal project from the sources below. Source terms apply to the corresponding material. The package supplies derived evidence, research software and the project reports. Obtain the datasets from their custodians for source-data reproduction.
+
+| Source | Use in this project | Attribution and terms |
+|---|---|---|
+| HuGaDB | Dataset inventory and loader | Chereshnev and Kertész-Farkas, *Human Gait Database for Activity Recognition from Wearable Inertial Sensor Networks*. [Dataset repository](https://github.com/romanchereshnev/HuGaDB) and [paper](https://doi.org/10.1007/978-3-319-73013-4_12). |
+| Multi-camera and multimodal posture and gait | Prescribed-speed analysis and RGB-D depth lifting | Palermo, Mendes Lopes, André, Cerqueira and Santos. [PhysioNet dataset v1.0.0](https://physionet.org/content/multi-gait-posture/1.0.0/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
+| Toronto Older Adults Gait Archive | Camera validation, pose comparison and camera–IMU stride agreement | Mehdizadeh, Nabavi, Sabo, Arora, Iaboni and Taati. [Data collection](https://doi.org/10.6084/m9.figshare.c.5515953.v1) and [CC BY 4.0 data descriptor](https://doi.org/10.1038/s41597-022-01495-z). Only project-derived evaluation outputs are included. |
+| Kuopio gait dataset | Sagittal camera evaluation, IMU timing and conditional fusion | Lavikainen, Vartiainen, Stenroth, Karjalainen, Korhonen, Liukkonen and Mononen. [Zenodo v1.0.0](https://zenodo.org/records/10559504) and [data descriptor](https://doi.org/10.1016/j.dib.2024.110841). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
+| Multimodal gait dataset in young adults | Treadmill EMG and IMU events with force-plate reference | Katmah, AlShehhi, Kosaji, Al-Rahmani, Abdullah, Hulleck and Khalaf. [PhysioNet dataset v1.0.0](https://physionet.org/content/multimodal-gait-dataset/1.0.0/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
+| Able-bodied and post-stroke cohorts | Overground EMG reference, cohort analysis and model development | Van Criekinge, Saeys, Truijen, Vereeck, Sloot and Hallemans. [Data descriptor](https://doi.org/10.1038/s41597-023-02767-y). The [healthy MAT export](https://springernature.figshare.com/articles/dataset/Post-processed_MAT-files_with_3D_full-body_kinematics_kinetics_and_EMG_in_138_able-bodied_adults/24192510), [stroke MAT export](https://springernature.figshare.com/articles/dataset/Post-processed_MAT-files_with_3D_full-body_kinematics_kinetics_and_EMG_of_50_adults_with_stroke/24192507) and companion workbooks use [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). |
+
+The two PhysioNet datasets request citation of the platform. See [Pollard et al.](https://doi.org/10.1038/s44360-026-00096-z).
+
+The MediaPipe pose wrapper retrieves the model directly from Google when needed. [MediaPipe](https://github.com/google-ai-edge/mediapipe) and other dependencies retain their upstream licenses. The project owner's choice of license for the repository's original code and report is pending. [GitHub guidance on repository licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)

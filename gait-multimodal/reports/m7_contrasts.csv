@@ -1,0 +1,26 @@
+contrast,metric,estimate,ci_low,ci_high,n_first,n_second
+paretic minus able,knee_swing_peak_deg,-0.1796633288,-2.86855016,2.485271205,50,138
+non_paretic minus able,knee_swing_peak_deg,-11.72841737,-16.27228286,-7.416358789,50,138
+stroke bilateral minus able,knee_swing_peak_deg,-5.954040349,-8.868295269,-3.118618776,50,138
+"paretic minus non_paretic, paired",knee_swing_peak_deg,11.54875404,6.879561321,16.21037883,50,50
+"stroke minus able, absolute side difference",knee_swing_peak_deg,12.10236443,8.714450703,15.70952355,50,138
+paretic minus able,knee_rom_deg,-9.696327375,-12.2214529,-7.18724659,50,138
+non_paretic minus able,knee_rom_deg,-19.68170286,-23.33498461,-16.14195697,50,138
+stroke bilateral minus able,knee_rom_deg,-14.68901512,-17.24591686,-12.15153627,50,138
+"paretic minus non_paretic, paired",knee_rom_deg,9.985375486,6.684916415,13.42705305,50,50
+"stroke minus able, absolute side difference",knee_rom_deg,9.648490163,7.144822028,12.39137727,50,138
+paretic minus able,stride_time_s,0.578411345,0.4480202161,0.7274262831,50,138
+non_paretic minus able,stride_time_s,0.5662451605,0.4421767539,0.7053031807,50,138
+stroke bilateral minus able,stride_time_s,0.5723282527,0.4450247447,0.7166535316,50,138
+"paretic minus non_paretic, paired",stride_time_s,0.01216618445,0.002388417629,0.02457815065,50,50
+"stroke minus able, absolute side difference",stride_time_s,0.01443333882,0.00648237493,0.02509674759,50,138
+paretic minus able,stance_pct,11.15198013,8.952889247,13.55148251,50,138
+non_paretic minus able,stance_pct,5.727126401,4.009560912,7.5535566,50,138
+stroke bilateral minus able,stance_pct,8.439553266,6.679295634,10.29259717,50,138
+"paretic minus non_paretic, paired",stance_pct,5.424853731,3.484885663,7.487552661,50,50
+"stroke minus able, absolute side difference",stance_pct,5.025691538,3.330325144,6.867495601,50,138
+paretic minus able,com_speed_m_s,-0.7185977509,-0.8042047076,-0.6303942274,50,137
+non_paretic minus able,com_speed_m_s,-0.718873461,-0.8040401925,-0.63103293,50,137
+stroke bilateral minus able,com_speed_m_s,-0.718735606,-0.8040925991,-0.6307629986,50,137
+"paretic minus non_paretic, paired",com_speed_m_s,0.0002757101211,-0.001440896366,0.002036311867,50,50
+"stroke minus able, absolute side difference",com_speed_m_s,-0.004319524217,-0.006195987778,-0.002463647065,50,137

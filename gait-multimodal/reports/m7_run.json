@@ -1,0 +1,38 @@
+{
+  "bootstrap_resamples": 4000,
+  "seed": 7,
+  "input_sha256": {
+    "MAT_normalizedData_AbleBodiedAdults_v06-03-23.mat": "c5289b5bd707c60655298d89ecb72e36fdea264a1d7c7c47439d8e110798c640",
+    "MAT_normalizedData_AbleBodiedAdults_v06-03-23.xlsx": "a579373a15e3a92e4812bc38460fd3022b2d9d1c6f9fbe2c9da80acf25b6ffab",
+    "MAT_normalizedData_PostStrokeAdults_v27-02-23.mat": "e6abaea7e2f28e885b4332031cb2018583dd60f89b89cb79f33dbbc5ca38700b",
+    "MAT_normalizedData_PostStrokeAdults_v27-02-23.xlsx": "905512c4deb0f90d54d01032f577446886280d6a6f8b6ead9c7096aab1ad16dd"
+  },
+  "source_sha256": {
+    "m7_evaluate.py": "623fc4dfd50d0f03e1ab079a569a150845751fa42037ee4ba970ca53f2f4789f",
+    "cohort.py": "dd32e2679ab9aeb7b9e50afab37055f1d26d96b0922b40b6885d87977797366b",
+    "stroke_gait.py": "551d46edbeb7b4952b7c92a982deae8e8a85ea8b615ee01fe6fd5c42ad1c8f78",
+    "plots.py": "d5ff8b2c3ad8c5822be302508f4269b45296545466ec52c846f6b2e562083c03"
+  },
+  "output_sha256": {
+    "m7_stride_features.csv": "b4021be4a46fe72ffbbdb47368cdc192ca82adebd40f4530ebf32295c4e24dbd",
+    "m7_side_features.csv": "0fcd2993be4eb86ed419de8a215f140353e7aed75e7fd02ad7442c8bc544f824",
+    "m7_participant_features.csv": "e86e8189ef1cd4e37c45b7093f7e16ec038540155bfc6f6ae30c02eb5fc87945",
+    "m7_participant_metadata.csv": "a8bde60cb91539ab8b712d117d11893690434eb1877e8536aec61777ae4a1c3b",
+    "m7_signal_issues.csv": "a925e5abcd759a2f94353ad801241b11761082c46ff5483e07c1a5fe130fb09e",
+    "m7_workbook_audit.csv": "7875e6314473e29f63cb99c1bdf18599787e9a23d902f128a5cafe4589ef9d36",
+    "m7_contrasts.csv": "05e4d60a1c3342a3301299812a9bc186d8b03d2005815f8ff81ed7546f4be202",
+    "m7_sensitivity.csv": "f4956942b82d403e84dca1f09f3751d006a863789659ee0aa355b887bbd8168e",
+    "m7_participant_waveforms.csv.gz": "77d5bc2c9fef6078450df1117e38abb309eff2c83828f4039fd9986ed9e70332",
+    "m7_cohort_curves.csv": "c98536f654ab166c145cb10c1428bd5853d08e76b44e3801e89901a63ba0bcd3",
+    "m7_joint_curves.png": "3940b440ede76342b7a2c42366342c06dab139efd1a35df162320509fe8d2187",
+    "m7_emg_curves.png": "12078add23810a7a8898a83ce71f15b89c4041625fe3abf205109fdcd334bfa4",
+    "m7_asymmetry.png": "23da69739ca5a13e57ba9216857c41b10150819cc8264866941eb2547daf2a8c"
+  },
+  "participants": {
+    "able": 138,
+    "stroke": 50
+  },
+  "source_strides": 2520,
+  "valid_event_strides": 2517,
+  "matched_workbook_curves": 238
+}

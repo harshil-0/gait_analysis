@@ -1,0 +1,4 @@
+data_kind,method,reference_samples,available_samples,coverage_pct,common_samples,common_rmse_deg,common_mae_deg,common_bias_deg,available_rmse_deg
+synthetic_software_verification,camera,2000,1733,86.65,1733,4.992115766444031,3.956278122606617,-0.07515328772700397,4.992115766444031
+synthetic_software_verification,imu,2000,2000,100.0,1733,10.194532437527753,9.102812085013884,9.102812085013884,10.13138436440145
+synthetic_software_verification,fused,2000,1850,92.5,1733,1.7060875088459702,0.9915682146349505,0.027955034638203195,1.665219782766497
